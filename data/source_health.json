@@ -2,42 +2,42 @@
   "Google News": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-11-30 16:12",
+    "last_ok": "2026-12-01 09:16",
     "last_problem": "",
-    "last_status": "183 items"
+    "last_status": "191 items"
   },
   "觀光署活動": {
-    "bad_runs": 2,
-    "bad_since": "2026-11-30 09:04",
-    "last_ok": "2026-11-29 11:46",
+    "bad_runs": 0,
+    "bad_since": "",
+    "last_ok": "2026-12-01 09:16",
     "last_problem": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
-    "last_status": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>"
+    "last_status": "48 items"
   },
   "花IN台北": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-11-30 16:12",
+    "last_ok": "2026-12-01 09:16",
     "last_problem": "FAILED: HTTPError: HTTP Error 500: Internal Server Error",
     "last_status": "4 items"
   },
   "國家公園": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-11-30 16:12",
+    "last_ok": "2026-12-01 09:16",
     "last_problem": "",
-    "last_status": "34 items"
+    "last_status": "19 items"
   },
   "森林遊樂區": {
-    "bad_runs": 0,
-    "bad_since": "",
+    "bad_runs": 1,
+    "bad_since": "2026-12-01 09:16",
     "last_ok": "2026-11-30 16:12",
-    "last_problem": "FAILED: URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
-    "last_status": "12 items"
+    "last_problem": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
+    "last_status": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>"
   },
   "PTT": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-11-30 16:12",
+    "last_ok": "2026-12-01 09:16",
     "last_problem": "FAILED: HTTPError: HTTP Error 522: <none>",
     "last_status": "3 items"
   }
