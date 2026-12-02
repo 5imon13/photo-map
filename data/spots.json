@@ -4,18 +4,18 @@
     "category": "bird",
     "location_name": "七股曾文溪口濕地（黑面琵鷺保護區）",
     "county": "臺南市",
-    "lat": 23.045,
-    "lng": 120.06,
+    "lat": 23.048,
+    "lng": 120.075,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-28",
     "date_end": "",
-    "est_end": "2027-04-15",
-    "est_basis": "黑琵度冬期通常至翌年3–4月北返",
-    "summary": "黑面琵鷺在台江度冬，並出現白琵鷺不速之客。",
-    "lens": "150–600mm（琵鷺特寫）· 腳架 · 增距鏡",
-    "tips": "漲潮前後鳥群較靠近；在賞鳥亭拍攝勿進入保護區。",
+    "est_end": "2027-04-30",
+    "est_basis": "黑琵每年約10月至翌年4月在台度冬",
+    "summary": "黑琵在台江度冬，還有罕見白琵混群。",
+    "lens": "400–800mm（含增距鏡）· 腳架 · 雲台",
+    "tips": "漲潮前後鳥群較近；在賞鳥亭拍攝，勿進入保護區。",
     "appeal": 5,
-    "appeal_reason": "瀕危黑琵加罕見白琵",
+    "appeal_reason": "國際瀕危鳥種，加上罕見白琵",
     "articles": [
       {
         "title": "黑琵10月首次普查 台南480隻",
@@ -162,58 +162,22 @@
     "score": 5
   },
   {
-    "subject": "楓紅、玉山群峰、日出",
-    "category": "foliage",
-    "location_name": "阿里山林鐵對高岳車站",
-    "county": "嘉義縣",
-    "lat": 23.498,
-    "lng": 120.825,
-    "status": "peak",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "2026-12-15",
-    "est_basis": "11/25報導可看楓紅，高山楓紅通常約到12月中",
-    "summary": "對高岳車站可遙望玉山群峰，走步道看楓紅、追日出。",
-    "lens": "16–35mm（日出群峰全景）、100–400mm（玉山稜線）· 腳架 · 漸層減光鏡",
-    "tips": "日出前抵達拍藍調到晨光；山上清晨極冷，注意保暖與電池續航。",
-    "appeal": 5,
-    "appeal_reason": "玉山群峰日出結合楓紅，壯闊少見",
-    "articles": [
-      {
-        "title": "跨越嘉義與南投的林鐵小站「對高岳車站」，遙望玉山群峰，走步道、看楓紅、追日出",
-        "source": "微笑台灣",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jQncyRVFEbjV0alJxWEg0eVF3Nkp6NWFwLVJ4cWhyQUoxVnhKY3B0TkJyT0tJc3RfLU9namJYWWZab2xfb19XczdjV2liemFJRWRJcA?oc=5"
-      }
-    ],
-    "id": "b0686565",
-    "first_seen": "2026-11-30",
-    "last_seen": "2026-12-02",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 5,
-      "timing": 5,
-      "buzz": 1
-    },
-    "score_value": 4.6,
-    "score": 5
-  },
-  {
-    "subject": "水杉轉黃轉紅",
+    "subject": "水杉、落羽松轉紅",
     "category": "foliage",
     "location_name": "武陵農場露營區A區",
     "county": "臺中市",
-    "lat": 24.395,
-    "lng": 121.308,
+    "lat": 24.353,
+    "lng": 121.314,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-26",
     "date_end": "",
-    "est_end": "2026-12-10",
-    "est_basis": "11/25水杉金黃盛宴，通常再維持約2週",
-    "summary": "武陵露營區水杉林轉為金黃，宛如歐洲山林。",
-    "lens": "70–200mm（水杉林壓縮）、16–35mm（林下仰拍）· CPL",
-    "tips": "清晨陽光從山稜灑入時拍逆光金黃水杉；假日需注意入園管制。",
+    "est_end": "2026-12-20",
+    "est_basis": "11/26 報導水杉、落羽松接力染紅，高山約3週後落葉",
+    "summary": "武陵農場水杉與落羽松接力轉紅，整片山谷染色。",
+    "lens": "70–200mm（林相壓縮）、16–35mm（山谷全景）· CPL",
+    "tips": "清晨霧氣加上側光層次最好；園區屬雪霸國家公園，空拍需申請許可。",
     "appeal": 4,
-    "appeal_reason": "高山水杉林金黃壯觀",
+    "appeal_reason": "整片紅色針葉林配上高山，景色壯麗",
     "articles": [
       {
         "title": "武陵農場水杉轉黃！露營區A區迎最佳觀賞期　12月落羽松接力",
@@ -279,303 +243,22 @@
     "score": 5
   },
   {
-    "subject": "芒花",
-    "category": "grass",
-    "location_name": "草嶺古道",
-    "county": "新北市",
-    "lat": 25.0172,
-    "lng": 121.9425,
-    "status": "peak",
-    "date_start": "2026-11-13",
-    "date_end": "2026-12-13",
-    "est_end": "2026-12-15",
-    "est_basis": "芒花季至12/13，東北季風下芒花約12月中轉為飛絮",
-    "summary": "草嶺古道芒花季至12/13，漫山白色芒花海搖曳。",
-    "lens": "70–200mm（逆光芒花）、16–35mm（啞口山海全景）· CPL",
-    "tips": "午後逆光拍芒花最透亮；啞口風大，注意保暖與相機穩定。",
-    "appeal": 4,
-    "appeal_reason": "經典山海芒花景觀",
-    "articles": [
-      {
-        "title": "草嶺古道不只芒草，還能眺望龜山島海景？",
-        "source": "Bella.tw儂儂",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0tta1VoWEJXSWVlaWVSQ196cjZlSUtUTkIzTjJpUTc5eGhyWklCOGpxWVQtRTZyNTJtamVoaU9LbkxtSk9zekYxbVhZeTBFN1N6Nzg1U3AyTW9IRU0ydHBYR2daNy1NUmhqWEFoNlVWTC1GZ0ZVd2x0NzJGQ2FSYW5HN3pDd2JuNHZtNHVVR3NuZWQwbzVHRFdCalJZbVphZ2YtYmZzMnY?oc=5"
-      },
-      {
-        "title": "草嶺古道",
-        "source": "食尚玩家",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01dVJUV05raldySllJazdpS05GQmFSckVzR3F5dFVOQk9zRWV6TFY0cHhtcXJaOVpqb3F5TEpoQ1FZcTllcnprNkdIT1BuZmtVQ2kxbkdYMWI?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季將登場！山中看花海、免費換古裝　還能搭接駁",
-        "source": "ETtoday旅遊雲",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zckdrNUVhdWFiZDZtMHlySnNPQndVSWVkVUJ4VGs1b1ZaYTZQTHdqa1F5S0dfODNHby1DMk1tOUpCY0M4VVdlUjNCRXJwYVktdmdGbmJrT2FXd9IBT0FVX3lxTE5RYkx3T3ZsckdpMjRfTUhhVU9mVFg3UW94M3dXSC1sc3Qwb0h5cWc5TzAzZFU3ZUV5elFhbEtaWHplR0tSRTQtVHpUeVF1Y3c?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季10/31登場推古裝體驗昔日旅人氛圍| 生活",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaEdGdHl2N0NmRVA2M2lrM2FfS2RGcm9WV0lKRUpaVzhadC1xbFV6Y3U3UXJiN1p5T1g3czItRUs5TF8xMlA0b0ZGamdhV1VDSlpmVVZJb05WczhkWTlB?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 古裝旅人穿越時光",
-        "source": "青年日報",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dkV1dWNlbXIxSk9pMFQ0RzdzTDdlM2xzaXlFX3NCcGszLWw2R0xDZWlWZUhiQXNXbUtrS0w2d09uZGZKRTVSWEJiMV9ONjBrRklhbkJxMVBha3k5dzN1SEw0Q1dOTHVTQkhzVzBR?oc=5"
-      },
-      {
-        "title": "(有影片)2026草嶺古道芒花季 邀旅人穿越時光走進秋日古道賞芒",
-        "source": "觀傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WQlJyTTJESEwzQzBQM1QyTGhPLWRscms4VHVCUGpuOS0zdDlDWlJ0MEFDSi1iaUp0TlZVRlpXZE9MTWIwYmZ0VHAteXVLeTRHQ3NTeVo5MA?oc=5"
-      },
-      {
-        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbXRWeTJZQnVHYnFnbUhZY3Npc1ktdUhqS1JlSTZsaUNESXRfOWtuWTJ1UGJRd3ZEVjFLMFhoSjJ4NFhDWUMtRFVKdmZZS3drQ2FiOGg1cFF0QktPLVVwaElsMnBHWGdBaWVUVFRCS0hjQUREWEs5aDI2RjdxSVpzSTNMa0k0eTdGMUhRbzFreDBMNS1BRTdFVWZYZ2lkNU85SFFvQ1JrVE1rcTRuZWh1Y25QRUdJVG90QVJBWjItSURod2lkM2cyb2ZYeEZveEFuUXdUN29nRDR1V0RHcm10cG5PVXhhUkFlclFGOHY4anFYTzlnVlRnN25QMlRrcmJOdHNYQmFXZTM3Wl9qSlBrbHlsdWRiZ3owVjF3WHNhU0kwdzQwSWJINzA1VW16N0VDU2RSVG1zQUxlWUtuQm55elJBaUdPNVlySHIxWV81TzZWRkZabW5hVVZn?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季",
-        "source": "人間福報電子報",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xUkEtdzllWlRaaVhNZ1ZGV003MHJOZGhyajkzQ2dvSHUtQnV0bmVCeHNISWltVXhtOFVOd1BwTy1YVngzOFBQVkRLQ0lxdms4TmNNSG50VzQzUHNuNElRZ2x2ZElySkE?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季25周年登場 古裝穿越時光、秋日賞芒浪漫開跑 | 熱門亮點 | 商情",
-        "source": "經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Jb1p4VW9ka29SOUZWS3JOczZiSXNQclYyZGwzc0s3cVNMeGs1dS1kWUF6UmtQNWgxRHRkWFN2VzNXVzduZFNjdkE5NUxBbzFkWDh3dUtQOUhYZw?oc=5"
-      },
-      {
-        "title": "芒花季開跑！草嶺古道看「秋季限定白雪」，假日接駁、免費古裝、礁溪泡湯兩日遊攻略",
-        "source": "食尚玩家",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZcDRFOWFBNUVzenlMd1dla282aThHNmlQQUVWTXhyRGI1SVdyR0NUUmpMVlJJekRpN0dwT1JOS3N5OC00U0tmMVJubXVlcWRQUlUwYUQ1MNIBXEFVX3lxTE1icGlqMC1IR2dnd1VFMlI3dmRPTHl2TXJXWFlVT2pyNktRcDFJZ3NsdEI1MVhIdjhWdmc4dUhLelRXSE5oZlVZUExRM0xEMFg4aUN3TDJoS1lyQ1ZY?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 邀旅人穿越時光",
-        "source": "臺灣導報",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZFNSc3VCempDSHAtVW40cWl2Sjl0YmNSUmU3ZDl6cWRERDdHbEt6cEN2eGxkejNUNjhWaXhGSFBlV25CV3RQUXcxWTNIV2xwT1pjNw?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季邀遊客穿越時光 兩條特色小旅行遊程深度玩東北角",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRXVMMUtCZGJsVEstbm02R1VjcHI4TzVOWWQtSFNJYmY4V01DdUpCQm96ZDQ1V1k2bEk2aGpNdHNVQ1FkSFlsQ25wR2RLVm5a0gFWQVVfeXFMTUwtQThiNTlDcXdQMGxpTlk0eExELURlSVFfVXZJSURPTFNONWJNUldaeEhFbnZJM2xGczRSMFN4XzhoVXA2R0J4b3VuNkpkck9KWE5Ucnc?oc=5"
-      },
-      {
-        "title": "穿古裝走進秋日古道 「2026草嶺古道芒花季」推全新玩法 | 中央廣播電臺",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTlB4TWtlcXlaVTQ2SW9LZ3hfVmRaNWJlbEVXcDhJS2NnYVl6ejFFTjFsUC1UU18wN3I4bGx4WWMzamRkVjZmeWNXbldLb0diVlk3SXR3?oc=5"
-      },
-      {
-        "title": "銀白芒花海一路美到11月底！2026草嶺古道芒花季回歸登場，25週年免費古裝體驗、交通接駁完整攻略",
-        "source": "Marie Claire 美麗佳人",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdWU5c0VoQjlnUC14NmVRLWFfc0xDUHhmY0wzUHphZldwUTNzSEVoSDl0Y25oc05fcXRlRzkxZmllN3N0Q2ZhcnhGOF9Wc3pEME9qRGZyTDA2Tk85WVpKSG9mTQ?oc=5"
-      },
-      {
-        "title": "2026草嶺古道芒花季25週年！11月穿越時空秋日賞芒，集章兌換、假日接駁與兩路線小旅行攻略",
-        "source": "微笑台灣",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oODRLSzFqQmNTYUVCYkdZRVVabm5ha0FBUGludmRoSW5NcHVrN0JhWVV5OEdtd2VYenRrc04xOEJsbldVZnE5eUtCbGROWEZkcHJfdQ?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季玩新花樣！10/31開跑 免費接駁、市集、限量徽章別錯過",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FelRqdHNPSV94Zm5Ma0lGTmJVUzRHd0dsdmlzRDBPd3M2MHlhdm5CNmZnZ3d3WWxUQU1TSVdhcWpxNkQ3SUI3VlBPNGs5WmRYZFF4a1lR0gFWQVVfeXFMTkV6VGp0c09JX3hmbkxrSUZOYlVTNEd3R2x2aXNEME93czYweWF2bkI2Zmdnd3dZbFRBTVNJV2FxanE2RDdJQjdWUE80azlaZFhkUXhrWVE?oc=5"
-      },
-      {
-        "title": "2026草嶺古道芒花季登場 25年秋日約定邀旅人賞芒穿越時光",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQaTQyVW80eTRkSUdEQ0ROZ0tqU0ZyT2NULVFEaGtjYjNoV085bDZQREtOMTRyMEVva0VuazhJX3RxQ3VmUXNQRlpydkhHbTJuV3FwcXNxM3ZWVXNRWFJNSDl0VEpKNnBqeDN0blAta2VXT3A3dWNXX19HRUt1VVJQYjlJYmF5LURyZ0hJbkVkdkMwNHNhMUI5dzJnXzFzd3VwRTFpT05Fa3VjT0JKVlh1eW9KeDMwS2JuV0JVbWd4MUc3M0FmaTRfaUFBUUFEbmhJcEtXNUlNdFJEM2oxMmdiemtfbDRzWG54Tks5dnZHdzNkd1lDeTI4WjJCQ2tUTF9UYjdzU0JIVERUMmxPd3Z5eG1VQWpwY3FPaV9MekVKTVNtbGFvYzQwQXg3SlNiWG9wWGk0QjNCdjhBdTd4RDVIdy1SR2NaUXBJUXdBMV9yUlE2MW9JMkJ0RHhpdUw1NV9ja1hGUFM0NDR6RUlHdFQxcQ?oc=5"
-      },
-      {
-        "title": "2026草嶺古道芒花季",
-        "source": "觀光署活動資料",
-        "link": ""
-      },
-      {
-        "title": "草嶺古道芒花季玩新花樣！10月31日開跑 免預約接駁、市集、限量徽章別錯過",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZTRlY0R2Vy1nVDFCZDZBVXN0ek85WWtSc3ZUTXZGcVhfTzQzS3VCMEhrUWpDQTlhc0VSSFdvQ1dNazRIaXpjemVxOWhiTG0w0gFWQVVfeXFMTkV6VGp0c09JX3hmbkxrSUZOYlVTNEd3R2x2aXNEME93czYweWF2bkI2Zmdnd3dZbFRBTVNJV2FxanE2RDdJQjdWUE80azlaZFhkUXhrWVE?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季10/31登場！假日接駁、特色小旅行與集章活動全攻略",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPLWlLNlVPdjVwSU5MUnp5RGdTb2hlSFhxYW9FMG1IcFJEZzdZN0hhUXNzMkRLNHBub3ItZUJxb1JTb0N1Q01yMFc3d1NiNXJ1czFGaUs4cEVVYklVMEszZVliSGFPcjhZWWhjSjhoanpsLVJ3QTk4ckJBcnFab2duN0pONzRrY3d0ZUlCLWFxUlNENkNlUkR6UGhXVWxmSEZuYjlVMk5XTi13ZEpkdUhwTjRWcDJDZTFBU1ZIWHpTV2dZeG9OcHJqODNjLVpURVhHQUZKYlg2WDhsckRGQmN3ak9Zb0JITl9qZWV1TExySWRya1E5UzNkcC04eHFyOFR5MThnMFFSYUdxaUg0TUdPZ0RXRTZTQVdBdE1VYnB6dkVXYVZhLVpaOEZ6Z2FBaU8xc1BxYXFsTnhEd1hWaEhrY1dSdC1GQXRaUlBvdEU1cEw5VEx2eWhTSDVUV0hIWU9TQ2ZiOWFISWF3eDNIbGlRTjgxS2hYbTFwd3lMS1lfZklWdm43SDJ3bDVYUTFfbXdSZWlBdk5zMGx3NlZibElFZTZpVWNPWklv?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季推古裝體驗 集滿3處印章換週限定徽章",
-        "source": "新住民全球新聞網",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVNJcEtNSUFVWFZ5Nm9GUUpraXpELWc2OWFwdERMOE13dGp3a21hS2xPVUZldGRPOU9CemhzUjBoeEVDb3BVSFZDbVZxOGR1M1R5NFNfYTN1eWJ0dHZZamlLc2R5NGhwRlVmUWFsVHA5b2RmWjRLM0NOQ2QyOUd5dEFVNW05S1pFS1hWNkJUUnA?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季推古裝體驗 集滿3處印章換週限定徽章",
-        "source": "新住民全球新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkxSS1lCc0FtRVJiVTFDZ1FlWEZDdnVzXzAwdjJtUlg3R0VUZXJVVHQ4dU90elloOXBTeTZiWkNnTHk2UF9hVmRMZHFPQ1ctdHhSVm5nTzZ1dGJJZDJwTFZ4eTRGVHZpYXZyREo5eU11SzhSVnF0NWNzMVQ3NHktUUtIRGFUeWhtRWxONnlPeVFjVmUzbzIwcEFORXBSMlFlaUs2aXpvaVFOZw?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季25周年！10/31浪漫登場～假日免費接駁、免預約賞芒",
-        "source": "葛瑪蘭新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUMmk1TUJjOFMtUU5mcEt5NjhLRHNVR3gwTUxSdDlqcmFTRTNabTRZRUFGNk5xZC1QNVpYUGxBc0pwczJLenJiVTdmYllzSVhGdjNjTGxIUQ?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季玩新花樣！10/31開跑 免費接駁、市集、限量徽章別錯過",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0tUUHNiZFlJeUx1SHU2NEFER05UZnJoRWROczJuRXhDanM3ZnEtSzhnMHNBZGhfWnRwXzl2SDUyaFExa3oxaUotbXowOHhraDVmczBDdzg3WnZ0OXFyelVTTjFzak85WUJpS2tIUWZNN2NkUmNEZk1SOFNabjU0R2l3?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季25周年　10／31起「假日接駁車免費搭」",
-        "source": "ETtoday旅遊雲",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4d1ExbkppTXBzQU5oN05Sb25oaUpNbEhvcVlRNlAyd2U2RVVsLXhhbDBOaGpyamVVV0VkSl9iZnNKNDN2bDVzQUNQNTJzV2MwQkFWeHg2b2ZrUdIBT0FVX3lxTE05ZzA2OENFczE2UVpBZ2FvUTExRURwV041LWs3TmhFQzlLX3A4MW9iTDJ4akJoYkwwMS1XQktSVU9mQzltUXNyUzZZOU9lOFU?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季歡慶25周年 10月底起假日免費接駁",
-        "source": "中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Oa1ZJY05oOEVneE5vcGtRdVAxYmtoVjRfWlRyTmFuSGkxcGNVeW9DZ1FVNURFQXQyY1Z2S3JwcUNYOGZfRHlWUDNVaXczdkVNV2c?oc=5"
-      },
-      {
-        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE1jN05COUdGcnFDY094VlJTMVRNaHRFSWd2NFVhTGlOcm82ZmlpVndmbEI5TjVYbldSanFySHZnMUp2ajQ3TFU0dDB1VWJZTmdMRk5sWjZhYWhtcEE5aG1EOVlIQnA2S05hZ0gyWTVGNi1GcTBPcV9lbGplclFkNQ?oc=5"
-      },
-      {
-        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
-        "source": "udn 女子漾",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90U0lHTUxDdVVKamlyX2ZtbFhyUkFOZEgySGRaVTRIVGp6aHgtUzgzalBWMDkzbU9tTXhnSVdldDNOLWNlTUcxdE5DelZHZWtCWU80U2hkMXhwb2VLcnZCM3lB0gFiQVVfeXFMT3RTSUdNTEN1VUpqaXJfZm1sWHJSQU5kSDJIZFpVNEhUanpoeC1TODNqUFYwOTNtT21NeGdJV2V0M04tY2VNRzF0TkN6Vkdla0JZTzRTaGQxeHBvZUtydkIzeUE?oc=5"
-      },
-      {
-        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUkFFWXhiMTY0d1hETVpHRlRPTkI2dkhxLXctajgtczBPRWY4RlZ2LWdPam50RVV1aV8zR1FVYXg5cjRtT19FNlBGZnlDdThPYmRheWJFY2NvS0didmc?oc=5"
-      },
-      {
-        "title": "[遊記] 淡蘭古道北路全段O型三日",
-        "source": "PTT Hiking",
-        "link": "https://www.ptt.cc/bbs/Hiking/M.1791989242.A.BB9.html"
-      },
-      {
-        "title": "草嶺古道芒花季10/31登場 推古裝體驗昔日旅人氛圍|藝文臺灣",
-        "source": "僑新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yS0pyaWJ4bjA5Zk5mejFPRGlOcldaY2poZjR5U0J4dTc3UGxVTWtCTW91cTU1RTVwTFdfR1RaRU1TbGE3N3lGX0tjbw?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 古裝旅人穿越時光 | 青年日報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MbWxUQWZINWFNSGVHN2RrWl80QmlUMmZGeDNLWDJpYnJrWThQWTdhSnVJZE5kSmRaTnFBM3lWQ2lTZ1Y2Yzk0TFlUUXZGbGJ5Y2ZfN1lQMnRzVUlTdTl1NEpsTHl4SVdZbVBTM2E0NUVtNm9yR25z?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季浪漫登場！賞芒、古裝體驗、泡湯旅行 活動玩法全攻略",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTFFadnV3M2VLcER1bi1yVEFGMWNPRWo4SC1xQXpLeFRkM24wc2NROUNaUkhPRENRX1VjZkZoUkVKUmMwanEwanJzVDVKMnBUMFZ6ZmJYSV9KOGlUeE9lMlBjVlVVU3NpREJ0UHdsY1FPMjB0dENPdWcxUVg3RUFrRGlKSzJfUEVZZWNhVjE5eExmS0J6bFZPenl4N1JuUEpZYllaWnhlSVVqODVwSTNCV3M1TndMa1ZHalpkYnZRblJHRjJEbWdHY01DbkdvelloZlA3OHBONWxvUU1UVmx0SmQ3cWtyV1UtamZlTHctbzAtTXo4WjhCcVF2RlF3bVNNWUpIM24wSWt2cmJuVkN1NTIyZG5DNXd3SnRfbUctNjhrT0lKd3JqbHFiUlNzTGo5dFg0SkJtalBlOW1Lall0QkJwd2ZPa1hCN1huUGI3dll5eXlLa0FoRzhBMjVSanVCbEpaQTZ5cFpicmNOSERKSmR5bTU1R0wwV3dkNnBxT2diNzNmcV80aFBESUNHcV9Ta2wySzhmaFd1V09ZNE9GZjdaYmEtUUth?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花盛開 邀金秋健行賞美景",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVUJxc1FWNHF6aWFsRUdFX0N3R09NeWRxRjA3VnRxSjU2WFJLS18xT1ljaHd1TWYzSmxuMjF0bC0tZWEzVHFFQ1ZmY3I4NDhyR2dzVnRNQ05obzVSa19TNS0xWTlrOFNhZmVVd2lDX19NcHZGRkNScGFWci1PYzdqUldBN3hkTFJZX0J0SW1aMnQ1OTkweks5RV9zQnV4X2tDMHJQc0MteEh1SmpVTWhsSVgzR0w4cmI5enFfcFJqc1JPQXV2ZDd3cWp0SnV6UkZaajFSYnRPUXVlT2NoaDNJaWZva0pzYnBLM1JFalVpOWNsaHNBU19vZDJwUm5XbUI0Vk1ILWppU0dUSDNvcnZ3YXF3alU?oc=5"
-      },
-      {
-        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
-        "source": "udn 女子漾",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoT2FRYkRja1dfdk0tbUhjYVYtTUxxenRZcWVncnY3enFDT1VYdmE0WUNwcUQzLWJjOGRtX1VCVFdXTHlKNUxRNXBUU0k4NC1DckJ2TV81b1B3QmxQ0gFiQVVfeXFMT3RTSUdNTEN1VUpqaXJfZm1sWHJSQU5kSDJIZFpVNEhUanpoeC1TODNqUFYwOTNtT21NeGdJV2V0M04tY2VNRzF0TkN6Vkdla0JZTzRTaGQxeHBvZUtydkIzeUE?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季迎25周年 10月31日起假日免費接駁",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQVRyNHloNnplc0h2ZEJNZlZSZGRtM2FQLUhTNHIwN2xfLVdQcFBOTUFrVkxtODNTakFOcEdrUWFMX18wdi0zRkFEeTE0S0JpSjFVejdGUlI1RjJxaU9qLVBxbHliOU5ic1BhcnF6c3JJeGJQX0ZKcjlvLXFHYkFrZlg3VTZ4cDBmMTk5eEZpTWF5amE1Rng4emNoa0k3Vmh4N19PTGE3V2lDRGF0aFREU1pGVTNzTy1Lak5iYzF0WGFseFNIaS1MSng3UGVoeGdaTFBiTVBSUHdXbmtJdFNvQ21oWWp1YW5vMmM2ZHVXVWx4WVRCN1V1THRIRHEwQjI0SGJKWlJGUjJZR1Z0R0JJWHpkRmc1LS04VDQ2VE1Rckx0NWV0ZDBNcE9oYy1PSjlIZzBtZ1paUmlaNmdfdXJqUg?oc=5"
-      },
-      {
-        "title": "薔琵重創草嶺古道「全線封閉搶修」　官方：芒花季確定延期",
-        "source": "ETtoday旅遊雲",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVaDhONzNqNHZVUVYzMTdhWklsREZraVJLUHhpUUNJSlJMblVwZTdUc1FrMzdwOEY4ck5WM1RqLVFhTVlsSjdoREpoMmwyNnV0emRHTUJDMVRJQdIBT0FVX3lxTE90NmJpNGJ1SU9XRzRMaUNqRXQ1UGJJWFFhREhpbkYzakZPbDN2NTc1dzgtWE1Gb0RjbjJSNjU3VXhLY0ozWUlTZi1COUZlSDQ?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 自然美景與百年歷史交織的秋日魅力",
-        "source": "Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rMUpMcmFlMmplRi1UNXBsXzZlTTdLbVZDcHhLdlhBYmJmcWNFSWJPb3A3eUJYUnJpRHIxYXNnbTVtOTVodlFJVHpZNUw5RTVlZXJwN1AyaUdwU1JSdmtvUg?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季延期了！颱風造成步道設施受損～活動改至11月14日開跑",
-        "source": "葛瑪蘭新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52TUhQYjRUaXQtdnZpLXFPaUJMR3VVcm9FLWthTzV0Z1ZOWG1nUkpsTjlaWFBUd3QxMW1fU2F6d0MyY1R1dTBXanVzXzZSamE1dE8wUFVfcw?oc=5"
-      },
-      {
-        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
-        "source": "udn 女子漾",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuMmZaM3daSk53d3ExSHB3aU5uZTUwam5WQ1M2b3poODNvdnhiUEc2V0RWUlRtNmxlV1ZBcDhULW1iUGVYUzk1eENjODhER1VLcFowVHVUNkpkRkE20gFiQVVfeXFMTzBXbzh2MmdYb21IWXBvWjNXdkdrOFJhQjFwYjhibkEtd29scjgtQ19nenlwYWFSRFdqZUtaWlpmMDJncEx4SUdwUVRzMUZ2bUd4NDRXaXZEMHN3aXpuaHVZRkE?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季活動開幕日 延至11／14日",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTGh3U2VfeFpOTXh4MWFiejZWTUdSSmt0cVQyYlhqWThEUk1iYnR4a0JVNzZleWo2cjZkZjcxY1l0cEdFNjlmc01VdnpaVzJVQ1RoTUUydGd6N21fWWs2bFQtWktodlJieDNXZkxwSG8xZi1oZzluMU1RenZHdlU3Vjg3VXRkbjVIZzNiUFdNSkZtdGRVVVRQVjdpVDN0TEFNWVVZLTJVYzZCQjBNZ25MRzZuekM3QTVMcnYzUm9GeHc3cmtLU0kzMlR6bXJmVXAtZERTbExzLXc1ODRVQjFCcHVhWGNZdTFURXJSbEM2MGhZalh5ai1Jdl9BTHdQQkRFcUVNeWtCSnJESjdPMk5J?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 因風災延遲",
-        "source": "人間福報電子報",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wYmtFT05PUjh1a0dOcms0cDg1Tm0tTEl0SkhsTjlOcEhhTXVpU0VBNWVCbC11VWpPdTJGbUticmxkZjh0ZG0zcEdscG9Rc1R5cTNIaEdxT2Njams4aWFiX2pSY2ozMDA?oc=5"
-      },
-      {
-        "title": "2026草嶺古道芒花季",
-        "source": "觀光署活動資料",
-        "link": "https://events.necoast-nsa.gov.tw/flower26/"
-      },
-      {
-        "title": "【2026草嶺芒花季】路線難易度推薦！接駁車/公車交通一覽！活動時間資訊",
-        "source": "吃貨瑪莉",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBRaHlxSkVKbmdTTmpncl9tMFBkWUN5alF2allwR3N5NTJJeksySGUyTUVNRk5EeHoxcG5paQ?oc=5"
-      },
-      {
-        "title": "【2026年11月活動推薦】新北耶誕城、日月潭花火節、草嶺古道芒花季...全台熱門景點報你知！ |【玩樂行事曆】",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPSGJORmdOdTZISC1FOXBkd25DWUJmdDNyWTdLZndxajdwVmg1UkVwanl6S3p5ZklsMWh3UURJUGlvWWZzb0U4V0FDbVRYUEtxNlNObFBmZnN5bWJpMnEtLTJxYWF5MndWSkFyMEZnVnNwcXMwMXJuM3JGR3JPYm9wbmc5VUlqZWI4TjZKXzFXWjdkSU0yRFpNanJiVW9xQUNOQ3R6SWdrLUk5Q2FRZ19XenptSUVDaGd1VXdDaUxjMTBYb2RSbWJnUzVMOHdlMWE3RWhEa3hxNGJjUF9LUVo2enFDWW4wa25iLVNleFRNdjZIYThIMjNPeUNUUkV5TEFSZEdseGk1Z3hvdlF1V2ttTWVKTWE1NGstemhkN0duRHZtempnOVdya3o2MURuOVJVamJMRmJRVXBRRDY4VkhxQUJtaEQ3eFhEXzNRSXFCMjJUbU1rc2VFaU5vMTFIXzA1akJ2cW5JRFBId0ZYbXRfQURmV3RYNUdNVXNoX0F3RWdGVGgxcDdmV0pFRlg0bjBrSDk0dGQyRGtLMEZOUUo5T0daSWxmOGNtVFFEelBsQkZXSFhyVDhoTWhwcVh1eFVLcDFwNGY2ejJaSWQzNWx6MHZJN1JZUDdKRXhEYUJDSzJGMVhYVGRUWnRRTEFLYkhSejBjbVJoMlZMYUxhSW1Sd0ltM0FUb0JUOGE3c0dfb2p1WFcyaVRkQVNmWWdqX0RkSGtjVnBpcm11NHdsNjdJckM2emJ3anhSMWppTExyODNKUlZ1UklBd1NEbVlKNEVwS1hleFo2V3NoMjNGcTR4NnVnMjJTRGxkd2o1eVYxUzJETk5EVHZ3ZA?oc=5"
-      },
-      {
-        "title": "2026草嶺古道芒花季登場！25週年免費租古裝、集章換徽章，假日免費接駁與路線",
-        "source": "TRAVELER Luxe旅人誌",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GRGtoaGRwejNJTEJTWm43cFBaTmRFaGxRY3RfcTM4bm1yN3QzUHVPbjR1QmlZX1JlNkttZS1TWUpPWUNsUkVHd3pMOUc0Y1BvbVM0LUZ2d1BPWG55WFNfMw?oc=5"
-      },
-      {
-        "title": "東北角草嶺古道芒花季25週年光接駁遊程串秋冬慢旅- 瘋台灣",
-        "source": "觸mii",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QOVlIUXhIbl9vNXBWN0xjaThfNkgwOTI3ZnlzaGI4d2FvX0xXSWxGMVd6UVhUb2duSTdSaHlkdHJEc0ZMX2ZwdXpnbzZ5REs0UDBNNkM1cXoxS3h0dXUxUU9rSXc4VlpzdGFSeA?oc=5"
-      },
-      {
-        "title": "【觀光】秋遊東北角草嶺古道芒花季 11/14登場 假日接駁、特色小旅行與集章活動全攻略",
-        "source": "正聲廣播電台",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mQS14dlFPaS1TMVFQeHRNbnFFbGQ5dUJQMFZrd3RMR0lyeXJmOXVLQ2NubzVKRVVqcmVNSTZpaTQyeDl4?oc=5"
-      },
-      {
-        "title": "基隆草嶺古道芒花季至12/13",
-        "source": "臺灣導報",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QaDJ0SjJVZmdYNlhzbncxeGttSkxaM0NQOTA2b2VGZUt4c2FTUVcyWjEtZWdpZ0V6TkV2TnZVY2R6aG8wVkNpc2J3b2tFWWg4TmNwVg?oc=5"
-      },
-      {
-        "title": "草嶺古道芒花季 到13日止",
-        "source": "臺灣導報",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IR1hnT0VuZVdmZ19FYXN0UXJwV2czUklxNXhoZ1Y1ODA5THRWZm5mWGtEUjhNb0Y2TXBvcXMtdnNibzNDbDJDY3BKWEQzbksxcVhBUQ?oc=5"
-      }
-    ],
-    "id": "1de68b3a",
-    "first_seen": "2026-10-13",
-    "last_seen": "2026-12-02",
-    "region": "北部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 5,
-      "buzz": 5
-    },
-    "score_value": 4.5,
-    "score": 5
-  },
-  {
     "subject": "楓紅",
     "category": "foliage",
     "location_name": "阿里山國家森林遊樂區",
     "county": "嘉義縣",
-    "lat": 23.51,
-    "lng": 120.805,
+    "lat": 23.5106,
+    "lng": 120.8048,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-27",
     "date_end": "",
-    "est_end": "2026-12-15",
-    "est_basis": "11/27報導楓紅正盛，高山楓紅通常再維持約2–3週",
-    "summary": "阿里山楓紅正美，選後正適合上山賞楓。",
-    "lens": "70–200mm（楓葉特寫、壓縮林相）、24–70mm（步道與林鐵構圖）· CPL",
-    "tips": "上午側逆光讓楓葉透光最紅；假日人潮多，建議平日清晨入園。",
+    "est_end": "2026-12-20",
+    "est_basis": "11/27 報導楓情萬種，阿里山楓紅通常延續至12月中下旬",
+    "summary": "阿里山園區楓紅正盛，可搭配林鐵與森林場景取景。",
+    "lens": "24–70mm（步道楓景）、70–200mm（楓葉特寫）· CPL",
+    "tips": "上午陽光穿透楓葉時逆光拍攝效果佳；假日人潮多，平日或清晨前往。",
     "appeal": 4,
-    "appeal_reason": "高山森林楓紅色彩豐富",
+    "appeal_reason": "高山楓紅搭配森林與林鐵，畫面豐富",
     "articles": [
       {
         "title": "阿里山秋楓漸紅、雲海火車伴景邀遊， 但提醒觀日步道11月1日起將封閉1年",
@@ -945,18 +628,18 @@
     "category": "flower",
     "location_name": "鵝尾山梯田",
     "county": "臺北市",
-    "lat": 25.121,
-    "lng": 121.56,
+    "lat": 25.153,
+    "lng": 121.527,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-27",
     "date_end": "",
     "est_end": "2026-12-31",
-    "est_basis": "報導指12月賞波斯菊、2027年1月接力賞櫻",
-    "summary": "鵝尾山水田梯田波斯菊盛開粉白花海，有稻浪棧橋，明年1月接力賞櫻。",
-    "lens": "16–35mm（梯田全景）、70–200mm（層疊梯田壓縮）· CPL",
-    "tips": "上午順光拍梯田層次，傍晚側光拍花海立體感；山區小路停車不易，避開假日。",
+    "est_basis": "11/27–12/2 多篇報導盛開，報導稱12月賞波斯菊、1月櫻花接力",
+    "summary": "鵝尾山梯田波斯菊粉白花海盛開，串聯聚落山景，可從稻浪棧橋觀賞。",
+    "lens": "16–35mm（梯田全景）、70–200mm（花海壓縮）· CPL",
+    "tips": "上午順光拍梯田層次，傍晚逆光拍花瓣；山路窄，宜搭公車或早到。",
     "appeal": 4,
-    "appeal_reason": "梯田花海層次少見",
+    "appeal_reason": "梯田花海配山景，畫面少見",
     "articles": [
       {
         "title": "鵝尾山梯田花海盛開 賞花一路到2027新年",
@@ -1062,6 +745,16 @@
         "title": "冬日限定美景！台北士林「鵝尾山」化身浪漫梯田花海！",
         "source": "PChome Online 新聞",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblp0dndLR2o1RzZHQ2h3TTJYTXFwQ1RhSS16am42RG00Y0s3d2VWUHJMVzM4RW94cWpzLVY5NWNsdm9nT0l4TUlLdGExOGwzRzM2RjdPcmJ5ZEZqdzBRS1ctV0VDWWtuZk1lTzRvV2pvQVVVMXJNaE0tcV9EZ1VYLTN6RVRCQjdMRGN0Rw?oc=5"
+      },
+      {
+        "title": "山間的梯田花海 鵝尾山水田的波斯菊已經盛開",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MeE1BNmlaaGJFdEszTUZ3SnIzXy1uaWZPRTVnWmtZOFBCUExSNnNJUzlPR1pWaThZMHI2cnQ2emQzM0tMQV9YaUZtS012LXF0UWc?oc=5"
+      },
+      {
+        "title": "山間的梯田花海 鵝尾山水田的波斯菊已經盛開",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MeE1BNmlaaGJFdEszTUZ3SnIzXy1uaWZPRTVnWmtZOFBCUExSNnNJUzlPR1pWaThZMHI2cnQ2emQzM0tMQV9YaUZtS012LXF0UWc?oc=5"
       }
     ],
     "id": "ffe350b3",
@@ -1231,15 +924,15 @@
     "lat": 24.91,
     "lng": 121.14,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-29",
     "date_end": "",
-    "est_end": "2026-12-20",
-    "est_basis": "11/29盛開，太陽麻花期約3週",
-    "summary": "楊梅太陽麻黃色花海盛開，可與落羽松林同框。",
-    "lens": "24–70mm（花海與落羽松同框）、70–200mm（壓縮花海）· CPL",
-    "tips": "低角度讓黃花作前景、落羽松當背景；上午順光色彩最飽和。",
+    "est_end": "2026-12-25",
+    "est_basis": "11/29 盛開，太陽麻花期約3-4週",
+    "summary": "黃色太陽麻花海盛開，可與落羽松林同框。",
+    "lens": "24–70mm（花海與林）、70–200mm（壓縮層次）",
+    "tips": "下午側逆光讓黃花與轉色落羽松最有層次。",
     "appeal": 4,
-    "appeal_reason": "黃花海配落羽松，色彩對比佳",
+    "appeal_reason": "黃花配落羽松，色彩對比佳",
     "articles": [
       {
         "title": "桃園楊梅秋冬秘境！太陽麻花海盛開 同框落羽松林超好拍！",
@@ -1321,17 +1014,17 @@
     "location_name": "梨山",
     "county": "臺中市",
     "lat": 24.255,
-    "lng": 121.247,
+    "lng": 121.25,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-26",
     "date_end": "",
-    "est_end": "2026-12-20",
-    "est_basis": "梨山楓紅往年約11月下旬至12月中下旬",
-    "summary": "梨山賞楓與燈光節同時登場，12月開放公車預約直達。",
-    "lens": "70–200mm（楓葉、果園山景）、16–35mm（燈光夜景）· 腳架",
-    "tips": "白天拍楓、入夜拍燈光節，腳架拍低ISO夜景；山區夜間氣溫低需保暖。",
+    "est_end": "2026-12-25",
+    "est_basis": "11/26 報導賞楓與燈光節、12月開放預約公車，高山楓紅約持續至12月下旬",
+    "summary": "梨山賞楓結合燈光節，12月開放直達公車預約。",
+    "lens": "70–200mm（楓葉）、16–35mm（夜間燈光）· 腳架",
+    "tips": "白天拍楓紅、傍晚藍調時段拍燈光節；公車需預約。",
     "appeal": 4,
-    "appeal_reason": "高山楓紅加燈光，日夜皆可拍",
+    "appeal_reason": "高山楓紅加夜間燈光，日夜皆可拍",
     "articles": [
       {
         "title": "不用再繞合歡山！搭公車直衝梨山賞楓、看燈光節 12月預約開放",
@@ -1407,18 +1100,18 @@
     "category": "landscape",
     "location_name": "隙頂二延平步道（嘉義雲海季）",
     "county": "嘉義縣",
-    "lat": 23.47,
-    "lng": 120.7,
+    "lat": 23.471,
+    "lng": 120.697,
     "status": "ongoing",
     "date_start": "",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "阿里山雲海季正夯，12/5番路另有冬季茶會主打雲瀑景色。",
-    "lens": "16–35mm（雲海全景）、70–200mm（雲瀑流動）· 腳架 · ND減光鏡",
-    "tips": "傍晚雲瀑翻越山稜時用慢門拍出流動感；午後起霧可等夕陽破雲。",
+    "summary": "阿里山雲海季持續中，可結合高山咖啡莊園行程。",
+    "lens": "16–35mm（雲海全景）、70–200mm（山稜壓縮）· 腳架",
+    "tips": "傍晚雲瀑與夕照機率高；雨後放晴、濕度高的日子最容易出現雲海。",
     "appeal": 4,
-    "appeal_reason": "阿里山雲海、雲瀑壯觀",
+    "appeal_reason": "雲海與山稜，景象壯觀",
     "articles": [
       {
         "title": "秋遊隙頂雲之旅登場！ 二延平賞雲海品茶香",
@@ -1604,6 +1297,11 @@
         "title": "2026阿里山四季茶旅-冬季茶會",
         "source": "觀光署活動資料",
         "link": ""
+      },
+      {
+        "title": "不只賞雲海，更要吃美食！嘉義阿里山6家特色餐廳 高山茶香、山產料理一次收藏",
+        "source": "樂上新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CV21yeHBSQ3JRVVNJOHpHYTVaS0dPS0RkczdMa0t2R0tmWWh0NUM4UTc5LUNsM29rQm44dzFBT2VHNDQ3M3hORWdVMGc?oc=5"
       }
     ],
     "id": "30de66bb",
@@ -1659,18 +1357,18 @@
     "category": "flower",
     "location_name": "新社花海暨臺中國際花毯節",
     "county": "臺中市",
-    "lat": 24.157,
-    "lng": 120.81,
+    "lat": 24.189,
+    "lng": 120.809,
     "status": "ongoing",
     "date_start": "",
     "date_end": "",
-    "est_end": "2026-12-10",
-    "est_basis": "往年新社花海約11月中至12月初",
-    "summary": "新社花海與花毯節進行中，停車場已全部開放。",
-    "lens": "16–35mm（花毯全景）、70–200mm（花海壓縮）· 無人機需依規定",
-    "tips": "花毯從高處俯拍效果最好；假日下午車多，宜早到。",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "新社花海花毯節展期中，停車場已全面開放。",
+    "lens": "16–35mm（花毯全景）、70–200mm",
+    "tips": "花毯從高處俯拍最好看；假日下午車潮多，宜早到。",
     "appeal": 4,
-    "appeal_reason": "大面積花海與花毯圖案",
+    "appeal_reason": "大型花毯圖案與花海",
     "articles": [
       {
         "title": "來新社採果賞花解鎖季節限定玩法| 雜誌",
@@ -2345,18 +2043,18 @@
     "category": "event",
     "location_name": "阿里山林業鐵路（楓度翩翩賞楓列車）",
     "county": "嘉義縣",
-    "lat": 23.51,
-    "lng": 120.805,
-    "status": "upcoming",
+    "lat": 23.48,
+    "lng": 120.45,
+    "status": "ongoing",
     "date_start": "2026-12-01",
     "date_end": "2026-12-31",
     "est_end": "",
     "est_basis": "",
-    "summary": "「楓度翩翩」主題列車12月限時5梯次，可拍林鐵列車穿越楓紅山林。",
-    "lens": "70–200mm（列車與楓林壓縮）、24–70mm（車站與月台）",
-    "tips": "先查清楚梯次發車時間再於沿線卡位；連拍模式捕捉列車入鏡瞬間。",
+    "summary": "「楓度翩翩」主題列車12月限時5梯次，12/15第三梯次開搶。",
+    "lens": "70–200mm（鐵道壓縮）、24–70mm（車廂與楓景）· 快門優先",
+    "tips": "先查清楚各梯次班次時間，在沿線安全處預先構圖等車。",
     "appeal": 4,
-    "appeal_reason": "林鐵列車結合楓紅，畫面獨特",
+    "appeal_reason": "老火車穿越楓景，具話題性",
     "articles": [
       {
         "title": "訊息專區-最新消息-楓紅啟程！阿里山季節限定賞楓列車11月17日開放訂票",
@@ -2629,15 +2327,15 @@
     "lat": 23.555,
     "lng": 120.43,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-12-01",
     "date_end": "",
-    "est_end": "2026-12-20",
-    "est_basis": "12/1報導花海盛開，約可再維持2–3週",
-    "summary": "民雄鐵道旁粉色花田盛開，火車穿越花海畫面浪漫。",
-    "lens": "70–200mm（火車與花海壓縮）、24–70mm（環境構圖）",
-    "tips": "先查台鐵班次時刻卡位等車；勿進入鐵道範圍。",
+    "est_end": "2026-12-25",
+    "est_basis": "12/1 報導花況佳，花海通常約3-4週",
+    "summary": "火車穿越粉色花田，構成鐵道與花海同框。",
+    "lens": "70–200mm（火車壓縮花海）、24–70mm",
+    "tips": "先查好台鐵班次，用高速快門凝結火車；請勿進入鐵道範圍。",
     "appeal": 4,
-    "appeal_reason": "火車穿越花海，動態畫面",
+    "appeal_reason": "火車與花海同框，構圖獨特",
     "articles": [
       {
         "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫！",
@@ -2653,212 +2351,6 @@
       "appeal": 4,
       "timing": 5,
       "buzz": 1
-    },
-    "score_value": 4.1,
-    "score": 4
-  },
-  {
-    "subject": "北金牛座流星雨火流星、冬季星空",
-    "category": "landscape",
-    "location_name": "恆春半島（墾丁）",
-    "county": "屏東縣",
-    "lat": 21.95,
-    "lng": 120.79,
-    "status": "ongoing",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "恆春半島拍到北金牛座流星雨火流星，12/14雙子座流星雨極大期也值得期待。",
-    "lens": "14–24mm f/2.8（星空廣角）· 腳架 · 快門線 · 除露帶",
-    "tips": "ISO3200、15–20秒連續間隔拍攝；避開月光並遠離光害。",
-    "appeal": 4,
-    "appeal_reason": "南台灣暗空與火流星",
-    "articles": [
-      {
-        "title": "搶國旅補助 首選恆春半島秋冬星空",
-        "source": "信傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fTVMxRzlfVE9TeGhIdHNUOUd6NGxTd3I4cEpJS1lQM3FFRGt3VXR0RTUydU5FQ3NnVndfQVZYeUw5WTliektjNnJHR2pBQWpqSGJUSFN1dnV0dw?oc=5"
-      },
-      {
-        "title": "搶國旅補助！小墾丁邀南十字工作室專業星空導覽 追尋獅子座流星雨、仰望七姊妹星團",
-        "source": "台灣好報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ickhHaURKai0tVzhLcmRuRm9ISVBCLXZ4bGRqMmFzcGRtYk4tVEZrVmZzTVZSU2xCbzRDOGZ5TFB3UXpQTU5sdDJ2SUYtUkVMQ2c0?oc=5"
-      },
-      {
-        "title": "11月天象登場 木星合月、火星合木星、獅子座流星雨",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aSGEzMWIteWRjM1Bub3JoN3p1eTAyVm0yQW9WSy1wQUNfSUNxQkIyNlo5RE9xWnZlZElBME9sUF9Dcnh5TlEyZk5fRWc3TFh3X1E?oc=5"
-      },
-      {
-        "title": "今夜賞「月入鬼宿星團」　獅子座流星雨中旬接力登場",
-        "source": "ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QWjRMU25mZjhiQjN1cGtST0QzMjlnaWtSU2h6NDJVbWUxREdiWFJsNHI1M0dyTUV5WmZYczBnSkxxVXFIbjRJcGF0RjUzc2R0eDFOTXJqNDhHMXBzdXfSAUtBVV95cUxOWkhLWEw2TWt3ejdaYURBM1NGRkluTVZ4Z0MyOUZ0YzE1SXExOGhYNWFQZ1ZpLUFnX0dhZFRHb1hjU2VYcldqeEZJRWs?oc=5"
-      },
-      {
-        "title": "11月夜空雙星伴月 11/15火星、木星相會 11/18獅子座流星雨極大期 | 青年日報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS2hjNGtUZ2NUZk1JSHlFVXppVUJrVk9jUXdYZkNMMFV1MEp5OWQ3dEZfYjM3R0xCVE83TW9tdzBTeFVSa1BDZUdIZmM0MG5kYWY5X2xR?oc=5"
-      },
-      {
-        "title": "11月流星雨接連登場　南金牛座或現「火流星」",
-        "source": "Sing Tao Daily 星島日報加拿大",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdnhmeHZGZlM4MVBHRVlYWlpnLUtMaDVOYU81YkRJMU43V2VnUzdUc1djSThEQXZqc0M2dTRzQXFUNnJFS3p0Mko1UWg0YkpQRTRReExySU5CMlExRF9XcTJfcTdTMkstOG9LdF85R3pKTVlGSWdBcW5kNHdTcF9tRjdfcFZZUEZPNE5EMXRsRU4zUzdRMm42dHlzRUJYRmFCWEwwVlhCSjJhaUpTVDFIZ094Zk1VVXdMQmdTYmR1TUNfNHY5d2FSajlpN3ZCODM0YzlnOFFkVVNjZ01qSHczX0RHNFZuM3J6eWZEN2QyMElKMzM5LVNYZXc2MHJ1Z1VWQXFPcy1RWGVKemVIMnhGYTU0RE11WUFzd25HNndiR0ZhVlEwcWk0a1dCOEh6NHBvcjdTTTIxY0Jibk5vaTNIeUtLdVctcmtFS050d2wzb9IBjwFBVV95cUxPeUpRMlRnLXZvbzlmY0V4OExoOTh6ck5UNFRPMnBqY016aW1SLUhUNDg4MnFRdWQzQm9NZWdWeGdORmhBX1pSeHlBdWgtVFN4S0xGcE5IX3RsM25JZldLQlV5THVWOEVZRVJ6dmxhVW1YUVdzYXNwUVNUNnZwTU91aXVrLXFzWmw2bTNUc2RBVQ?oc=5"
-      },
-      {
-        "title": "天象預報-2026/11/18 獅子座流星雨極大期（ZHR~15）",
-        "source": "臺北市立天文科學教育館",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXdQRmkxT19RdTI0OUV5QkxTSkJxYVpRbHQ1VkRpdjg0YmVfUk5UMHZRN21xdjFsSlVKZGhRSjFscEtOOXV2QW56bC1XcGc0VFFHWWlQMmJxSU1nOWNmUWRMc1Z3OC1zRFFKSnVlZi00eDQwbm5oUG5qTmh4Mlh6MGl4MkRCTGtlLVFJc2FnYUJrbU9JUU9zMVV3WF9fTlEw?oc=5"
-      },
-      {
-        "title": "十一月夜空雙星伴月！火星、木星相會，獅子座流星雨接力登場",
-        "source": "臺北旅遊網",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yRm5jNVdtdlVRb2tCNy1ZZFJCQTBIY1VsWVB5MkJ1VWg5SGU2ZThNNVNnTWxMaGk2SkQyMGxJdXFDcFZYcDcwLWYxaG1TSGpHQ3hIdVZva0JoY2ZrNllF?oc=5"
-      },
-      {
-        "title": "11月的夜空將有三場流星雨",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUdIBZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUQ?oc=5"
-      },
-      {
-        "title": "獅子座流星雨將在十一月為夜空增彩",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cE1zb01HemdTWU5OQjdLYlBtOVBGUmRVSTFQRndienRFandjcnVQdnhRZ2hHTk96RzNpeEZqVVdNQlBiV0NwaEVmSnpOWUZyaC1XTjVwZGRzS3VaNWFZR9IBZkFVX3lxTE9yZWQwempHYmE4Q053eG9kaE0teVR5a0REQnk3dEpELW5NdmVGZ2E2bmN3TV9nRVNSU1drTUFzcjJvYkNYTy1qU1NwWXBjdGdLaGRLRVkxQ1ZMR1ZGOFpaMDlmWlRlZw?oc=5"
-      },
-      {
-        "title": "11月流星雨接連登場 南金牛座或現「火流星」",
-        "source": "加拿大星島日報",
-        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOZDVpX1ZjX2NtSjNmU2ZCbjE1LW94OVpGbGxYT3FUS1NhV0QzVENLcGRXUWtFQ1ItRUk3M0RoNWRxb0xQSTFMWXVmbDJueTFveFltMV91S21YYld3YnZaWWxCN0Q5Umg5ZjBSOXhZMExwWmJTa3RTbmROZGFzZ2FSTDZSTlZsalprVm5sNEJnZm92ckFQU2owUTM2NndIUkM3elExN1YybFlZclJKTENwR2hpNU1uLUdBRUFvWUpyZ3V0UDVQSThwWnVyTGxMb2g4YmxIak1OOUY3V3BfaHA1d0M5RXp1NGFSOFhNa3BIYmdmVmpZbFI2dl9aUmhpeWJwQVpoYlRNQnhJTzNJMEwxT0lXODBBTEJwQ3ctRldzLVF6cXIwRk5aUzhtUWV4dy0yS2FoUDNxS1F4QVYyQWNmY3RTN2psRV9t?oc=5"
-      },
-      {
-        "title": "2026年11月流星雨：金牛座、獅子座及其他流星雨",
-        "source": "Star Walk",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IbjFSQ0hHZk03QlpJYUhXOFh1S2s1X1ctSWpQN1FuNWZrX1oyOEpoMWptdjRYeWNOemJxcDNMc2M2bm5kNjF1bGFNT1BGZ2xuam1XcXN3WGRJUHJfTllfTENuN1RwQTh1WE5v?oc=5"
-      },
-      {
-        "title": "今深夜就能看「月入鬼宿星團」 本月將迎獅子座流星雨極大期- 生活新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWJ2dVE1WnVTTVoycS1rY1QwUVFRU0NMd1FweC1lbHRDSkVrTzZXVF9Hb3hnUkNLd1VDeGl1V2I3VVdWZTBuVm1hR3JtR0hUOUs3azh6ajdDbWpYckdnQ3o5cGh4Nk10RWVZUGRPdVZtMTFjdG1OVkxNSTV5Q0MxUTFuNUhha01C?oc=5"
-      },
-      {
-        "title": "11月的夜空將有三場流星雨",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBajRWSVJpcGxpRXdTRnN0eXdHcjZOaE45bXZyZzZiNnk5bGZ2SXhMVkVMVUZYRHZORndITDRUOVhTTjlqVW5ZSkRpLVh6TzZTQ1BfTlBZNFZlT0RtOHN6WtIBZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUQ?oc=5"
-      },
-      {
-        "title": "獅子座流星雨達高峰火木星相伴點亮夜空| 星座命理| 生活",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNFo4akc2Z3pKQy1nVWJrWF9CdDZZT2hmSlc1R2NTVVJJYWVtbl9nUWZ6a2VnNUloTGtMSEJmaHZrdUs0eEx6ZXdPdGtIQWJ0?oc=5"
-      },
-      {
-        "title": "獅子座流星雨達高峰火木星相伴點亮夜空| 星座命理| 生活",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92RjFnMWtqbFgycVlINE80R3hnQVpYdjhDcjlGNDNMbDk3aGhaVzNxX2RJSWpMR0VhQ0hGaURpRWJxd2RhREpWV295ZlBORmliVHkwVlA5Q25FdmFzcDBRbVJvck9xM2ZhcUFEVkl0ZUZ1UTN0?oc=5"
-      },
-      {
-        "title": "11月也能見到流星雨，11/18「獅子座流星雨」現身！最佳觀賞時間、地點，向流星許願4步驟一次看！",
-        "source": "Cosmopolitan",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hoUnE1elhfdGREbklUdUI2N3ZiYS1VRGduZU1aTGhRZDBFUGwxVU5ZenZkeUE5ajNwMlA2TnczQ2NCdlBlbk9tekltUW1ZbmIyRzlJSC1HUWJkMHNtaUQ3d0pyUHZGQ293V0dIZlBGV2xwSk5qb0E1Rm1ya01DZnF1aHhkX0VWamJpbndPVQ?oc=5"
-      },
-      {
-        "title": "2026獅子座流星雨11/18登場！凌晨3小時最好看，觀賞地點、拍攝攻略",
-        "source": "ELLE",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kMTNkT055Yng3bTFrVUdHUkRNVWhOWkNQTDFWVXZCOHJmQ0d0ZEtBYTdORG4xb2E1VUZsYS1reTE0d2hDbGdERXcyNFZmZFBHOGFEVU5saTRpQkllWk5QNnRyY1czU3ktNk5raXJvekZ2cmlCSHBaYWVveG55ck0?oc=5"
-      },
-      {
-        "title": "獅子座流星雨周三爆發！11月絕美夜景　火星合木星、最亮金星接力",
-        "source": "NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FWmxpbE9KS3lhSjdBek9Kek1qVWNQYkJnc2kwRmhNWk5HX3VtZDRGcHdKQlZWYUY2Y2xoQkpDQ0w1Y2JCc21mTXVPNW7SAVJBVV95cUxNbVBCRFY5X2FmTGI0a3JGaTAybFczdUVaZTRVN05pZVk0XzJ0dG8wRU9VRVFKSGlpOE9CTXlkaWx1bk1CNjFNSDg0NHdoMVdjRExn?oc=5"
-      },
-      {
-        "title": "11月也能見到流星雨，11/18「獅子座流星雨」現身！最佳觀賞時間、地點，向流星許願4步驟一次看！",
-        "source": "Cosmopolitan",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVmFSUlhBYmtVczNYbkx2UWZ4M0V6Zk54b0tUZ09mVEJ5amQ5aTJPRldjUWJCOUJ3SG9ocWhjOFNZS1Mtd2lPczBERzMwMDREU3NZejZvZmJQMlVRejkwNC1VazBZMEdzOExiZDlnRVZhVzg1cWp0VWJCcW1iSUtNMnVOX29sTjFGWDVYdXNYS2RKcGFk?oc=5"
-      },
-      {
-        "title": "2026年獅子座流星雨：極大日期、觀測技巧與歷史",
-        "source": "Star Walk",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWmlYM1VDQXFzLUNHaGstaTRtZFoyOS1aekxfT2NZN21LSFpTeGc3QjZPaUF6bTBCWkFJeDdvZllOYUt0SDBFWERha0xkVjVmbWhoRFFkVUlfcFZMeHdNQkFFaVFNdmM?oc=5"
-      },
-      {
-        "title": "11月流星雨本週登場，11/18「獅子座流星雨」最佳觀賞時間、地點，向流星許願4步驟一次看！",
-        "source": "Cosmopolitan",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVS1OR3FoUWJsRll3UFVmVzlzRE1CRmQwNHVzMEdUR2dGNGdaY3AwaXV5Z3hiVE5fUHlFUUpacGI0TlZrUk9WZlpUSTlpbEI3dTU5ZGo0VUs5MUU5eHlET3VQemxMb29hcGZmVnIwWnJnZW5ONFBVLTRvcVpuaWVQVTNGdGtPTGNLYUtpSXV1aTRoM2RN?oc=5"
-      },
-      {
-        "title": "獅子座流星雨本週登場台灣觀星把握18日凌晨至天亮前| 行走台灣",
-        "source": "newsworld.com.tw",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ucy1LWV83QlBkN0xjUWlZLS1UZ1RmMC1ITVhXUG1MSk5STmItVFFUNHp2UDNQSmZ0SDllb2lpb3RJdGliQUZCVVpBN1o3cHA5SGI0Y0xaUjhMUQ?oc=5"
-      },
-      {
-        "title": "今晚這時段看最清楚！2026獅子座流星雨來襲，避開月光的「黃金觀賞時間」公開",
-        "source": "Women's Health",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEFXaGltdDg0MHoyVnh6c0NYZFE2VGhwS2NWWWJRc2M2aE1yelNCR2pHQzU1b3BNVW95MGo0UmZVRWtMd0JyQXY4NnlOMnBiWHFTTl9mbWlJTjdHZldtTlBOaGl5OUdBR3U5ZnA2LS0wUEI4YlhRaDVTRld4Y3RFcmF6UkhkdmFVenZiUVEyX3hOT1VRdmRwTnRn?oc=5"
-      },
-      {
-        "title": "11月18日「獅子座流星雨」最活躍！每小時最多可見15顆流星，想許願就趁現在！",
-        "source": "GQ Taiwan",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBITmpYa3dqd2dzalQ2NFdqLUhZWF9GNW9ycVNHa1VwVHh0Ukh1S01qSUZ1R3owNjY2QlFOZlBxcEY4WmhyZThrUDNwQ3JabmFWSnBIcDcyQVFhQQ?oc=5"
-      },
-      {
-        "title": "2026獅子座流星雨11/18迎極大期！凌晨2至5點觀賞，追星地點、拍攝攻略",
-        "source": "ELLE",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nODJiYW9rem5kZmRuQmdFNmNGbWNJMUNqWi01VUczLUczbmJMdGJZTjdPQ2ZLQUxQZ2FvcFNwS3VPNUp5WDJ6cG85Sk1Lelkyb01yaXhidW16TzFrUEoyYUFQdm9FUElFRWY5eUtXa1d0djVBdFBCWFhTa0h5VXc?oc=5"
-      },
-      {
-        "title": "獅子座流星雨來了！11/18凌晨迎觀賞時機，鬧鐘記得設！",
-        "source": "造咖",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Uc19kSS14Tnk1VzI3WE1Gc0dsRVppazlmZjFRREhpODVhMy1YcWxsX09XMjVweV8tSEIwTURhcWdrc2VTU0R2Ug?oc=5"
-      },
-      {
-        "title": "「獅子座流星雨」11/18登場！把握凌晨3小時黃金期",
-        "source": "TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNlFDSkJFaTBJT1JIVmZ1T09VWmh2dlBRSzRLT2ZaS2NBaXdVazV1SXRTQTJob1d2OHdJNTVKMHhLSi1PZEkwd0xVSkUwQlhNVk5fN3cwaGlZcXFKMGN4VUZUY0x4Ni1jMnF2OEowOVhMWEJCeHRMdlpOcjh2MlBSaHpYUWd4cXhuUVZDWEFMYmE1enRvSXc?oc=5"
-      },
-      {
-        "title": "11月流星雨本週登場，11/18「獅子座流星雨」最佳觀賞時間、地點，向流星許願4步驟一次看！",
-        "source": "Cosmopolitan",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjcxY2IwUUQ2WlhFdHRLN2FuZkludjBWQ1pSeWQ0NkRTa1M1LWpiQ2FHZHluME0wRVAwMzRTVlFJTUpxcE1nMkFTNHBfSFBLYVZFb1lHOUh2WTQtRmc2eFFZUDlXU3J5TFJHWEFWWWl1QkVOMGhmNEx5OHgtVFc1bG9DZnlVVXNqa0Y4N05kZmpraTNP?oc=5"
-      },
-      {
-        "title": "獅子座流星雨11/18登場！極大期每小時15顆　台灣最佳觀賞時間曝",
-        "source": "NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56Y1BaTTVtR1pIRmZZQzZaNlNQT0NDa0VJcmhDR1hGQjVuQWhlMGswWWYwX0k3Tk1kR1JUaGdOZUVrUzNrbmNnYjV1OFPSAVJBVV95cUxPeHlmYkVwaDNIelNNYmFGU004TkNCRk0zbjNKYUwySUluNzQwbDZpWUk1c0ZwXzd1WThIY2dRTFU0clVacGFwOGpsb1R1NG4ycG5B?oc=5"
-      },
-      {
-        "title": "【GQ科普】2026獅子座流星雨今晚登場，關於「流星雨」的科普小知識",
-        "source": "GQ Taiwan",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1BEUXZ6enhhZU1Ld1hJZWJGV0ZoVU9VNkJSb3laMnJDMm5UUXJQZllFNm5DWV9PQjluSTJZaGhmeWpnbjlHb21vVHRQeWJDelZLQnlkN0lOZ0RGSUE5bGFFQWpmaVlkWFF1NUlteUJKeFV5SURRYlJyTTREZFhKRzFXYWg4d1JZbVpTX1V5STNQcjMzVm1lSnVEVVZGVTFvU0pmb2VnTGxkck5oNWpQdw?oc=5"
-      },
-      {
-        "title": "11.18凌晨迎獅子座流星雨極大期！ 附最佳觀測時段及12星座運勢",
-        "source": "香港01",
-        "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOQllZMUpkM1J6SV8yaDh6dE5XcjFFS3hHeTJLU0dRRUtNZk5IeFh4OThuSW1YVVZSX1BRRHdJWndRNndudzA1TUZhTnpoZVUwODdiRF9OdmVld1JjQVBaVy1wcnJjZmJUUkpyamxOZm1RMkxGbUM4WWpNcFhrSUR3ZDVBTjZSQUtxSGJCUWhiY2EyS1l3ZG9ySDVpVTEwYkM1WTN1SzlNWTBKZXAyMXYtaG1JRG9CNzlDcTBXN2RpN3U3MVlRY3c5NWFtbTAtMzNfS0lpVHIxX2hYa0czOHRRcGVuZzJJZUhOU1dGVnhZTTg5c3FET2pjaURLUkgtay1qWEdMdGM3T2lNZWowaVRYRUE1QTg4QUJMdUhfTXgwQlRnZkR0TDhDalJVRWxoMW9waDZROVZPLVdFUFBMendVZmZIamM0cUw2c0ZUNl9RR1N4bzBqdEZ1ell2SGFSUzFxc0JMRlpnaW81UmtsWGtDV3E3SEIwZlFJR0ZuTVVQUzNWLUppMmgzcUd6Z2p4ZFo0S1hHZFhYekFWRlotX2VZeA?oc=5"
-      },
-      {
-        "title": "獅子座流星雨極大期到來- 神州",
-        "source": "香港文匯報",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlcHZjLXRpX09POUxSNGEyXy1sS1pGZG15aWdiRHlJRVQ0dVlySGhqbjhGRWVrVGU0NXNNTnQ0eTRuZWZIeTh4SnpjZW1kWDBZLVljQi1zaEwwRldJblRSODhNdDRWeENMbmZiWEJLSFJFV2htOVpF?oc=5"
-      },
-      {
-        "title": "快許願！北金牛座流星雨大爆發 恆春半島驚見火流星",
-        "source": "民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MdFA4c3lEYmx3bHBPUWtYVXdDdGw4bFpJOG44NFA0eG9IR3JPS2pZYV9qY2Z6dFJ2eTZ2dFpKU2JzOHR2a2dkNUowUC00QlQ3eDFKUVRXenlDVFpTbEw2Mw?oc=5"
-      },
-      {
-        "title": "恆春半島北流星雨大爆發！ 天文迷目睹超興奮",
-        "source": "壹電視",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GWUU1eF9UR2U1eWhmakFxOEY2TGdGNzdhZEtJSDhELXdVNU52Q3d6TXVtVG1qSlluT3lmZGp5Ylo3SmhHcFNMaUNEMXdOell4WDVMMVpmZlFPbV9ZUFExQkh0ZlpWaFdUVWR5ejV6aV85bHFUZFlVUHBmNEpUUQ?oc=5"
-      }
-    ],
-    "id": "f6188855",
-    "first_seen": "2026-10-29",
-    "last_seen": "2026-12-02",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 4,
-      "buzz": 5
     },
     "score_value": 4.1,
     "score": 4
@@ -2891,6 +2383,42 @@
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
     "region": "北部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 5,
+      "buzz": 1
+    },
+    "score_value": 4.1,
+    "score": 4
+  },
+  {
+    "subject": "楓紅",
+    "category": "foliage",
+    "location_name": "福壽山農場",
+    "county": "臺中市",
+    "lat": 24.2431,
+    "lng": 121.2443,
+    "status": "peak",
+    "date_start": "2026-12-02",
+    "date_end": "",
+    "est_end": "2026-12-25",
+    "est_basis": "12/2 報導換上楓紅新裝，高山楓紅盛期約2-3週",
+    "summary": "福壽山農場高山楓紅正換裝，初冬山谷色彩濃郁。",
+    "lens": "70–200mm（壓縮楓葉層次）、16–35mm（山景全景）· CPL · 腳架",
+    "tips": "清晨側光或逆光拍楓葉最透亮；山區溫差大且週末車多，宜早到。",
+    "appeal": 4,
+    "appeal_reason": "高山楓紅與山景結合，色彩飽和",
+    "articles": [
+      {
+        "title": "福壽山農場換上楓紅新裝！漫遊高山收藏初冬夢幻色彩！",
+        "source": "ShareLife 台灣旅行趣",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40dUFJNFVzc19RTUdQeGZTVmVDajJ1VzUzeFNSVzFEcGtCdmd6TUM4Nl8yR3p3N3l5WGk1N3RseWl4RXlxX0V2cmNVT1FOUW0tWVp1WWNOU1daVHAyZTAw?oc=5"
+      }
+    ],
+    "id": "c2a3a728",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "region": "中部",
     "score_parts": {
       "appeal": 4,
       "timing": 5,
@@ -3102,18 +2630,18 @@
     "category": "flower",
     "location_name": "士林官邸",
     "county": "臺北市",
-    "lat": 25.0935,
-    "lng": 121.53,
+    "lat": 25.0937,
+    "lng": 121.5309,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-24",
     "date_end": "",
-    "est_end": "2026-12-13",
-    "est_basis": "菊展11月下旬開幕，展期通常約3週",
-    "summary": "士林官邸菊展繽紛登場並有攝影比賽，入冬可接著賞落羽松與梅花。",
-    "lens": "100mm微距（菊花特寫）、24–70mm（造景）",
-    "tips": "開園早晨人少光線柔和；攝影比賽詳情可查花IN台北。",
+    "est_end": "2026-12-15",
+    "est_basis": "菊展11月下旬開幕，往年約展3週",
+    "summary": "士林官邸菊展開幕並舉辦攝影比賽，入冬接續落羽松與梅花。",
+    "lens": "90–105mm微距（菊花特寫）、24–70mm（造景）",
+    "tips": "清晨人少、光線柔和；可參加官方攝影比賽。",
     "appeal": 3,
-    "appeal_reason": "精緻菊花造景，城市公園題材",
+    "appeal_reason": "人工菊花造景，色彩豐富但常見",
     "articles": [
       {
         "title": "菊展火熱籌備中 綠雕大師作品向亨利.馬諦斯致敬",
@@ -3194,22 +2722,98 @@
     "score": 4
   },
   {
+    "subject": "楓紅、溪谷",
+    "category": "foliage",
+    "location_name": "陽明山紫明溪步道",
+    "county": "臺北市",
+    "lat": 25.1478,
+    "lng": 121.5398,
+    "status": "peak",
+    "date_start": "2026-11-27",
+    "date_end": "",
+    "est_end": "2026-12-20",
+    "est_basis": "11/27–11/30 多篇報導秋意濃，低海拔楓紅約維持3週",
+    "summary": "紫明溪步道溪流與楓紅相映，可聽泉賞楓。",
+    "lens": "16–35mm（溪流楓景）、70–200mm（楓葉特寫）· ND減光鏡 · 腳架 · CPL",
+    "tips": "陰天或清晨拍溪流慢門搭配楓葉，CPL去除水面反光。",
+    "appeal": 3,
+    "appeal_reason": "溪谷與楓紅組合，規模不大",
+    "articles": [
+      {
+        "title": "搭公車就能看秋日限定美景陽明山紫明溪步道泉霧瀰漫如仙境- 瘋台灣",
+        "source": "觸mii",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ZVZRM3pnZUd4VE9Qa0xHeEdyNkNKQVVzMGc1Zkt6X1ZRbTZIVExKWnY4OWVHVHIzRV8zb21HajRrT1gxRzlhOUhRaXJPdGlfcThJb09kRk9XM2RKemFZcmpfNkJOeTBaZ0hlcw?oc=5"
+      },
+      {
+        "title": "陽明山紫明溪步道秋意濃 碎石鋪面聽泉賞楓",
+        "source": "報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQeFRmaEtjVFR4cnlvSGNUVlB5Z2tueVdYNC0zcjRHT2tlVmlrUG5mMmFrWGJVSEFTbkVuVDd3Ukg5YU9jY3VCNW5LRnozOVFXRTdLZXFmQTVjMnJNZXBVRlI1eldSalRWRWJNMGZrSnN2VDRmbzRSU1ZkWFdXb214M2ZkczZoeEE2SV9fdGJBTmlQNmxsQ2t1TjhHek5TUno3ZG1lZmtpSi1haXpicUR5cTlXU3FTdzU1cG9SQk9SRGlLUWtlR0NFT3gyUExSaHVBT3p0RzF4S2RNcmNlY3hTRTNkMDgwZDh4ak1wVkRnRTg2UFdZckpYcTBobzJmeVI1MGtoT2ZxRTkta3E3dGJSU1VZWm5PQ3pvUzh2eXo0QmdvVWRtNHlWbE9LU2dnX0x1OFEwdGR0emNEMVdtenVaQXhyVlE0Y2FoSXMzQkF2aw?oc=5"
+      },
+      {
+        "title": "草山秘境之一 漫步紫明溪步道聽泉賞楓趣！",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVWJNX251Z2lQM3UyZElJbHFFWnVVREdwRms2MDJISElpNG4ydExGcjhRS29BZWw5OHJLNzl3TDFVLTQzUVY1R0NOQjZKcmxja2QzWGFpdlRaUGVPLXhuWW45NUFCQWxZQy1TSEh6MU1UZ0NXSy1sNlljSUhNakhhQXpWR25vSkZ2Q0dZcWpQUFRaNWlhbnM5Q09BNGF0akMycmRJZ2dqSjhmV1NXV3M2ZDRUMTZUOHBtZ2RpOFJZU3BycGJGcUJXTC00WUMybERTd25ZN0Z2ZnRzRHBiVmltaXF0UVhRX25Bc1Q5Q0NDTm03QXlvZVZFN3FkLW5pRlZuMlQzSTlDUm1Ga2kxWktvcXdBVHF5YVhRYmdvQV9GWWY?oc=5"
+      },
+      {
+        "title": "秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQWF9xb1BPWjJhemV5YWQ1Wk5tRTNjamVkYmNKWnZIWkZwSWRPTnlwNWoyWjJBZGc4eFladHBiVng1QVZES2FhUFY4UTMxbjRCbXRXRzZxc1FrSUxIdHNMTDNiRmtRSzRiOTVjMk5qNDZtbGJaVi1kZ25OYXlhQ2hvQ3hDOUtUTEJhbUpnakdFSkZ1R0JrVTd2UTdXcEl1WmtFNHJHdVo4Y0JuS0tfVm51NEtPdXJVZGt2OU9NODZSWjlvWEhzV3pMbXhTMzhTWENPbGRKeWxRYThRR252cjhrdFdmVFUyTjBEX29GejV4N0Eyc1gyTGVjWWREOURDRW1UYkpTX2VES2hxTmNobXdLOTB4cTNYWjhvbWdETU5SYmY2em5XeHZwSDZ3akRSWG43REFoSUtldXlVeV85UHc4eEhsVkd0WHJwNHJ4dHJ3?oc=5"
+      },
+      {
+        "title": "陽明山紫明溪步道秋意濃 碎石鋪面聽泉賞楓",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSDZQNzUwdFBMTHp2XzRZTDJGUzJPY0xuM002MUFzeWJjUDZFbm9UVGZSam5vb2lJRFVrYXBnVlQ5eUNiRDVDbDljOV9DWlBjbkE?oc=5"
+      },
+      {
+        "title": "陽明山紫明溪步道秋意濃 漫步木屑小徑聽泉賞楓、體驗白磺野溪溫泉",
+        "source": "moonvoke.com",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUU0X2gzUVJ6OHRMTXgzVTFmSFg4YXdFT1BuQ1Q5UTd1emdfT1JSZDItSkFyTWt6aEhORVZVM1RpTU96elpUX3hySTVVbmNqVURXY2YyR3ZKX1QzZmV5Sk52QzZCcGh1S2ZmMjFjNWRzRVdXSTYzRE1oMGt3eDdTWTlRa2QxMktUbFBB?oc=5"
+      },
+      {
+        "title": "討論牆 | 草山秘境之一 漫步紫明溪步道聽泉賞楓趣！",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiWlc2WTlsWDRsTTQ4XzZEdzNSSk5xalR6RGRwb3h1LS0yNEowbEg1cUlYYWFMeWJDNElnTGtmZGRSdnJoX0xXdm1HMVBBSGMtZkp0TkhBdDlPeHBXSHhlbjlMM24?oc=5"
+      },
+      {
+        "title": "討論牆 | 秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPN2FJdnpTMERrUlZIbFQ4ZjBJYV9kY3htSUVLbnFUWUJSb2pwMGlxQ0dhVjNVTWZkaTJudW9kY3JFTmo4QnMybGRHa21jQXIybmNISUMzZV9CSmlfRWdFVzJKNDU?oc=5"
+      },
+      {
+        "title": "秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
+        "source": "臺北旅遊網",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vMVp5elJkMEpYZTRoVFFuRVRacGJnMWFDcXNZNGF6SzJ5ajZZWUpaZzFCanE4V0JxVE5JRUp2YjAwdHp4ekQ3bDlFXzdkNnNOU0tlcWU1Vkt1a0VyYVh3?oc=5"
+      }
+    ],
+    "id": "bac91aa7",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-12-02",
+    "region": "北部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 5,
+      "buzz": 5
+    },
+    "score_value": 4.0,
+    "score": 4
+  },
+  {
     "subject": "楓葉轉紅、銀杏轉黃、茶梅綻放",
     "category": "foliage",
     "location_name": "臺北市花卉試驗中心（陽明山）",
     "county": "臺北市",
-    "lat": 25.141,
-    "lng": 121.538,
+    "lat": 25.165,
+    "lng": 121.542,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-12",
     "date_end": "",
     "est_end": "2026-12-20",
-    "est_basis": "11/12楓葉銀杏轉黃，低海拔楓紅與銀杏約持續至12月中下旬",
-    "summary": "花卉中心楓葉、銀杏轉黃，茶梅綻放。",
-    "lens": "70–200mm（楓葉銀杏）、100mm微距（茶梅）",
-    "tips": "上午順光拍黃葉；陰天適合拍茶梅細節。",
+    "est_basis": "11/12 轉色中，陽明山楓紅約持續至12月中下旬",
+    "summary": "花卉中心楓葉、銀杏轉色，茶梅綻放。",
+    "lens": "70–200mm、90–105mm微距",
+    "tips": "陰天柔光拍茶梅，晴天逆光拍楓葉與銀杏。",
     "appeal": 3,
-    "appeal_reason": "小規模秋色與冬花",
+    "appeal_reason": "園區型秋色，規模小",
     "articles": [
       {
         "title": "花卉中心秋冬秀!楓葉、銀杏轉黃 茶梅綻放",
@@ -3239,7 +2843,7 @@
     ],
     "id": "17bd56d3",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "region": "北部",
     "score_parts": {
       "appeal": 3,
@@ -3320,16 +2924,16 @@
     "category": "event",
     "location_name": "台北101",
     "county": "臺北市",
-    "lat": 25.0336,
-    "lng": 121.565,
+    "lat": 25.034,
+    "lng": 121.5645,
     "status": "upcoming",
     "date_start": "2026-12-31",
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "101跨年煙火預告公開，搭配市府前跨年晚會倒數。",
-    "lens": "24–70mm（101全景）、70–200mm（遠山壓縮）· 腳架 · 快門線",
-    "tips": "象山、虎山等高處需極早卡位；曝光約2–6秒並先試拍大樓燈光。",
+    "summary": "101新年大秀已公開預告，市府廣場同步跨年晚會。",
+    "lens": "24–70mm、70–200mm（遠拍壓縮）· 腳架 · 快門線",
+    "tips": "提前數小時到高處或遠距拍點卡位；B快門2-5秒，注意煙霧隨風飄的方向。",
     "appeal": 5,
     "appeal_reason": "台灣最具代表性的跨年煙火",
     "articles": [
@@ -3482,6 +3086,323 @@
     "score": 4
   },
   {
+    "subject": "2027台灣燈會",
+    "category": "event",
+    "location_name": "苗栗（2027台灣燈會）",
+    "county": "苗栗縣",
+    "lat": 24.56,
+    "lng": 120.82,
+    "status": "upcoming",
+    "date_start": "",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "2027台灣燈會在苗栗，公布石虎、離岸風電等燈組。",
+    "lens": "16–35mm（大型燈組）、24–70mm · 腳架",
+    "tips": "藍調時段拍燈組，天空仍有顏色；開幕初期人潮最多。",
+    "appeal": 5,
+    "appeal_reason": "國家級大型燈會",
+    "articles": [
+      {
+        "title": "長春「鑽石之光」閃耀苗栗 科技與永續點亮台灣燈會",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cc1FmMTBHWjB5Zjg5V0ZWbXBKSlU5aS15OXVkcnY2QVgtTHBNM2RsTk1IWUxvM0Z3ZTZmeGNtLXdHMmVKYno0REhIOTFMeE8zT2JoTFpZTlVnQ2JHSXo1LXA2RWQxdVpyMmFTQw?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 京元電提案首座企業燈區揭亮點",
+        "source": "客新聞 HakkaNews",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aeDY1Z0todEpDWjZwLUtxLXZDMDRNeTl3bVBKN2xOQ2dKVWZSNElvQlhYZUxoWEsxYUVsbnQ4czBLWEZFYXRIMHFDdDhLVTZ6?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗京元電提案首座企業燈區揭亮點| 地方",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EbnFGdDhFZzFPNnY2aXp1eXBaRV9xTDEzLTh2emZTbzBzVmd1Z09pSDJTT1h2Zi1Rbi1na3lqamdhWW1sNzVVQXJxM3hlZkh2X3hqUlBtRVdSX3FnTXpj?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 長春集團打造「鑽石之光」互動燈區亮相",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUi1YZ3JNOUZrS3dPSkxVbDRTQUpMSzM3VHQySDBGSkZqU2dYYTN2NDhwMkVQTnR1LVpEWmpzcGJqUWpsOXF1d0NrX3F3b0lBZ2dydkNZOHRhUFZYS1EtRm9EQUPSAWpBVV95cUxOSzBXWmUwVzZaWmpvZjY2NUx0UkpaOGlhQUpNa1AwSzNmd0Ywb1BwSElqSGRRTG10RlNvV3IwNVJSZ2xTdjlqM21GU1NDeE1EYnhhX1BSSWVGRDlXaDQtYWgtV05neXI4SUpB?oc=5"
+      },
+      {
+        "title": "「苗栗農村，本來就有光！」 2027臺灣燈會邀地方共創農村燈區",
+        "source": "農業知識入口網",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlUzYkZBZ0p6YThEcHN6Z3RXM2tXc19GeEY1Z0kyTE1SblloYVlKbUNCWHl0aUZlU3BGaUNCZjlDZWwzVVlGS1FiN2N5QXVKUjlGUm10RVFXdWlpaGdja0g2NVhIQ1pzYUYyVDBJNDU2dVFFY2FOU0lua2JfUDFMdjhyQ2lKaTQ?oc=5"
+      },
+      {
+        "title": "苗栗數位服務將大整合！單一入口串聯2027台灣燈會吸商機",
+        "source": "中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIbFBmSXV5RDFmcmVabDJkd0ljWHFxbUxQY2FROXFXUnJRYkVpSHpKdEZQU2h5eU1rQ3l1N2ZYQVpTX3gxVElyMEhKeGwwc1NPM2ZTeUVkMlRyeFE5cUdLbTcwa3c0bmg2R3pGUnN3?oc=5"
+      },
+      {
+        "title": "苗栗農村故事 將走進台灣燈會",
+        "source": "中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zektqS3RORkJUNG94bERab29ULVQwRTFYa2htbmc4VHBld0JjVUJlY3F4MFZncS0wc2FueGFUeEp2ZW85MmR0bzFwN24ycmJmbXkwUW92NW5ySy1MXzdXbmxkY2czRlI0MHZF?oc=5"
+      },
+      {
+        "title": "2027年台灣燈會在苗栗—點亮山海慢城！全國花燈競賽盛大開跑，「燈王」寶座與豐富獎金等您來拿！",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSHdqRVNWMEZubHY1akwtVmgtUndybkp0dFRhUkszZFhQS0dGeTJqenFtY1VjbUFoRVdvM1htdjRBaWtOWG5kTkMtZWRFSGpHaTVlY3c3ZUFpd1BnSFE?oc=5"
+      },
+      {
+        "title": "2027 台灣燈會提前赴日暖身 「豐味苗栗」用茶香邀日本朋友來作客",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KWnNwWTJ5WUpUelp3MTZva1pObXB0a0JQNTJBOXFzOXVEelBXTmxheEk1TjNkaTRKZHpNX09DMzBaNi1INVYwWTBiQU5uS0hQRlRubHlhUHpiSGdSeUpISGMyY0h1ZExZa3R5Yw?oc=5"
+      },
+      {
+        "title": "從一杯貓裏紅看苗栗野望 結合台灣燈會與農村旅遊吸日客",
+        "source": "中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oYUs4S21URFlVUEJKY19abnVxSWFKNjg1ZHJTT3dpWjVsR0FPcG14OENaenNSdUFHUUVwWlhBQWJTTE5ONEZzR3RPUUtDcmE0VTBRd2VQVmR3OW1PNjFydm91RG10WERhTTEyc19R?oc=5"
+      },
+      {
+        "title": "備戰2027台灣燈會！ 苗縣府端「貓裏紅、酸柑茶」赴日交流",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWek03TXVJOUtWZDdfYzNOZEwxU2VHb2FZQzFVbEJlN0tlMVVUb2V1S2pNWWF4cHhyRVYtV1hvZEpWU2tMVlVNTUEzZDlONGxQMUV6MUxfTmtXM2hzNmI4RFpUOVXSAWpBVV95cUxOLUI3VVdRZWowWXBVN25Lb3Q5NWw4U3l5WHRBTkl3cHI3Ym93OG1tZzFLQWl1V2staW9EVnU5NENwbk5UcmNGVU1Yb21ybnYyZVpnOXF5Nlpud2JCSVV2aU5FY1FrTjZweXNn?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 台灣保來得科技燈影魅力搶先曝光",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vdXhQWFNYZjdzV3RiRHZQVlFyZkg0MFFKMGdqSVBpUURjY1dhTGtLWlhYQnpBUEJDU0x1OE9tZ0x1MnRtb1R5SVFOcVBPbVZy0gFWQVVfeXFMUDJ4b3JON2h5eFlSbjhRX0dYZllkWHlPTS1lZ0xycWlrNzlBWFZ6aHJDQjJoUkZ2TmJvTnZseFV4d1dRRGNjV0RwZEhQdjFaRldhdGVMX1E?oc=5"
+      },
+      {
+        "title": "2027台灣燈會企業燈區再添亮點 保來得打造巨型科技金剛",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeE1fbHpEd05CeG5GOHJYNXFBbG9DRHBoOXJ6QzJiUGV0NEU3bkhzaVBlUm8tVFdRa2tzRjZ2LUxSZ05pR0FubUhMUkwxY3NvVHo5TU1qcDRNdDB4MGVoZEZCODbSAWpBVV95cUxPMFJxTWhObW9ScXFVVUxXd3FGbmV5ekVmUmprc2lTSzJza2V4NzdoRWlqdXRyX2R0SDMzZFFlcWdPUGIyX0x2bHg2cUNYejREZm1KV1FqV28xa09UbHdVYlpucE1MdjhnWXZ3?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 保來得巨型「科技金剛」亮相",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1UEZ0bEdVZUUzaVltWkNVNF9GWndTQ2JUazVwVVlGMVpNb1lhd1pvZml2WmZ2SU4wbEVDUkc4NFVlYXRMX19jVzl0ZEtLVGR3ZXZKaXZkdUtaTVNJZzlDU0haY2U?oc=5"
+      },
+      {
+        "title": "備戰2027台灣燈會！ 苗縣府端「貓裏紅、酸柑茶」赴日交流",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX1hIU2tBM0d4NVVXWUZjODZQREZzR3NkODk2MmhtbTJmS29KQkRNbThBMThrcEpQcFpHZUU0VkxJYmZuQzVJZi1ZTUhzOFc1b3BSamo4QzVFUUE4M04tSmhIWkprb0XSAWxBVV95cUxQdDFCeE1KcVVSNWxKOXdNaE9ROWJYcy1CdWpzQUtzcTBmaGs1UWszU3ppUXVmUnZPSlFqbDJwXzVFZEcwVTdtZnJPRnl5RkthaXdINVlqaXI3QmR5MHdmUGdVcnotVmdtcE5lNlQ?oc=5"
+      },
+      {
+        "title": "聯大奪金不散場！ 苗栗邀青年共策2027臺灣燈會",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNckNtNTd4U2ViZGlTQllvNHkyTkpNSzBxUEZNM1h0S1VGMzRfVTJFbW1ZdGlxWHp0VWhmLUd6WE9VSUVPUjhabFJYcFhyd0dUWnRxRjhSejV0cUdFcGdXaWpGbmRZS3pSdm42eUozWnVRelI4c1U3N2htbWZMbHo1TENOaTBpcTJLVG9uQjIyazMzZzhWdWN3eUxPUGx0b1Z5T29HTDUtbGR2VTBwZjNieUJ0cExjYlVZaHhtalVJQTl3UTBnTkRGTlVGRFo1UlM1dVFVLVpLdmROTUNaM25nQ0FzbkMyRkFXNVd5YzFSRUdsQ2NoYjZnTUdPV2ZuYnJzOHdVclFZdEgyQVZpbVBrY0J6cnpHVGVPVnA4YW51c0lzaVB4MHJ0elpkbDdHVDExTXVqQXZNaVR3eW8?oc=5"
+      },
+      {
+        "title": "苗栗燈會企業燈區「巨型科技金剛」展精密工業實力",
+        "source": "中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54VEkzNndJWjB1NkNwRmZmaUI1TXhORVlIV2lFOGRfLTd0d2xLZ3FmbEkxWjFremwwZlB0OHFpN2F4YkllNldCS1hPMUZ3bnU1ZDZMWkEzTnd2NEZUR0FzTFI4c1hkLUUwWEZOWElB?oc=5"
+      },
+      {
+        "title": "台灣燈會提前赴日暖身",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGFKZ1pmbFZuSUk4ZzhoSjE5cDJjMVpLZ2dhOEJMblUxMGpiQVkxb2xCVW9xV0RCX1BNY1NOZjUwSW5PajBRb0NPalZHZi1JN0lRUThYdjJWdnBDMWplem1DTlpuRmxXUkUybW5XeWFNR1JwUWVsZ25va0g4amN4RFd0ejhUVzdDdU9PaHdWSWZBZjNkVUl1b1czektadG1QNkNZQWM5dFBNV1REaHFHYnVoeGN1amJGbTlVQjJydlVwc0l1RHlkalBGQQ?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 保來得巨型「科技金剛」亮相",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1UEZ0bEdVZUUzaVltWkNVNF9GWndTQ2JUazVwVVlGMVpNb1lhd1pvZml2WmZ2SU4wbEVDUkc4NFVlYXRMX19jVzl0ZEtLVGR3ZXZKaXZkdUtaTVNJZzlDU0haY2XSAWpBVV95cUxOYnF0VjRjS2syTXNZUl9VYTQ0Yk9fTExrYmJWOEFoNl9JT3lkaFJqTDdJb0NGdE9NS0ZZYnZpc0g1dTRraGdWOVc3TnZRU0tBcVpGVDltcjVLWWlFTDBlbVU3QXFhZi0wRS1B?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗企業燈區 群聯電子「織光之芯」先亮相",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YdDZTQlliUlgxOE1femp1WU1tWVZ3UGZPdGU5OTdxdGRVYmtEZVR4WFMzcU5KUUJJeDZUekdsd2J3MU04VkdCSmp0dkFmbF9UbnQtRmZR0gFWQVVfeXFMT1h0NlNCWWJSWDE4TV96anVZTW1ZVndQZk90ZTk5N3F0ZFVia0RlVHhYUzNxTkpRQkl4NlR6R2x3YncxTThWR0JKanR2QWZsX1RudC1GZlE?oc=5"
+      },
+      {
+        "title": "燈會還沒亮，苗栗農村先「種光」！ 居民攜手大學生共創家鄉燈藝",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sbGZmTDgtN3BwempkTWJJd1RyVk9WMjV3Y1YyanNZSUJXQmU2ODNlX3QtYV9OZzJqMENrV3BGYTR5SEYxUDg4TzAzRW1NRldveC1hQlBqbl9xYlRTcjJBeWppT2FjQUJYT0dySA?oc=5"
+      },
+      {
+        "title": "聯大奪金不散場！ 苗栗邀青年共策2027臺灣燈會",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQNXg4dlhCQkh1ZURRcTNoUTEzX0VjMWdDcVlUMUxOOUdVeDBMajZUVFhWR3lJZ3oxTVJiZUpzMWpYOE9KNnF5ZE5ZQUl6TndaVWlGalZRdVBMQmtGVVUzREFTMXIwZE9NYmZLd1F4OFZsNHU0YS00MUNxOXRjWHAtTHlnbFFLZ2VCcUN1dEdRQ1BIRy1tek10Z1JtYUlWZHpkZGV0ZW5TcWU0SjJZTkhtMzJ1cG9iTEhmaVZoRXF1bFphd0NMd21QTEFxeGdTSmdKX1Z3LWhYSEQyX1l0WWxNSEtLbGt5TXhWRnBRbGxydldBQXl6TzgtdVBzV0hyUURwVGc3RVI0blMzYnlod1M1RVI4V0dLb05LT2hEWllGZ2FCeElaakZROW5GeS03c2xhRGc?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 群聯電子推「織光之芯」融合科技與竹編工藝",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMUdFX3hzTmY1OEZiV1ZtQ0h3eU5GU0pXQzBhWHVsRTBnN3VwaUhJRVJLSWFDS2NBc1ZVeDRCQzUwdWlQOE9kY3RvMWo5VzFSaWRHeVM0VUZYQ2VtUm93NEo1Q0XSAWpBVV95cUxQcS02UTFWY1o1R1h6LWQ3UERIcnFJQUwwT0NMZjhKQlgwa1dsa1BaOFF2Sy1tS0J2U0lBQ01pWVhmZ3pMbThnS29HLXhzQkNpcFFRMUJ4U2dORm41NUQxYUUzNHJISHJxTHp3?oc=5"
+      },
+      {
+        "title": "燈會還沒亮，苗栗農村先「種光」！ 居民攜手大學生共創家鄉燈藝",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03alpNZWFYckw2UjlnV0pZdHhpZ0RqX1dHQS1oUmxVOFVMOTRna0NER1lnZ2FWTFZ6djRNRnUxXzR4SVp2Vmo2Y1gzTV8yYUpZTFB6c3ozSm5WUERLNHI1SU9sQURKMHpZbmhFckxlbEtIMG9FSkU3dA?oc=5"
+      },
+      {
+        "title": "2027台灣燈會 科技之芯點亮苗栗！群聯電子「織光之芯」",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14emZpVjR1WDBOeHZETGNnZjNqVmt2VjFUN1FxZjBfazFqX3MxbzJ3TFFuQWM1WW9YMU5oZjZkRjNuQzhTSmx1a09Ub0hIMm4xTjlsUFNiOUUwUEVxSmVGN2FBVHFsQ03SAWdBVV95cUxNeHpmaVY0dVgwTnh2RExjZ2YzalZrdlYxVDdRcWYwX2sxal9zMW8yd0xRbkFjNVlvWDFOaGY2ZEYzbkM4U0psdWtPVG9ISDJuMU45bFBTYjlFMFBFcUplRjdhQVRxbENN?oc=5"
+      },
+      {
+        "title": "2027臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOWU5CaEQ5SHRjVm1sdlMwSVpaa29KWFowQ3laNWZzMjdka1d1SUJiaTNvdV94Z0UzcXg3UHVKMzRWLXhUajh5RldFcXh1bU5zdXNocVVBZ2N6bjhpWEpuMDBfdGhBbTJJNWU2anFmX2thV25LbW52eWVvNEJCaXROdEJHNWYyb0lLbFVPX2lSLWdLMEFmMld5bWZTNDV0LVZPMEExa0xhSWg2VEp1U0p6emxncFJGbktGQzY2VmxQX3pxajBoakRJa281U2lGb09PQk1yQjduYzd0all3U0tzY2ozYkRGU1BCZXZ4SzNhY1E2SHlLMk16a1RodlVPSWRVLVdXTmVOM3ZIenV1aGpnY2QwYkNVck0yTTRLS1phYzY5S2gxcFJsbW1OeEhCU0NFS09ydWZFTW9DY21Jd2RMS1VUSzc1TF9DUkZkQUVmaGtQc1p4azNMenVDRnV5V3FldlRZZ0VfYzljMmdkVW13d2JaNkhESzdzUS1scHlkZTBNcm82THZybDRBZHhLMVQ3eUE?oc=5"
+      },
+      {
+        "title": "2027臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CWG92TUlnRzFtYXlvTG9YdjlLUlN0WFVWdUVWN2lVQnZHbDdLUWJRaWYtUm9YUEhYZFJiZE9INmJ2MV83QWdPVlBseVBheHpXc2c?oc=5"
+      },
+      {
+        "title": "迎接臺灣燈會 苗縣府邀各界共策農再燈區",
+        "source": "客家電視台",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kalJxUENRMENINk9rdlE2X2Z5eGgzWllvTjJLM2kwb0VpeXc4OEVpaFlEYTRDUkNwMHpORlRHb0ktRjZRT21sOEVoVFdaSjgtSUVnRjZsbjhiYVBxSTRNZ3ZmZG1GQQ?oc=5"
+      },
+      {
+        "title": "2027 臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
+        "source": "苗栗時報",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43VkdqYkpzS2tpVGlJeHRMTlJrc2FYcUVlTzREcGhpeXlmTXlMcXBZQVhLNnBuczI2RFU3V00zS1BZa01HS2FONUUxYVhzT2YzUjlpMnJUV283Wno0bGpxNnBpZDRWQQ?oc=5"
+      },
+      {
+        "title": "縣務會議 縣長建議2027台灣燈會增加客家親子大戲《燈怪》演出",
+        "source": "台灣捷報",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mUzZUMV9nYm8zbVBhUlR6WTVCamJUOC13WS1NMkYzVC1BUlM4OHVTVnk5OGJIc2tWNmktUFJnNWdDOWZDZnM4?oc=5"
+      },
+      {
+        "title": "2027台灣燈會可望與日本「雙湖」 交流鍾東錦盼展現苗栗文化特色",
+        "source": "匯流新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55dXlWZ1ZnSU5lUTZiVy05T0lIcHVJSEpHbWItamcwQnJ6MFI2RnFGd0VTdHowbURFNENJOVVVMXJ1SjF4VjZpZXhn?oc=5"
+      },
+      {
+        "title": "2027台灣燈會可望與日本「雙湖」交流 鍾東錦盼展現苗栗文化特色",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOV2JyeWlOTHhDQXdXV2xOUVpvbTExV19hZEFQeHZlc1pNUF9VVEgtb1ZiejRadU1hUlE0VlFEZ0VmQ3hiel9IR092LW0zVHJ6blppUHF6OGd1dXJWME15MWpleWEwUElKNmJNT2pyMWxNTDVMSGwycS04bjdCdUNCMlBfcHFKM2g3TVlCYW51RG1TQTBVVFhlSGJZQ0lzZmV3cllmQUxTVlNibkw3bGpZZlpTUjJPU0VVdmJsaE1YV0JJNXVyOHNlTngtUUx6QjlnUW1OSWRxSTJuOEJkNmlWSTZNYXl5R0JFdjZyd2xyRkxlV010S3p6azRJclNFcmZ2OTNIRjlyLVVCbHM1cDEtWlNsMlV5bGdFeXdWdkt6QnQtRVZDa2prTDlEUHRVVlc4SVBONGU5NmhfWmtVUWdPVm1XQTRZYU5fcnhoMjJuTVUtdG14WWFaN3loc21DR1A1d2QtaWg2bHFOXzY5b09CM0FKNFpWMWcwQlo4YUJtWlVYWnlqcnRDVQ?oc=5"
+      },
+      {
+        "title": "苗栗縣2027台灣燈會添玫瑰香氛燈區 賞燈沉浸花香五感體驗",
+        "source": "新住民全球新聞網",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOElsMy1TanRWWGdlaWI2cHZjX0xWQTNQS2kyVy1lbTE0eGx6WFNKRFRMZzBSN05KWmFYUkxfak8zMklQaEhfcjdhWjh4YVFCREx0WkRhcmFoLXIxanJNOUFFY042WVNQQ1JSX3MySEhfajY4Q2lTWjdTdXN2bkZycklnWWlOWDY5Q1dXcGZ3YWk?oc=5"
+      },
+      {
+        "title": "2027 台灣燈會在苗栗- 駐洛杉磯台北經濟文化辦事處 - roc-taiwan.org",
+        "source": "roc-taiwan.org",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvTFlvNjdfYnNPRHgyQ0Ztc3BUZWdwX05PaTBRZmN3MGhKalRvUHlqT2RzRUE1VDVBaEpRY0FLZ3RJMnF6RXJmbEJXTVF0SUtlMEZzeHV6c05SMkJYSkQ3NEVtbmxkamJFMEE?oc=5"
+      },
+      {
+        "title": "信邦捐贈輪椅與嬰兒車方便觀賞燈會 老幼或行動不便者有愛無礙",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tQ0s2ZkNYWWRYd19pS0stVHc2OHlMMi1STElVR1dDOHkyTWNiN2F1N1Jwd0VUajYzZjRFeGRwT0dPT09sME9YSFpxZmhwZlkwYzNPamlSQVd1YnVLVDFSbjE3emJISXFsbU91dg?oc=5"
+      },
+      {
+        "title": "2027 台灣燈會在苗栗- 駐洛杉磯台北經濟文化辦事處Taipei Economic and Cultural Office in Los Angeles - ROC-Taiwan.org",
+        "source": "ROC-Taiwan.org",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZklUMDV5T3NSRmJka3RvS3A0WDNoZ0JsSlFPNjl3SG1ySkdVUEVOS0JFTXZxeFBpUlZnQURUc2V4ZkdTbVk5QUZrMkR6eFNsUmVDNTc0Z3o5T0lW?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗｜拼愛心點亮冠軍大象 玩回收讓廢磚變黃金",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTWRaWEhlMUJ6VEVLQ3prQ01HZVplVFBwbzdEcWgwLUJqVXNkeklNamxXeWFuX1ZtNHU4QUhlNlh4QkRSYmMyMExfN0lIRURnSHBhTFN0TGpmbDBfRVBDNWplWkg0UlJjamxQLQ?oc=5"
+      },
+      {
+        "title": "信邦捐贈300台輪椅與嬰兒車助力台灣燈會- 產業",
+        "source": "工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84ZHRjT2htTE5iMlQ3d1Z4T2xoUjU3UG5kdV9JY3BjalVmZzZhT2Vybmdqa19IMDFKSXJMSUtVdzF1SEZjdGV1REg4REtONnBVNVQzZThiUFhjaThlMl9j?oc=5"
+      },
+      {
+        "title": "信邦電子捐輪椅、嬰兒車挺台灣燈會在苗栗 老董大曝心情故事",
+        "source": "經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dDZaRDAyWk5TS1dWdmpqZUVlTjNoYzRCOE1OQXJQZWtnS2EwbjJmaENTWXhmMVlYOTgzY0hRT09CQk1UcnB2WmZLZXJzel9IMWxHQTBkc1VxZ9IBX0FVX3lxTE80b1ZfLXhZQ3Rvc2JfRHBKNnREcGdjeTJXbHR4Z3poSHJ6djhoQ2RfMzFuX0lsUXo0blhJM21PV1dvdHgzZV90ZTZ3WWs5TUdha1NIcGEzb0NvQklEWDE0?oc=5"
+      },
+      {
+        "title": "賞台灣燈會有愛無礙信邦電子捐贈輪椅與嬰兒車| 地方",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ySHJfcS1ERGZRSVNvRDNNQTFVNE5CT0ItNGRUcXE0YXRpUTVITTQ3T1otNDhSSEd1cW85ZXFiMFFsSWctb2pNMDJKUkF2QVNyVWtKejd2N1VkV1I2Qktv?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 企業暖心響應用愛點亮燈區",
+        "source": "台視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UTWl2UFRCaFBEUWpNaHR5NndNcWltRHRkUlFDWUNWeWZ5QWhDSjhGNzRqeHFfdFdEeWdHN0d5SEZtb3JQVXIyLU14RmRoRk1EWm54T3VETQ?oc=5"
+      },
+      {
+        "title": "2027苗栗燈會 禾榮7.799公尺「生命之樹」",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvVVBaOTVzejNxNEJnWTMtUEZuTWFOR1poaW1XTlRqYmdaMEVxQWR1cWJyWXFvWHo4VWVfVk1lZklCNThCY21ycHFIdFBfY0xiOXJFOS12QUdhblVGcHkwU3pB0gFnQVVfeXFMTUQ2d0VqRDVKUWRORHVnQ1RHd0hmbzJhTkllVm5Pa00tajMxQ0JXcmc2THhZYkdQbVdBYmp0S29adGZTZHZMd29CVTVDeEdKWHRRbk9PeWlVckV1Q3ZqYUR2VkhrekZKbw?oc=5"
+      },
+      {
+        "title": "2027台灣燈會 東和鋼鐵以H型鋼點亮「鋼與光的對話」",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XNmx3Y1FOaUl2cjVFcG4xeTFGdFJvNTV1YXBnT0FpX1VJOUhXSjFlLV9KMjFYM2liLTRJTVhiRmhVTUVFZ1Q2dzdDbS1JUGRpTDNQejhmM2FJT3VGVXpDUmtn0gFnQVVfeXFMUHN4T1Yyb3NKWjlFbEVramdlMThlLWw3bDZ5dFFpYnU5Qk9kTGx5MER0dkZVTlFDYW9IZkUzV1I0VzdpYmlZaVZlVVQtb1l5S0Q1TVlaSlA2aEpPeHRLLXAzVElYRlROZw?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事",
+        "source": "客新聞 HakkaNews",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvNlNPV0RyYk5BRWh5cERHeHVKNWlVaGtjd1RUaGZWU0JZLVliQW4xTFlnVXZRZVJ4VlI5VHQxNkcyZVgwY3NXai0yQm5ZLTZs?oc=5"
+      },
+      {
+        "title": "鋼與光的對話 台灣燈會明年在苗栗 東和鋼鐵「鋼鐵實驗場」提案曝光",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VLWpMQWpFMElBOVNzREs0c2EzZ0tWeEtSZXE0SklVT1NuSWhFYjF3ZkdqS1VmekNOYmRjM2NVLWJEalh2N1hvT1pOVDFRemlj0gFWQVVfeXFMT2lHcXNIN1NOQVRidm04V3RXU1lNNEpBOHpaczlyX1JWS1BpaUpqQ00tMUtBQjFscF9TMlh5X0RUQ3lyM0ZOUzJSSVNDU25tZXVqQlpZdnc?oc=5"
+      },
+      {
+        "title": "看可愛石虎穿雨靴！「2027台灣燈會」元宵節苗栗登場",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNYU5Gdm5JOE1vc3hzYXZaeUl2TTc1TTJXREVRdFhVZEhNWUhUSUF2MmZsTDJmVzh1RnYzV1hxY0xmOWhyQUd2aVlKV0NtOFc0Z3lpUktjMG1FRl9JT3pkbWxNcHB3MHUybDJwR1pQOHBLT1pqeVNfclFwWnlMRFZfMm5wZC1WT0FsWmZyb0tWWDRBWVBmQTJZLUMtY1lvSFg5ZkVIWXBhcWdwSzhUMmhsMUJaVnhKaXpBMGY2RDRxY1NOU0tGN2tZd0luQmEwakNpLXdKTm5zZGNFWjktcTMwS1hfYkEzT3VEMXhlR0t3U2U1TW9aQ05nQ3FiMmxuZ01oRFYwZ19ZQXo2cWJHZjB0dE14RWs0cFMwWmV2UjdoMjdmQ09YcDJtcW1mNWdYNlNxMmdZMHoxb09HMmM3bms4?oc=5"
+      },
+      {
+        "title": "東和鋼鐵以H型鋼點亮2027台灣燈會 展開「鋼與光的對話」 | 王秀禾 | 地方新聞",
+        "source": "Storm.mg",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xY0VRREdMZllEV3VCcXU1clRBYjIwdVEzVjQwNnhhQTBvRllHLWVOOERCQnRWRk5oaTBrbEFvNXM3akI1c0pNdkI4WURuUQ?oc=5"
+      },
+      {
+        "title": "穿雨靴伸懶腰萌翻！俏皮石虎登2027台灣燈會背後藏感人故事- 生活",
+        "source": "工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jWk9oVFVwcE5vMTBlQ3E2QTJoa2FVbXFRcEF4Z0o2NUREY1czY0hudmNvZTYzVE1wSTMycjRlUVg3Nm1SUlRwV3FwUkpWaWlwZXExSVhNdVA0NjBzYXNz?oc=5"
+      },
+      {
+        "title": "2027台灣燈會在苗栗 渢妙二號打造「風之領航」，邀民眾轉動船舵體驗離岸風電",
+        "source": "苗栗縣政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fUmVWM1R3VGNoUEpoa3JicHZWek5OT2RycjhrLWNSY1NfNjBPaVlrZDlGMFBSR1pWUWttUmxCT0prQWF2U1BDNC10RG10bEw2SE9ON0liTFVXZ0F5UndvblJCV2t2QVp4QUE5bw?oc=5"
+      }
+    ],
+    "id": "7d76f29e",
+    "first_seen": "2026-10-13",
+    "last_seen": "2026-12-02",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 5,
+      "timing": 2,
+      "buzz": 5
+    },
+    "score_value": 3.8,
+    "score": 4
+  },
+  {
+    "subject": "梅花、冬季花季",
+    "category": "flower",
+    "location_name": "楠西梅嶺",
+    "county": "臺南市",
+    "lat": 23.1636,
+    "lng": 120.5536,
+    "status": "starting",
+    "date_start": "2026-12-02",
+    "date_end": "",
+    "est_end": "2027-01-15",
+    "est_basis": "12/2 冬季花季登場，梅花花期約4-6週",
+    "summary": "梅嶺古道冬季花季登場，正值遊梅嶺的好時機。",
+    "lens": "70–200mm（梅枝散景）、90–105mm微距 · 腳架",
+    "tips": "以深色山景或藍天為背景拍白梅，逆光更透。",
+    "appeal": 4,
+    "appeal_reason": "山區梅花，冬季經典題材",
+    "articles": [
+      {
+        "title": "遊梅嶺正是時候！ 古道花季登場",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52WlVZWTFQZ09La3g4NGRPblFSdm8ta3BsZ1ItWVhfdjN0TG1LRkVHRFREWFNfSEtUM0JVemp2Y205WVJvOFRqNEdoNXdOSUhJa0tORTZIa2Y2UjNHcDNwSDFXdGnSAWpBVV95cUxNV3Vwb05qRWFJSWxkZXBIcm1vNmoyR20zVExvbWFsT1ltVEJfa3NSQ1FnWXNTRjNDdm9zSkxkTHROS3hlNlJ3V2daN096MDNNekRjQVJGRG1hUHBOSWdPZmRjMTVWZklIWkVR?oc=5"
+      },
+      {
+        "title": "楠西梅嶺冬季賞花登場",
+        "source": "中華新聞雲／中華日報",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zT0ozVDI0WDd3Z3pZc3Myd1NaczR6bC1WUjM3dmVCUXZJc1pGODdIc1BGRVVjUno2OGxSckszb0VvR3gyOFdCYUV4cVcySjdKS0E?oc=5"
+      }
+    ],
+    "id": "53df57c5",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 2
+    },
+    "score_value": 3.8,
+    "score": 4
+  },
+  {
     "subject": "白雪木花海",
     "category": "flower",
     "location_name": "新社白雪木花海",
@@ -3574,22 +3495,58 @@
     "score": 4
   },
   {
+    "subject": "楓紅、玉山群峰、日出",
+    "category": "landscape",
+    "location_name": "阿里山林鐵對高岳車站",
+    "county": "嘉義縣",
+    "lat": 23.493,
+    "lng": 120.896,
+    "status": "ongoing",
+    "date_start": "",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "林鐵小站可遠眺玉山群峰，同時看楓紅、追日出。",
+    "lens": "16–35mm（日出廣角）、100–400mm（玉山稜線壓縮）· 腳架",
+    "tips": "日出前抵達架設；高山清晨寒冷，記得帶保暖衣物和頭燈。",
+    "appeal": 4,
+    "appeal_reason": "玉山群峰日出加楓紅，景觀壯闊",
+    "articles": [
+      {
+        "title": "跨越嘉義與南投的林鐵小站「對高岳車站」，遙望玉山群峰，走步道、看楓紅、追日出",
+        "source": "微笑台灣",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jQncyRVFEbjV0alJxWEg0eVF3Nkp6NWFwLVJ4cWhyQUoxVnhKY3B0TkJyT0tJc3RfLU9namJYWWZab2xfb19XczdjV2liemFJRWRJcA?oc=5"
+      }
+    ],
+    "id": "b0686565",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 3.7,
+    "score": 4
+  },
+  {
     "subject": "跨年跨河煙火（淡江大橋首場）",
     "category": "event",
     "location_name": "新北淡水河畔（2027閃耀新北1314跨河煙火）",
     "county": "新北市",
     "lat": 25.169,
-    "lng": 121.44,
+    "lng": 121.438,
     "status": "upcoming",
     "date_start": "2026-12-31",
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "2027閃耀新北1314跨河煙火，淡江大橋首場跨年煙火，水域有安全管制。",
-    "lens": "24–70mm（煙火與大橋）、70–200mm（遠距壓縮）· 腳架 · 快門線",
-    "tips": "B快門2–8秒、f/8–11、ISO100；提早卡位並預留大橋構圖。",
+    "summary": "淡水八里雙岸施放13分14秒跨河煙火。",
+    "lens": "24–70mm（煙火與淡江大橋）、70–200mm · 腳架 · 快門線",
+    "tips": "提早卡位取得河岸前景；用B快門1-4秒，ISO 100、f/8–11。",
     "appeal": 5,
-    "appeal_reason": "大型跨河煙火結合新地標",
+    "appeal_reason": "大型跨河煙火結合新橋",
     "articles": [
       {
         "title": "「2027閃耀新北1314跨河煙火」禁止遙控無人機飛航活動之區域、時間及其他管理事項",
@@ -3620,6 +3577,11 @@
         "title": "公告「2027閃耀新北1314跨河煙火」活動水域安全注意事項",
         "source": "基隆市政府",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10b2htcHl0c1RnejNBUnY2ZkdqMFh6ZjJheTdjTG9YYnNKWFZPMUNaeUh6NU5Cc2tMcktQcHdDYl9tSEZFdWo0T3FEZU9CTkFETEF1aHVGaFp1NkVIdElsRQ?oc=5"
+      },
+      {
+        "title": "2027新北跨年煙火時間曝！淡水八里雙岸開炸，13分14秒煙火超浪漫",
+        "source": "食尚玩家",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54bGZkVUd5N0p4TE1adVFSNkpRcERKc3J1VDZOZ0xGejhXLUR0QVFXY2NlZEFBc2RJRk1ZNjBWY3ZNOWc4dTlFSWQwUkUxdnlRMVBqajNaUQ?oc=5"
       }
     ],
     "id": "40bd53f0",
@@ -3646,11 +3608,11 @@
     "date_end": "2026-12-06",
     "est_end": "",
     "est_basis": "",
-    "summary": "鹿港天后宮媽祖12/6到旗山巡安遶境。",
-    "lens": "24–70mm（陣頭與信眾）、70–200mm（神轎特寫）",
-    "tips": "旗山老街巴洛克立面可當背景；鞭炮多注意護眼與器材。",
+    "summary": "鹿港天后宮媽祖12/6巡安旗山。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "旗山老街的建築可當背景；隊伍行進中請保持安全距離。",
     "appeal": 4,
-    "appeal_reason": "跨縣市媽祖遶境，場面熱鬧",
+    "appeal_reason": "跨區媽祖遶境，場面盛大",
     "articles": [
       {
         "title": "2026旗鹿同福 聖母巡安",
@@ -3678,15 +3640,15 @@
     "lat": 23.46,
     "lng": 120.33,
     "status": "peak",
-    "date_start": "",
+    "date_start": "2026-11-26",
     "date_end": "",
     "est_end": "2026-12-20",
-    "est_basis": "11/26盛開，百日草花期約3–4週",
-    "summary": "太保百日草花海盛開，繽紛色彩染亮田野。",
-    "lens": "24–70mm（花海構圖）、70–200mm（壓縮色塊）",
-    "tips": "傍晚低角度逆光拍花瓣透光；可等高鐵經過入鏡。",
+    "est_basis": "11/26 盛開，百日草盛花期約3-4週",
+    "summary": "太保田野百日草花海盛開，色彩繽紛。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "低角度拍花海前景搭配天空；午後斜光色彩最暖。",
     "appeal": 3,
-    "appeal_reason": "繽紛花海，常見題材",
+    "appeal_reason": "彩色花田，常見題材",
     "articles": [
       {
         "title": "嘉義太保百日草盛開 高鐵大道花海再現風華",
@@ -3707,42 +3669,6 @@
       "appeal": 3,
       "timing": 5,
       "buzz": 2
-    },
-    "score_value": 3.7,
-    "score": 4
-  },
-  {
-    "subject": "冠羽畫眉",
-    "category": "bird",
-    "location_name": "阿里山國家森林遊樂區",
-    "county": "嘉義縣",
-    "lat": 23.51,
-    "lng": 120.805,
-    "status": "ongoing",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "阿里山冬季也能賞鳥，台灣特有種冠羽畫眉出沒。",
-    "lens": "100–400mm（林鳥）· 高ISO機身",
-    "tips": "林下光線暗，提高ISO維持快門1/500以上；上午鳥況較佳。",
-    "appeal": 4,
-    "appeal_reason": "特有種林鳥，造型討喜",
-    "articles": [
-      {
-        "title": "阿里山冬季也能賞鳥　冠羽畫眉出沒",
-        "source": "三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSEROTU52TFlCbHFydWRvbE4xMEZTd05WSHJfTkFOa2xWV3dsam9LcjZHcE1JaTUtUWwyZTV6ZkdUcll5azBv0gFLQVVfeXFMT19DOS01ZlI5dmQ0c1RjVjJ4M3Fqa05OQUxLRWt0VE1ZZVpJNEVHdzVKS0o4SWlpRjduMFJlaVV0MlpHRzVJdndxNnJj?oc=5"
-      }
-    ],
-    "id": "5c30a23d",
-    "first_seen": "2026-12-01",
-    "last_seen": "2026-12-02",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 4,
-      "buzz": 1
     },
     "score_value": 3.7,
     "score": 4
@@ -3829,18 +3755,18 @@
     "category": "flower",
     "location_name": "嘉義花海生活節",
     "county": "嘉義市",
-    "lat": 23.485,
-    "lng": 120.41,
+    "lat": 23.48,
+    "lng": 120.42,
     "status": "upcoming",
     "date_start": "2026-12-05",
-    "date_end": "2026-12-06",
+    "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "嘉義市花海生活節12/5–6登場，28公頃花田並有黃阿瑪萌貓造景。",
-    "lens": "16–35mm（大片花田）、70–200mm（花海壓縮）",
-    "tips": "活動日人多，可提早或於前後幾天平日去拍純花海；上午光線較佳。",
+    "summary": "28公頃花田12/5登場，結合黃阿瑪萌貓主題。",
+    "lens": "16–35mm（大面積花田）、70–200mm",
+    "tips": "開幕週人潮多，平日清晨拍花田最乾淨。",
     "appeal": 3,
-    "appeal_reason": "大面積花田，商業造景較多",
+    "appeal_reason": "大面積花田，但有商業主題",
     "articles": [
       {
         "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延！",
@@ -3931,98 +3857,22 @@
     "score": 4
   },
   {
-    "subject": "楓紅、溪谷",
-    "category": "foliage",
-    "location_name": "陽明山紫明溪步道",
-    "county": "臺北市",
-    "lat": 25.143,
-    "lng": 121.542,
-    "status": "starting",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "2027-01-05",
-    "est_basis": "11月底秋意漸濃，低海拔楓紅通常12月至1月初最紅",
-    "summary": "紫明溪步道溪水潺潺，楓葉逐漸轉色，可拍溪谷秋意。",
-    "lens": "24–70mm（溪流與楓葉構圖）、100mm微距（落葉細節）· 腳架 · ND減光鏡",
-    "tips": "陰天或早晨柔光適合慢門拍溪流配楓葉；溪邊濕滑注意腳步。",
-    "appeal": 3,
-    "appeal_reason": "溪谷楓景精緻但規模不大",
-    "articles": [
-      {
-        "title": "搭公車就能看秋日限定美景陽明山紫明溪步道泉霧瀰漫如仙境- 瘋台灣",
-        "source": "觸mii",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ZVZRM3pnZUd4VE9Qa0xHeEdyNkNKQVVzMGc1Zkt6X1ZRbTZIVExKWnY4OWVHVHIzRV8zb21HajRrT1gxRzlhOUhRaXJPdGlfcThJb09kRk9XM2RKemFZcmpfNkJOeTBaZ0hlcw?oc=5"
-      },
-      {
-        "title": "陽明山紫明溪步道秋意濃 碎石鋪面聽泉賞楓",
-        "source": "報新聞 Mega News",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQeFRmaEtjVFR4cnlvSGNUVlB5Z2tueVdYNC0zcjRHT2tlVmlrUG5mMmFrWGJVSEFTbkVuVDd3Ukg5YU9jY3VCNW5LRnozOVFXRTdLZXFmQTVjMnJNZXBVRlI1eldSalRWRWJNMGZrSnN2VDRmbzRSU1ZkWFdXb214M2ZkczZoeEE2SV9fdGJBTmlQNmxsQ2t1TjhHek5TUno3ZG1lZmtpSi1haXpicUR5cTlXU3FTdzU1cG9SQk9SRGlLUWtlR0NFT3gyUExSaHVBT3p0RzF4S2RNcmNlY3hTRTNkMDgwZDh4ak1wVkRnRTg2UFdZckpYcTBobzJmeVI1MGtoT2ZxRTkta3E3dGJSU1VZWm5PQ3pvUzh2eXo0QmdvVWRtNHlWbE9LU2dnX0x1OFEwdGR0emNEMVdtenVaQXhyVlE0Y2FoSXMzQkF2aw?oc=5"
-      },
-      {
-        "title": "草山秘境之一 漫步紫明溪步道聽泉賞楓趣！",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVWJNX251Z2lQM3UyZElJbHFFWnVVREdwRms2MDJISElpNG4ydExGcjhRS29BZWw5OHJLNzl3TDFVLTQzUVY1R0NOQjZKcmxja2QzWGFpdlRaUGVPLXhuWW45NUFCQWxZQy1TSEh6MU1UZ0NXSy1sNlljSUhNakhhQXpWR25vSkZ2Q0dZcWpQUFRaNWlhbnM5Q09BNGF0akMycmRJZ2dqSjhmV1NXV3M2ZDRUMTZUOHBtZ2RpOFJZU3BycGJGcUJXTC00WUMybERTd25ZN0Z2ZnRzRHBiVmltaXF0UVhRX25Bc1Q5Q0NDTm03QXlvZVZFN3FkLW5pRlZuMlQzSTlDUm1Ga2kxWktvcXdBVHF5YVhRYmdvQV9GWWY?oc=5"
-      },
-      {
-        "title": "秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQWF9xb1BPWjJhemV5YWQ1Wk5tRTNjamVkYmNKWnZIWkZwSWRPTnlwNWoyWjJBZGc4eFladHBiVng1QVZES2FhUFY4UTMxbjRCbXRXRzZxc1FrSUxIdHNMTDNiRmtRSzRiOTVjMk5qNDZtbGJaVi1kZ25OYXlhQ2hvQ3hDOUtUTEJhbUpnakdFSkZ1R0JrVTd2UTdXcEl1WmtFNHJHdVo4Y0JuS0tfVm51NEtPdXJVZGt2OU9NODZSWjlvWEhzV3pMbXhTMzhTWENPbGRKeWxRYThRR252cjhrdFdmVFUyTjBEX29GejV4N0Eyc1gyTGVjWWREOURDRW1UYkpTX2VES2hxTmNobXdLOTB4cTNYWjhvbWdETU5SYmY2em5XeHZwSDZ3akRSWG43REFoSUtldXlVeV85UHc4eEhsVkd0WHJwNHJ4dHJ3?oc=5"
-      },
-      {
-        "title": "陽明山紫明溪步道秋意濃 碎石鋪面聽泉賞楓",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wSDZQNzUwdFBMTHp2XzRZTDJGUzJPY0xuM002MUFzeWJjUDZFbm9UVGZSam5vb2lJRFVrYXBnVlQ5eUNiRDVDbDljOV9DWlBjbkE?oc=5"
-      },
-      {
-        "title": "陽明山紫明溪步道秋意濃 漫步木屑小徑聽泉賞楓、體驗白磺野溪溫泉",
-        "source": "moonvoke.com",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUU0X2gzUVJ6OHRMTXgzVTFmSFg4YXdFT1BuQ1Q5UTd1emdfT1JSZDItSkFyTWt6aEhORVZVM1RpTU96elpUX3hySTVVbmNqVURXY2YyR3ZKX1QzZmV5Sk52QzZCcGh1S2ZmMjFjNWRzRVdXSTYzRE1oMGt3eDdTWTlRa2QxMktUbFBB?oc=5"
-      },
-      {
-        "title": "討論牆 | 草山秘境之一 漫步紫明溪步道聽泉賞楓趣！",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiWlc2WTlsWDRsTTQ4XzZEdzNSSk5xalR6RGRwb3h1LS0yNEowbEg1cUlYYWFMeWJDNElnTGtmZGRSdnJoX0xXdm1HMVBBSGMtZkp0TkhBdDlPeHBXSHhlbjlMM24?oc=5"
-      },
-      {
-        "title": "討論牆 | 秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPN2FJdnpTMERrUlZIbFQ4ZjBJYV9kY3htSUVLbnFUWUJSb2pwMGlxQ0dhVjNVTWZkaTJudW9kY3JFTmo4QnMybGRHa21jQXIybmNISUMzZV9CSmlfRWdFVzJKNDU?oc=5"
-      },
-      {
-        "title": "秋意濃踏尋草山秘境 漫步紫明溪步道聽泉賞楓趣",
-        "source": "臺北旅遊網",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vMVp5elJkMEpYZTRoVFFuRVRacGJnMWFDcXNZNGF6SzJ5ajZZWUpaZzFCanE4V0JxVE5JRUp2YjAwdHp4ekQ3bDlFXzdkNnNOU0tlcWU1Vkt1a0VyYVh3?oc=5"
-      }
-    ],
-    "id": "bac91aa7",
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-02",
-    "region": "北部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 5
-    },
-    "score_value": 3.6,
-    "score": 4
-  },
-  {
     "subject": "落羽松",
     "category": "foliage",
     "location_name": "新莊頭前運動公園",
     "county": "新北市",
-    "lat": 25.059,
-    "lng": 121.452,
+    "lat": 25.056,
+    "lng": 121.461,
     "status": "starting",
-    "date_start": "",
+    "date_start": "2026-11-28",
     "date_end": "",
     "est_end": "2027-01-10",
-    "est_basis": "11/28落羽松開始換裝，平地落羽松通常12月中下旬最紅、約1月初落葉",
-    "summary": "頭前運動公園落羽松秋色漸濃，開始轉色換裝。",
-    "lens": "24–70mm（林道構圖）、70–200mm（樹冠色塊壓縮）· CPL",
-    "tips": "再等1–2週轉紅褐色會更飽滿；傍晚斜光拍樹林層次。",
+    "est_basis": "11/28 開始換裝，平地落羽松約12月中轉紅、1月初落葉",
+    "summary": "頭前運動公園落羽松開始換上秋色，是都市公園景點。",
+    "lens": "24–70mm（林間）、70–200mm（樹冠壓縮）",
+    "tips": "下午斜陽逆光拍落羽松最暖；12月中轉紅時再去一次。",
     "appeal": 3,
-    "appeal_reason": "都市落羽松，規模中等",
+    "appeal_reason": "都市公園落羽松，規模中等",
     "articles": [
       {
         "title": "新莊頭前運動公園3.5公頃！3層樓滑梯 深秋落羽松換添新裝",
@@ -4500,18 +4350,18 @@
     "category": "bird",
     "location_name": "柳營尖山埤渡假村",
     "county": "臺南市",
-    "lat": 23.265,
-    "lng": 120.375,
+    "lat": 23.278,
+    "lng": 120.386,
     "status": "ongoing",
     "date_start": "2026-12-01",
     "date_end": "",
     "est_end": "2027-03-15",
-    "est_basis": "冬候鳥通常停留至翌年3月",
-    "summary": "尖山埤渡假村賞鳥季12/1登場，可拍度冬水鳥。",
-    "lens": "100–400mm或150–600mm（水鳥）· 腳架或單腳架",
-    "tips": "清晨鳥況最活躍；穿著低調色衣服、保持距離避免驚擾。",
+    "est_basis": "冬候鳥一般10月至翌年3月度冬",
+    "summary": "尖山埤賞鳥季12/1登場，湖區冬候鳥度冬。",
+    "lens": "150–600mm（水鳥）· 腳架 · 雲台",
+    "tips": "清晨水鳥最活躍；保持距離、不要驚擾鳥群。",
     "appeal": 3,
-    "appeal_reason": "湖區冬候鳥，常見鳥種為主",
+    "appeal_reason": "湖區冬候鳥，屬常見題材",
     "articles": [
       {
         "title": "台糖柳營尖山埤渡假村賞鳥季12月登場 邀親子規劃冬日生態小旅行",
@@ -4568,11 +4418,11 @@
     "date_end": "2026-12-27",
     "est_end": "",
     "est_basis": "",
-    "summary": "新北耶誕城卡娜赫拉主題燈飾與橘色楓葉光廊至12/27，12/11–13另有耶誕演唱會。",
-    "lens": "16–35mm（光廊與主燈全景）、50mm f/1.8（燈飾散景）· 腳架",
-    "tips": "日落後藍調時段拍主燈天空最漂亮；平日晚間人潮較少。",
+    "summary": "新北耶誕城卡娜赫拉主題燈飾展至12/27，12/11–13有演唱會。",
+    "lens": "16–35mm、50mm f/1.8 · 腳架",
+    "tips": "平日晚間人少；演唱會期間人潮爆滿，避開那幾天。",
     "appeal": 3,
-    "appeal_reason": "大型城市耶誕燈飾",
+    "appeal_reason": "大型城市燈飾",
     "articles": [
       {
         "title": "2026新北歡樂耶誕城",
@@ -4675,6 +4525,62 @@
     "first_seen": "2026-11-18",
     "last_seen": "2026-12-02",
     "region": "東部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 4,
+      "buzz": 4
+    },
+    "score_value": 3.5,
+    "score": 4
+  },
+  {
+    "subject": "仙草紫色花海",
+    "category": "flower",
+    "location_name": "楊梅（仙草嘉年華）",
+    "county": "桃園市",
+    "lat": 24.9122,
+    "lng": 121.0911,
+    "status": "upcoming",
+    "date_start": "2026-12-05",
+    "date_end": "2026-12-20",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "2.5公頃紫色仙草花海12/5–12/20登場，同期有富岡鐵道藝術生活節。",
+    "lens": "24–70mm、70–200mm（壓縮紫花層次）",
+    "tips": "可搭台鐵轉免費接駁車；陰天柔光拍紫花色彩最穩定。",
+    "appeal": 3,
+    "appeal_reason": "紫色花海，有活動人潮",
+    "articles": [
+      {
+        "title": "2026仙草嘉年華",
+        "source": "觀光署活動資料",
+        "link": ""
+      },
+      {
+        "title": "秋冬花海美翻天！全台5大夢幻賞花活動 桃園花彩節、銅鑼杭菊、仙草花海收藏季節限定風景",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOZUk3NmJuRm1YR0dvVDVERHZEU2Z1ZFJtdWVFTmcxY3lRQVBETWd1bFpFNmV3VzVBak9TS0JJUS1rTzF4RUhsN0gtUHhyV0d4REFVTkV5Sjg3LUdfa0pvMk9aQXlSMDZYN1RPemhCRTNSMjVLYTVrUlR6aHI1aTltVkhURmh2NllqMTdmVmpCSmVGc1JKc1FIOUpqS00wa2MtRlY2bVdEREZaQS1tVW53UmQxcGpQdHhKTWllQkt1MnVwOFhhRHF0WnpscWtKODdqRGQ4Q25YV29MRkRZOFRWdFpJWG9ldl9EQ19fRzZta3NNWlctTHptTDhmM3lUSkhNNmU2cFY0SmhxMmFsTUZYeDhmVEttYzlyMFZVZV9iY01OQm1xWlU3cTk4Rl9LaG9BNlYyRUxaTXpEUUV3TDlnaEl6UFF5SUF0S2p6TmNtVGdncEM2WFV6U0lyZENEcU1ybUdXWkRFTHBoWk5kODU4YlJicllhdkttUjBGakJtT1RETWpGN2M3YnViSnhoOG1FVWdyek1Hd1pSMV9uZG9GLW1iWC1jT2tCSWpmZktudFdaMExnSG8yTUxSeml0S2R1eVNwQ3pUcUlVT3RQYUhLZi0weklXRE55NFp3Z2d3QnZCRGc4VzRzZnlzR2tGYUJkZW8wOWxWNmQ5Y3JxZTRLVGlxdDgwTmhfVWhpMld6MnYtdUl1SU1GZGI5am4ydjFBb2VzanBXN0ZVVG1pdEREZWRjMWQ5dw?oc=5"
+      },
+      {
+        "title": "桃園2.5公頃紫色花海12／5登場！佩佩豬現身楊梅搭台鐵有免費接駁車- 生活新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTI4X1hlajBJMG9JbWtIX1dxS0NzNVhBLXVDem5GS1djXy1CLVB4RERSQ1AyU0NkbDRRYWxkS0dNRWszaGVKVk9zeUZjWEozd3hiMzNGdl9YWDVya3YtUDViVFpCU3RUMndVSUZ1ZWlndjMzZW90dEFNNWY2LTExQTduQmlJT1Va?oc=5"
+      },
+      {
+        "title": "鐵道小鎮・紫色花海 「2026富岡鐵道藝術生活節」×「2026桃園仙草嘉年華」12月5日楊梅同步登場",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQVlhTZDZiOE0xOENVMXJ6WlIwUnA0RHIyR0QtZWRIVEg0QkdwWWZJSUtfSGFiXzAwVHdTZFJBSzZQeGJ3aWtoZnNnV3B3VWFFaXRlb2pWWldJLXg4Y3c3YWlBdUdYQk83TXozU3RRdHpmS3pjV25waWoxTWMwSnZGRmZUVlNGSC0zbW1wVVVlbVdCRE1aTGVHdDYyQjE4MUlmSWlkMkJ0VWIwUHM2SGllTEZrRWNpMnJYOWR1TFN3TkR1MDB3TGtaMlB6NzFlV0xYRG1fek5wX2l2RDRaem5NX3A0bUNCZ2FIMnpxdTE5VVJGWFZ6WGxvelg4eHdUN1B0OURfSjBSYjVtdjBWNEhMNFRtekFPMUx5T0FSaXdEWnB4aUtXMGxmTklZRHZCaEpVQ0FFOXJoZGd5enlQYjAyd0NlRXdyVDg0S0JpenpLQ3lsVFMtaUNEM0lPMDFRTjVXX3B2dUFsN2xJYWxqQmwxNEk5MnhjNmdlT1hQdFhrRmdweDRYN0F1WUVaR25IdHdtelFNZHE5b25keDZKM2dWME84NlpiUmNGNS1iU3VDNnlObXV2OXFuTnhxYy1GM2wzdm1zTUNPbENvWHlBNDBnbmtEaEQwXzY2TmJaVUVXaVdkSHJpaTNZ?oc=5"
+      },
+      {
+        "title": "鐵道小鎮・紫色花海「2026富岡鐵道藝術生活節」×「2026桃園仙草嘉年華」12月5日楊梅同步登場| 桃園電子報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZXRwUnFEa3Zmelk5ck1NZXRITDE0R3hSZU5NXzZ3Nk9SNGZxXzBENmZPMG5CNTc1UHFHVEJMVW5CNEw4cnZUVXhEZDVoekYxaUNZNFB3?oc=5"
+      }
+    ],
+    "id": "c9f1c272",
+    "first_seen": "2026-11-05",
+    "last_seen": "2026-12-02",
+    "region": "北部",
     "score_parts": {
       "appeal": 3,
       "timing": 4,
@@ -4877,57 +4783,6 @@
     "score": 4
   },
   {
-    "subject": "仙草花海",
-    "category": "flower",
-    "location_name": "楊梅（仙草嘉年華）",
-    "county": "桃園市",
-    "lat": 24.9122,
-    "lng": 121.0911,
-    "status": "upcoming",
-    "date_start": "2026-12-05",
-    "date_end": "2026-12-20",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "桃園仙草嘉年華2.5公頃紫色花海12/5–12/20登場，同期富岡鐵道藝術生活節。",
-    "lens": "70–200mm（紫色花海壓縮）、24–70mm（造景）",
-    "tips": "可搭台鐵轉免費接駁；上午光線柔和拍紫色花海最佳。",
-    "appeal": 3,
-    "appeal_reason": "紫色花海，規模中等",
-    "articles": [
-      {
-        "title": "2026仙草嘉年華",
-        "source": "觀光署活動資料",
-        "link": ""
-      },
-      {
-        "title": "秋冬花海美翻天！全台5大夢幻賞花活動 桃園花彩節、銅鑼杭菊、仙草花海收藏季節限定風景",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOZUk3NmJuRm1YR0dvVDVERHZEU2Z1ZFJtdWVFTmcxY3lRQVBETWd1bFpFNmV3VzVBak9TS0JJUS1rTzF4RUhsN0gtUHhyV0d4REFVTkV5Sjg3LUdfa0pvMk9aQXlSMDZYN1RPemhCRTNSMjVLYTVrUlR6aHI1aTltVkhURmh2NllqMTdmVmpCSmVGc1JKc1FIOUpqS00wa2MtRlY2bVdEREZaQS1tVW53UmQxcGpQdHhKTWllQkt1MnVwOFhhRHF0WnpscWtKODdqRGQ4Q25YV29MRkRZOFRWdFpJWG9ldl9EQ19fRzZta3NNWlctTHptTDhmM3lUSkhNNmU2cFY0SmhxMmFsTUZYeDhmVEttYzlyMFZVZV9iY01OQm1xWlU3cTk4Rl9LaG9BNlYyRUxaTXpEUUV3TDlnaEl6UFF5SUF0S2p6TmNtVGdncEM2WFV6U0lyZENEcU1ybUdXWkRFTHBoWk5kODU4YlJicllhdkttUjBGakJtT1RETWpGN2M3YnViSnhoOG1FVWdyek1Hd1pSMV9uZG9GLW1iWC1jT2tCSWpmZktudFdaMExnSG8yTUxSeml0S2R1eVNwQ3pUcUlVT3RQYUhLZi0weklXRE55NFp3Z2d3QnZCRGc4VzRzZnlzR2tGYUJkZW8wOWxWNmQ5Y3JxZTRLVGlxdDgwTmhfVWhpMld6MnYtdUl1SU1GZGI5am4ydjFBb2VzanBXN0ZVVG1pdEREZWRjMWQ5dw?oc=5"
-      },
-      {
-        "title": "桃園2.5公頃紫色花海12／5登場！佩佩豬現身楊梅搭台鐵有免費接駁車- 生活新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTI4X1hlajBJMG9JbWtIX1dxS0NzNVhBLXVDem5GS1djXy1CLVB4RERSQ1AyU0NkbDRRYWxkS0dNRWszaGVKVk9zeUZjWEozd3hiMzNGdl9YWDVya3YtUDViVFpCU3RUMndVSUZ1ZWlndjMzZW90dEFNNWY2LTExQTduQmlJT1Va?oc=5"
-      },
-      {
-        "title": "鐵道小鎮・紫色花海 「2026富岡鐵道藝術生活節」×「2026桃園仙草嘉年華」12月5日楊梅同步登場",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQVlhTZDZiOE0xOENVMXJ6WlIwUnA0RHIyR0QtZWRIVEg0QkdwWWZJSUtfSGFiXzAwVHdTZFJBSzZQeGJ3aWtoZnNnV3B3VWFFaXRlb2pWWldJLXg4Y3c3YWlBdUdYQk83TXozU3RRdHpmS3pjV25waWoxTWMwSnZGRmZUVlNGSC0zbW1wVVVlbVdCRE1aTGVHdDYyQjE4MUlmSWlkMkJ0VWIwUHM2SGllTEZrRWNpMnJYOWR1TFN3TkR1MDB3TGtaMlB6NzFlV0xYRG1fek5wX2l2RDRaem5NX3A0bUNCZ2FIMnpxdTE5VVJGWFZ6WGxvelg4eHdUN1B0OURfSjBSYjVtdjBWNEhMNFRtekFPMUx5T0FSaXdEWnB4aUtXMGxmTklZRHZCaEpVQ0FFOXJoZGd5enlQYjAyd0NlRXdyVDg0S0JpenpLQ3lsVFMtaUNEM0lPMDFRTjVXX3B2dUFsN2xJYWxqQmwxNEk5MnhjNmdlT1hQdFhrRmdweDRYN0F1WUVaR25IdHdtelFNZHE5b25keDZKM2dWME84NlpiUmNGNS1iU3VDNnlObXV2OXFuTnhxYy1GM2wzdm1zTUNPbENvWHlBNDBnbmtEaEQwXzY2TmJaVUVXaVdkSHJpaTNZ?oc=5"
-      }
-    ],
-    "id": "c9f1c272",
-    "first_seen": "2026-11-05",
-    "last_seen": "2026-12-02",
-    "region": "北部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 3
-    },
-    "score_value": 3.4,
-    "score": 3
-  },
-  {
     "subject": "暖冬派對（無人機結合煙火）",
     "category": "event",
     "location_name": "大鵬灣青洲灣（2026大鵬灣暖冬派對）",
@@ -4939,11 +4794,11 @@
     "date_end": "2026-12-31",
     "est_end": "",
     "est_basis": "",
-    "summary": "大鵬灣暖冬派對12月整月，有無人機結合煙火秀。",
-    "lens": "24–70mm（無人機與煙火）· 腳架 · 快門線",
-    "tips": "確認無人機與煙火場次日期；海邊風大腳架需加重。",
+    "summary": "大鵬灣暖冬派對12月登場，有無人機結合煙火秀。",
+    "lens": "16–35mm、24–70mm · 腳架 · 快門線",
+    "tips": "確認無人機秀場次；海灣水面可拍出倒影。",
     "appeal": 3,
-    "appeal_reason": "無人機加煙火，海灣場景",
+    "appeal_reason": "無人機加煙火，規模中等",
     "articles": [
       {
         "title": "「2026大鵬灣暖冬派對」12月登場！無人機結合煙火秀邀您共度冬日 Chill 時光 - 墨新聞-MORE News",
@@ -4974,6 +4829,42 @@
       "appeal": 3,
       "timing": 4,
       "buzz": 3
+    },
+    "score_value": 3.4,
+    "score": 3
+  },
+  {
+    "subject": "初雪（雪山、聖稜線）",
+    "category": "landscape",
+    "location_name": "雪霸國家公園雪山主峰線",
+    "county": "臺中市",
+    "lat": 24.3833,
+    "lng": 121.2317,
+    "status": "fading",
+    "date_start": "2026-11-20",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "11/20雪山、聖稜線初雪，隔日只剩薄雪，步道結冰濕滑。",
+    "lens": "16–35mm、70–200mm · 腳架",
+    "tips": "務必帶冰爪等雪季裝備並持有入園許可；國家公園內空拍需申請。",
+    "appeal": 5,
+    "appeal_reason": "台灣高山雪景難得",
+    "articles": [
+      {
+        "title": "【雪霸山區雪況提醒｜太陽露臉更要當心步道結冰溼滑與積雪】",
+        "source": "雪霸國家公園",
+        "link": "https://www.spnp.gov.tw/ch/"
+      }
+    ],
+    "id": "2372925b",
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-12-02",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 5,
+      "timing": 2,
+      "buzz": 1
     },
     "score_value": 3.4,
     "score": 3
@@ -5097,6 +4988,508 @@
     "score": 3
   },
   {
+    "subject": "芒花",
+    "category": "grass",
+    "location_name": "草嶺古道",
+    "county": "新北市",
+    "lat": 25.0172,
+    "lng": 121.9425,
+    "status": "fading",
+    "date_start": "2026-11-13",
+    "date_end": "2026-12-13",
+    "est_end": "2026-12-13",
+    "est_basis": "官方芒花季到12/13止，已近季末",
+    "summary": "草嶺古道芒花季到12/13止，山海芒花進入尾段。",
+    "lens": "70–200mm（逆光芒花）、16–35mm（山海全景）",
+    "tips": "午後逆光拍芒花最亮；東北季風強，注意保暖並帶腳架配重。",
+    "appeal": 4,
+    "appeal_reason": "山海芒花景觀經典",
+    "articles": [
+      {
+        "title": "草嶺古道不只芒草，還能眺望龜山島海景？",
+        "source": "Bella.tw儂儂",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0tta1VoWEJXSWVlaWVSQ196cjZlSUtUTkIzTjJpUTc5eGhyWklCOGpxWVQtRTZyNTJtamVoaU9LbkxtSk9zekYxbVhZeTBFN1N6Nzg1U3AyTW9IRU0ydHBYR2daNy1NUmhqWEFoNlVWTC1GZ0ZVd2x0NzJGQ2FSYW5HN3pDd2JuNHZtNHVVR3NuZWQwbzVHRFdCalJZbVphZ2YtYmZzMnY?oc=5"
+      },
+      {
+        "title": "草嶺古道",
+        "source": "食尚玩家",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01dVJUV05raldySllJazdpS05GQmFSckVzR3F5dFVOQk9zRWV6TFY0cHhtcXJaOVpqb3F5TEpoQ1FZcTllcnprNkdIT1BuZmtVQ2kxbkdYMWI?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季將登場！山中看花海、免費換古裝　還能搭接駁",
+        "source": "ETtoday旅遊雲",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zckdrNUVhdWFiZDZtMHlySnNPQndVSWVkVUJ4VGs1b1ZaYTZQTHdqa1F5S0dfODNHby1DMk1tOUpCY0M4VVdlUjNCRXJwYVktdmdGbmJrT2FXd9IBT0FVX3lxTE5RYkx3T3ZsckdpMjRfTUhhVU9mVFg3UW94M3dXSC1sc3Qwb0h5cWc5TzAzZFU3ZUV5elFhbEtaWHplR0tSRTQtVHpUeVF1Y3c?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季10/31登場推古裝體驗昔日旅人氛圍| 生活",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaEdGdHl2N0NmRVA2M2lrM2FfS2RGcm9WV0lKRUpaVzhadC1xbFV6Y3U3UXJiN1p5T1g3czItRUs5TF8xMlA0b0ZGamdhV1VDSlpmVVZJb05WczhkWTlB?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 古裝旅人穿越時光",
+        "source": "青年日報",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dkV1dWNlbXIxSk9pMFQ0RzdzTDdlM2xzaXlFX3NCcGszLWw2R0xDZWlWZUhiQXNXbUtrS0w2d09uZGZKRTVSWEJiMV9ONjBrRklhbkJxMVBha3k5dzN1SEw0Q1dOTHVTQkhzVzBR?oc=5"
+      },
+      {
+        "title": "(有影片)2026草嶺古道芒花季 邀旅人穿越時光走進秋日古道賞芒",
+        "source": "觀傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WQlJyTTJESEwzQzBQM1QyTGhPLWRscms4VHVCUGpuOS0zdDlDWlJ0MEFDSi1iaUp0TlZVRlpXZE9MTWIwYmZ0VHAteXVLeTRHQ3NTeVo5MA?oc=5"
+      },
+      {
+        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbXRWeTJZQnVHYnFnbUhZY3Npc1ktdUhqS1JlSTZsaUNESXRfOWtuWTJ1UGJRd3ZEVjFLMFhoSjJ4NFhDWUMtRFVKdmZZS3drQ2FiOGg1cFF0QktPLVVwaElsMnBHWGdBaWVUVFRCS0hjQUREWEs5aDI2RjdxSVpzSTNMa0k0eTdGMUhRbzFreDBMNS1BRTdFVWZYZ2lkNU85SFFvQ1JrVE1rcTRuZWh1Y25QRUdJVG90QVJBWjItSURod2lkM2cyb2ZYeEZveEFuUXdUN29nRDR1V0RHcm10cG5PVXhhUkFlclFGOHY4anFYTzlnVlRnN25QMlRrcmJOdHNYQmFXZTM3Wl9qSlBrbHlsdWRiZ3owVjF3WHNhU0kwdzQwSWJINzA1VW16N0VDU2RSVG1zQUxlWUtuQm55elJBaUdPNVlySHIxWV81TzZWRkZabW5hVVZn?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季",
+        "source": "人間福報電子報",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xUkEtdzllWlRaaVhNZ1ZGV003MHJOZGhyajkzQ2dvSHUtQnV0bmVCeHNISWltVXhtOFVOd1BwTy1YVngzOFBQVkRLQ0lxdms4TmNNSG50VzQzUHNuNElRZ2x2ZElySkE?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季25周年登場 古裝穿越時光、秋日賞芒浪漫開跑 | 熱門亮點 | 商情",
+        "source": "經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Jb1p4VW9ka29SOUZWS3JOczZiSXNQclYyZGwzc0s3cVNMeGs1dS1kWUF6UmtQNWgxRHRkWFN2VzNXVzduZFNjdkE5NUxBbzFkWDh3dUtQOUhYZw?oc=5"
+      },
+      {
+        "title": "芒花季開跑！草嶺古道看「秋季限定白雪」，假日接駁、免費古裝、礁溪泡湯兩日遊攻略",
+        "source": "食尚玩家",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZcDRFOWFBNUVzenlMd1dla282aThHNmlQQUVWTXhyRGI1SVdyR0NUUmpMVlJJekRpN0dwT1JOS3N5OC00U0tmMVJubXVlcWRQUlUwYUQ1MNIBXEFVX3lxTE1icGlqMC1IR2dnd1VFMlI3dmRPTHl2TXJXWFlVT2pyNktRcDFJZ3NsdEI1MVhIdjhWdmc4dUhLelRXSE5oZlVZUExRM0xEMFg4aUN3TDJoS1lyQ1ZY?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 邀旅人穿越時光",
+        "source": "臺灣導報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZFNSc3VCempDSHAtVW40cWl2Sjl0YmNSUmU3ZDl6cWRERDdHbEt6cEN2eGxkejNUNjhWaXhGSFBlV25CV3RQUXcxWTNIV2xwT1pjNw?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季邀遊客穿越時光 兩條特色小旅行遊程深度玩東北角",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRXVMMUtCZGJsVEstbm02R1VjcHI4TzVOWWQtSFNJYmY4V01DdUpCQm96ZDQ1V1k2bEk2aGpNdHNVQ1FkSFlsQ25wR2RLVm5a0gFWQVVfeXFMTUwtQThiNTlDcXdQMGxpTlk0eExELURlSVFfVXZJSURPTFNONWJNUldaeEhFbnZJM2xGczRSMFN4XzhoVXA2R0J4b3VuNkpkck9KWE5Ucnc?oc=5"
+      },
+      {
+        "title": "穿古裝走進秋日古道 「2026草嶺古道芒花季」推全新玩法 | 中央廣播電臺",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTlB4TWtlcXlaVTQ2SW9LZ3hfVmRaNWJlbEVXcDhJS2NnYVl6ejFFTjFsUC1UU18wN3I4bGx4WWMzamRkVjZmeWNXbldLb0diVlk3SXR3?oc=5"
+      },
+      {
+        "title": "銀白芒花海一路美到11月底！2026草嶺古道芒花季回歸登場，25週年免費古裝體驗、交通接駁完整攻略",
+        "source": "Marie Claire 美麗佳人",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdWU5c0VoQjlnUC14NmVRLWFfc0xDUHhmY0wzUHphZldwUTNzSEVoSDl0Y25oc05fcXRlRzkxZmllN3N0Q2ZhcnhGOF9Wc3pEME9qRGZyTDA2Tk85WVpKSG9mTQ?oc=5"
+      },
+      {
+        "title": "2026草嶺古道芒花季25週年！11月穿越時空秋日賞芒，集章兌換、假日接駁與兩路線小旅行攻略",
+        "source": "微笑台灣",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oODRLSzFqQmNTYUVCYkdZRVVabm5ha0FBUGludmRoSW5NcHVrN0JhWVV5OEdtd2VYenRrc04xOEJsbldVZnE5eUtCbGROWEZkcHJfdQ?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季玩新花樣！10/31開跑 免費接駁、市集、限量徽章別錯過",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FelRqdHNPSV94Zm5Ma0lGTmJVUzRHd0dsdmlzRDBPd3M2MHlhdm5CNmZnZ3d3WWxUQU1TSVdhcWpxNkQ3SUI3VlBPNGs5WmRYZFF4a1lR0gFWQVVfeXFMTkV6VGp0c09JX3hmbkxrSUZOYlVTNEd3R2x2aXNEME93czYweWF2bkI2Zmdnd3dZbFRBTVNJV2FxanE2RDdJQjdWUE80azlaZFhkUXhrWVE?oc=5"
+      },
+      {
+        "title": "2026草嶺古道芒花季登場 25年秋日約定邀旅人賞芒穿越時光",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQaTQyVW80eTRkSUdEQ0ROZ0tqU0ZyT2NULVFEaGtjYjNoV085bDZQREtOMTRyMEVva0VuazhJX3RxQ3VmUXNQRlpydkhHbTJuV3FwcXNxM3ZWVXNRWFJNSDl0VEpKNnBqeDN0blAta2VXT3A3dWNXX19HRUt1VVJQYjlJYmF5LURyZ0hJbkVkdkMwNHNhMUI5dzJnXzFzd3VwRTFpT05Fa3VjT0JKVlh1eW9KeDMwS2JuV0JVbWd4MUc3M0FmaTRfaUFBUUFEbmhJcEtXNUlNdFJEM2oxMmdiemtfbDRzWG54Tks5dnZHdzNkd1lDeTI4WjJCQ2tUTF9UYjdzU0JIVERUMmxPd3Z5eG1VQWpwY3FPaV9MekVKTVNtbGFvYzQwQXg3SlNiWG9wWGk0QjNCdjhBdTd4RDVIdy1SR2NaUXBJUXdBMV9yUlE2MW9JMkJ0RHhpdUw1NV9ja1hGUFM0NDR6RUlHdFQxcQ?oc=5"
+      },
+      {
+        "title": "2026草嶺古道芒花季",
+        "source": "觀光署活動資料",
+        "link": ""
+      },
+      {
+        "title": "草嶺古道芒花季玩新花樣！10月31日開跑 免預約接駁、市集、限量徽章別錯過",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZTRlY0R2Vy1nVDFCZDZBVXN0ek85WWtSc3ZUTXZGcVhfTzQzS3VCMEhrUWpDQTlhc0VSSFdvQ1dNazRIaXpjemVxOWhiTG0w0gFWQVVfeXFMTkV6VGp0c09JX3hmbkxrSUZOYlVTNEd3R2x2aXNEME93czYweWF2bkI2Zmdnd3dZbFRBTVNJV2FxanE2RDdJQjdWUE80azlaZFhkUXhrWVE?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季10/31登場！假日接駁、特色小旅行與集章活動全攻略",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPLWlLNlVPdjVwSU5MUnp5RGdTb2hlSFhxYW9FMG1IcFJEZzdZN0hhUXNzMkRLNHBub3ItZUJxb1JTb0N1Q01yMFc3d1NiNXJ1czFGaUs4cEVVYklVMEszZVliSGFPcjhZWWhjSjhoanpsLVJ3QTk4ckJBcnFab2duN0pONzRrY3d0ZUlCLWFxUlNENkNlUkR6UGhXVWxmSEZuYjlVMk5XTi13ZEpkdUhwTjRWcDJDZTFBU1ZIWHpTV2dZeG9OcHJqODNjLVpURVhHQUZKYlg2WDhsckRGQmN3ak9Zb0JITl9qZWV1TExySWRya1E5UzNkcC04eHFyOFR5MThnMFFSYUdxaUg0TUdPZ0RXRTZTQVdBdE1VYnB6dkVXYVZhLVpaOEZ6Z2FBaU8xc1BxYXFsTnhEd1hWaEhrY1dSdC1GQXRaUlBvdEU1cEw5VEx2eWhTSDVUV0hIWU9TQ2ZiOWFISWF3eDNIbGlRTjgxS2hYbTFwd3lMS1lfZklWdm43SDJ3bDVYUTFfbXdSZWlBdk5zMGx3NlZibElFZTZpVWNPWklv?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季推古裝體驗 集滿3處印章換週限定徽章",
+        "source": "新住民全球新聞網",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVNJcEtNSUFVWFZ5Nm9GUUpraXpELWc2OWFwdERMOE13dGp3a21hS2xPVUZldGRPOU9CemhzUjBoeEVDb3BVSFZDbVZxOGR1M1R5NFNfYTN1eWJ0dHZZamlLc2R5NGhwRlVmUWFsVHA5b2RmWjRLM0NOQ2QyOUd5dEFVNW05S1pFS1hWNkJUUnA?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季推古裝體驗 集滿3處印章換週限定徽章",
+        "source": "新住民全球新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkxSS1lCc0FtRVJiVTFDZ1FlWEZDdnVzXzAwdjJtUlg3R0VUZXJVVHQ4dU90elloOXBTeTZiWkNnTHk2UF9hVmRMZHFPQ1ctdHhSVm5nTzZ1dGJJZDJwTFZ4eTRGVHZpYXZyREo5eU11SzhSVnF0NWNzMVQ3NHktUUtIRGFUeWhtRWxONnlPeVFjVmUzbzIwcEFORXBSMlFlaUs2aXpvaVFOZw?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季25周年！10/31浪漫登場～假日免費接駁、免預約賞芒",
+        "source": "葛瑪蘭新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUMmk1TUJjOFMtUU5mcEt5NjhLRHNVR3gwTUxSdDlqcmFTRTNabTRZRUFGNk5xZC1QNVpYUGxBc0pwczJLenJiVTdmYllzSVhGdjNjTGxIUQ?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季玩新花樣！10/31開跑 免費接駁、市集、限量徽章別錯過",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0tUUHNiZFlJeUx1SHU2NEFER05UZnJoRWROczJuRXhDanM3ZnEtSzhnMHNBZGhfWnRwXzl2SDUyaFExa3oxaUotbXowOHhraDVmczBDdzg3WnZ0OXFyelVTTjFzak85WUJpS2tIUWZNN2NkUmNEZk1SOFNabjU0R2l3?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季25周年　10／31起「假日接駁車免費搭」",
+        "source": "ETtoday旅遊雲",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4d1ExbkppTXBzQU5oN05Sb25oaUpNbEhvcVlRNlAyd2U2RVVsLXhhbDBOaGpyamVVV0VkSl9iZnNKNDN2bDVzQUNQNTJzV2MwQkFWeHg2b2ZrUdIBT0FVX3lxTE05ZzA2OENFczE2UVpBZ2FvUTExRURwV041LWs3TmhFQzlLX3A4MW9iTDJ4akJoYkwwMS1XQktSVU9mQzltUXNyUzZZOU9lOFU?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季歡慶25周年 10月底起假日免費接駁",
+        "source": "中華新聞雲／中華日報",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Oa1ZJY05oOEVneE5vcGtRdVAxYmtoVjRfWlRyTmFuSGkxcGNVeW9DZ1FVNURFQXQyY1Z2S3JwcUNYOGZfRHlWUDNVaXczdkVNV2c?oc=5"
+      },
+      {
+        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE1jN05COUdGcnFDY094VlJTMVRNaHRFSWd2NFVhTGlOcm82ZmlpVndmbEI5TjVYbldSanFySHZnMUp2ajQ3TFU0dDB1VWJZTmdMRk5sWjZhYWhtcEE5aG1EOVlIQnA2S05hZ0gyWTVGNi1GcTBPcV9lbGplclFkNQ?oc=5"
+      },
+      {
+        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
+        "source": "udn 女子漾",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90U0lHTUxDdVVKamlyX2ZtbFhyUkFOZEgySGRaVTRIVGp6aHgtUzgzalBWMDkzbU9tTXhnSVdldDNOLWNlTUcxdE5DelZHZWtCWU80U2hkMXhwb2VLcnZCM3lB0gFiQVVfeXFMT3RTSUdNTEN1VUpqaXJfZm1sWHJSQU5kSDJIZFpVNEhUanpoeC1TODNqUFYwOTNtT21NeGdJV2V0M04tY2VNRzF0TkN6Vkdla0JZTzRTaGQxeHBvZUtydkIzeUE?oc=5"
+      },
+      {
+        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUkFFWXhiMTY0d1hETVpHRlRPTkI2dkhxLXctajgtczBPRWY4RlZ2LWdPam50RVV1aV8zR1FVYXg5cjRtT19FNlBGZnlDdThPYmRheWJFY2NvS0didmc?oc=5"
+      },
+      {
+        "title": "[遊記] 淡蘭古道北路全段O型三日",
+        "source": "PTT Hiking",
+        "link": "https://www.ptt.cc/bbs/Hiking/M.1791989242.A.BB9.html"
+      },
+      {
+        "title": "草嶺古道芒花季10/31登場 推古裝體驗昔日旅人氛圍|藝文臺灣",
+        "source": "僑新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yS0pyaWJ4bjA5Zk5mejFPRGlOcldaY2poZjR5U0J4dTc3UGxVTWtCTW91cTU1RTVwTFdfR1RaRU1TbGE3N3lGX0tjbw?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 古裝旅人穿越時光 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MbWxUQWZINWFNSGVHN2RrWl80QmlUMmZGeDNLWDJpYnJrWThQWTdhSnVJZE5kSmRaTnFBM3lWQ2lTZ1Y2Yzk0TFlUUXZGbGJ5Y2ZfN1lQMnRzVUlTdTl1NEpsTHl4SVdZbVBTM2E0NUVtNm9yR25z?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季浪漫登場！賞芒、古裝體驗、泡湯旅行 活動玩法全攻略",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTFFadnV3M2VLcER1bi1yVEFGMWNPRWo4SC1xQXpLeFRkM24wc2NROUNaUkhPRENRX1VjZkZoUkVKUmMwanEwanJzVDVKMnBUMFZ6ZmJYSV9KOGlUeE9lMlBjVlVVU3NpREJ0UHdsY1FPMjB0dENPdWcxUVg3RUFrRGlKSzJfUEVZZWNhVjE5eExmS0J6bFZPenl4N1JuUEpZYllaWnhlSVVqODVwSTNCV3M1TndMa1ZHalpkYnZRblJHRjJEbWdHY01DbkdvelloZlA3OHBONWxvUU1UVmx0SmQ3cWtyV1UtamZlTHctbzAtTXo4WjhCcVF2RlF3bVNNWUpIM24wSWt2cmJuVkN1NTIyZG5DNXd3SnRfbUctNjhrT0lKd3JqbHFiUlNzTGo5dFg0SkJtalBlOW1Lall0QkJwd2ZPa1hCN1huUGI3dll5eXlLa0FoRzhBMjVSanVCbEpaQTZ5cFpicmNOSERKSmR5bTU1R0wwV3dkNnBxT2diNzNmcV80aFBESUNHcV9Ta2wySzhmaFd1V09ZNE9GZjdaYmEtUUth?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花盛開 邀金秋健行賞美景",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVUJxc1FWNHF6aWFsRUdFX0N3R09NeWRxRjA3VnRxSjU2WFJLS18xT1ljaHd1TWYzSmxuMjF0bC0tZWEzVHFFQ1ZmY3I4NDhyR2dzVnRNQ05obzVSa19TNS0xWTlrOFNhZmVVd2lDX19NcHZGRkNScGFWci1PYzdqUldBN3hkTFJZX0J0SW1aMnQ1OTkweks5RV9zQnV4X2tDMHJQc0MteEh1SmpVTWhsSVgzR0w4cmI5enFfcFJqc1JPQXV2ZDd3cWp0SnV6UkZaajFSYnRPUXVlT2NoaDNJaWZva0pzYnBLM1JFalVpOWNsaHNBU19vZDJwUm5XbUI0Vk1ILWppU0dUSDNvcnZ3YXF3alU?oc=5"
+      },
+      {
+        "title": "「2026草嶺古道芒花季」 穿越時光，走進秋日古道 賞芒、集章 體驗不一樣的古道旅程",
+        "source": "udn 女子漾",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoT2FRYkRja1dfdk0tbUhjYVYtTUxxenRZcWVncnY3enFDT1VYdmE0WUNwcUQzLWJjOGRtX1VCVFdXTHlKNUxRNXBUU0k4NC1DckJ2TV81b1B3QmxQ0gFiQVVfeXFMT3RTSUdNTEN1VUpqaXJfZm1sWHJSQU5kSDJIZFpVNEhUanpoeC1TODNqUFYwOTNtT21NeGdJV2V0M04tY2VNRzF0TkN6Vkdla0JZTzRTaGQxeHBvZUtydkIzeUE?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季迎25周年 10月31日起假日免費接駁",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQQVRyNHloNnplc0h2ZEJNZlZSZGRtM2FQLUhTNHIwN2xfLVdQcFBOTUFrVkxtODNTakFOcEdrUWFMX18wdi0zRkFEeTE0S0JpSjFVejdGUlI1RjJxaU9qLVBxbHliOU5ic1BhcnF6c3JJeGJQX0ZKcjlvLXFHYkFrZlg3VTZ4cDBmMTk5eEZpTWF5amE1Rng4emNoa0k3Vmh4N19PTGE3V2lDRGF0aFREU1pGVTNzTy1Lak5iYzF0WGFseFNIaS1MSng3UGVoeGdaTFBiTVBSUHdXbmtJdFNvQ21oWWp1YW5vMmM2ZHVXVWx4WVRCN1V1THRIRHEwQjI0SGJKWlJGUjJZR1Z0R0JJWHpkRmc1LS04VDQ2VE1Rckx0NWV0ZDBNcE9oYy1PSjlIZzBtZ1paUmlaNmdfdXJqUg?oc=5"
+      },
+      {
+        "title": "薔琵重創草嶺古道「全線封閉搶修」　官方：芒花季確定延期",
+        "source": "ETtoday旅遊雲",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVaDhONzNqNHZVUVYzMTdhWklsREZraVJLUHhpUUNJSlJMblVwZTdUc1FrMzdwOEY4ck5WM1RqLVFhTVlsSjdoREpoMmwyNnV0emRHTUJDMVRJQdIBT0FVX3lxTE90NmJpNGJ1SU9XRzRMaUNqRXQ1UGJJWFFhREhpbkYzakZPbDN2NTc1dzgtWE1Gb0RjbjJSNjU3VXhLY0ozWUlTZi1COUZlSDQ?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 自然美景與百年歷史交織的秋日魅力",
+        "source": "Rti 中央廣播電臺",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rMUpMcmFlMmplRi1UNXBsXzZlTTdLbVZDcHhLdlhBYmJmcWNFSWJPb3A3eUJYUnJpRHIxYXNnbTVtOTVodlFJVHpZNUw5RTVlZXJwN1AyaUdwU1JSdmtvUg?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季延期了！颱風造成步道設施受損～活動改至11月14日開跑",
+        "source": "葛瑪蘭新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52TUhQYjRUaXQtdnZpLXFPaUJMR3VVcm9FLWthTzV0Z1ZOWG1nUkpsTjlaWFBUd3QxMW1fU2F6d0MyY1R1dTBXanVzXzZSamE1dE8wUFVfcw?oc=5"
+      },
+      {
+        "title": "「草嶺古道芒花季」邀旅人秋日穿越時光 走進賞芒體驗旅程",
+        "source": "udn 女子漾",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuMmZaM3daSk53d3ExSHB3aU5uZTUwam5WQ1M2b3poODNvdnhiUEc2V0RWUlRtNmxlV1ZBcDhULW1iUGVYUzk1eENjODhER1VLcFowVHVUNkpkRkE20gFiQVVfeXFMTzBXbzh2MmdYb21IWXBvWjNXdkdrOFJhQjFwYjhibkEtd29scjgtQ19nenlwYWFSRFdqZUtaWlpmMDJncEx4SUdwUVRzMUZ2bUd4NDRXaXZEMHN3aXpuaHVZRkE?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季活動開幕日 延至11／14日",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTGh3U2VfeFpOTXh4MWFiejZWTUdSSmt0cVQyYlhqWThEUk1iYnR4a0JVNzZleWo2cjZkZjcxY1l0cEdFNjlmc01VdnpaVzJVQ1RoTUUydGd6N21fWWs2bFQtWktodlJieDNXZkxwSG8xZi1oZzluMU1RenZHdlU3Vjg3VXRkbjVIZzNiUFdNSkZtdGRVVVRQVjdpVDN0TEFNWVVZLTJVYzZCQjBNZ25MRzZuekM3QTVMcnYzUm9GeHc3cmtLU0kzMlR6bXJmVXAtZERTbExzLXc1ODRVQjFCcHVhWGNZdTFURXJSbEM2MGhZalh5ai1Jdl9BTHdQQkRFcUVNeWtCSnJESjdPMk5J?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 因風災延遲",
+        "source": "人間福報電子報",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wYmtFT05PUjh1a0dOcms0cDg1Tm0tTEl0SkhsTjlOcEhhTXVpU0VBNWVCbC11VWpPdTJGbUticmxkZjh0ZG0zcEdscG9Rc1R5cTNIaEdxT2Njams4aWFiX2pSY2ozMDA?oc=5"
+      },
+      {
+        "title": "2026草嶺古道芒花季",
+        "source": "觀光署活動資料",
+        "link": "https://events.necoast-nsa.gov.tw/flower26/"
+      },
+      {
+        "title": "【2026草嶺芒花季】路線難易度推薦！接駁車/公車交通一覽！活動時間資訊",
+        "source": "吃貨瑪莉",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBRaHlxSkVKbmdTTmpncl9tMFBkWUN5alF2allwR3N5NTJJeksySGUyTUVNRk5EeHoxcG5paQ?oc=5"
+      },
+      {
+        "title": "【2026年11月活動推薦】新北耶誕城、日月潭花火節、草嶺古道芒花季...全台熱門景點報你知！ |【玩樂行事曆】",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPSGJORmdOdTZISC1FOXBkd25DWUJmdDNyWTdLZndxajdwVmg1UkVwanl6S3p5ZklsMWh3UURJUGlvWWZzb0U4V0FDbVRYUEtxNlNObFBmZnN5bWJpMnEtLTJxYWF5MndWSkFyMEZnVnNwcXMwMXJuM3JGR3JPYm9wbmc5VUlqZWI4TjZKXzFXWjdkSU0yRFpNanJiVW9xQUNOQ3R6SWdrLUk5Q2FRZ19XenptSUVDaGd1VXdDaUxjMTBYb2RSbWJnUzVMOHdlMWE3RWhEa3hxNGJjUF9LUVo2enFDWW4wa25iLVNleFRNdjZIYThIMjNPeUNUUkV5TEFSZEdseGk1Z3hvdlF1V2ttTWVKTWE1NGstemhkN0duRHZtempnOVdya3o2MURuOVJVamJMRmJRVXBRRDY4VkhxQUJtaEQ3eFhEXzNRSXFCMjJUbU1rc2VFaU5vMTFIXzA1akJ2cW5JRFBId0ZYbXRfQURmV3RYNUdNVXNoX0F3RWdGVGgxcDdmV0pFRlg0bjBrSDk0dGQyRGtLMEZOUUo5T0daSWxmOGNtVFFEelBsQkZXSFhyVDhoTWhwcVh1eFVLcDFwNGY2ejJaSWQzNWx6MHZJN1JZUDdKRXhEYUJDSzJGMVhYVGRUWnRRTEFLYkhSejBjbVJoMlZMYUxhSW1Sd0ltM0FUb0JUOGE3c0dfb2p1WFcyaVRkQVNmWWdqX0RkSGtjVnBpcm11NHdsNjdJckM2emJ3anhSMWppTExyODNKUlZ1UklBd1NEbVlKNEVwS1hleFo2V3NoMjNGcTR4NnVnMjJTRGxkd2o1eVYxUzJETk5EVHZ3ZA?oc=5"
+      },
+      {
+        "title": "2026草嶺古道芒花季登場！25週年免費租古裝、集章換徽章，假日免費接駁與路線",
+        "source": "TRAVELER Luxe旅人誌",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GRGtoaGRwejNJTEJTWm43cFBaTmRFaGxRY3RfcTM4bm1yN3QzUHVPbjR1QmlZX1JlNkttZS1TWUpPWUNsUkVHd3pMOUc0Y1BvbVM0LUZ2d1BPWG55WFNfMw?oc=5"
+      },
+      {
+        "title": "東北角草嶺古道芒花季25週年光接駁遊程串秋冬慢旅- 瘋台灣",
+        "source": "觸mii",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QOVlIUXhIbl9vNXBWN0xjaThfNkgwOTI3ZnlzaGI4d2FvX0xXSWxGMVd6UVhUb2duSTdSaHlkdHJEc0ZMX2ZwdXpnbzZ5REs0UDBNNkM1cXoxS3h0dXUxUU9rSXc4VlpzdGFSeA?oc=5"
+      },
+      {
+        "title": "【觀光】秋遊東北角草嶺古道芒花季 11/14登場 假日接駁、特色小旅行與集章活動全攻略",
+        "source": "正聲廣播電台",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mQS14dlFPaS1TMVFQeHRNbnFFbGQ5dUJQMFZrd3RMR0lyeXJmOXVLQ2NubzVKRVVqcmVNSTZpaTQyeDl4?oc=5"
+      },
+      {
+        "title": "基隆草嶺古道芒花季至12/13",
+        "source": "臺灣導報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QaDJ0SjJVZmdYNlhzbncxeGttSkxaM0NQOTA2b2VGZUt4c2FTUVcyWjEtZWdpZ0V6TkV2TnZVY2R6aG8wVkNpc2J3b2tFWWg4TmNwVg?oc=5"
+      },
+      {
+        "title": "草嶺古道芒花季 到13日止",
+        "source": "臺灣導報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IR1hnT0VuZVdmZ19FYXN0UXJwV2czUklxNXhoZ1Y1ODA5THRWZm5mWGtEUjhNb0Y2TXBvcXMtdnNibzNDbDJDY3BKWEQzbksxcVhBUQ?oc=5"
+      }
+    ],
+    "id": "1de68b3a",
+    "first_seen": "2026-10-13",
+    "last_seen": "2026-12-02",
+    "region": "北部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 2,
+      "buzz": 5
+    },
+    "score_value": 3.3,
+    "score": 3
+  },
+  {
+    "subject": "北金牛座流星雨火流星、冬季星空",
+    "category": "landscape",
+    "location_name": "恆春半島（墾丁）",
+    "county": "屏東縣",
+    "lat": 21.948,
+    "lng": 120.78,
+    "status": "fading",
+    "date_start": "2026-12-01",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "北金牛座流星雨在恆春半島出現超亮火流星。",
+    "lens": "14–24mm f/2.8 以下 · 腳架 · 快門線 · 除霧帶",
+    "tips": "挑選暗空、背向光害的方向，用間隔拍攝長時間連拍。",
+    "appeal": 4,
+    "appeal_reason": "火流星可遇不可求",
+    "articles": [
+      {
+        "title": "搶國旅補助 首選恆春半島秋冬星空",
+        "source": "信傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fTVMxRzlfVE9TeGhIdHNUOUd6NGxTd3I4cEpJS1lQM3FFRGt3VXR0RTUydU5FQ3NnVndfQVZYeUw5WTliektjNnJHR2pBQWpqSGJUSFN1dnV0dw?oc=5"
+      },
+      {
+        "title": "搶國旅補助！小墾丁邀南十字工作室專業星空導覽 追尋獅子座流星雨、仰望七姊妹星團",
+        "source": "台灣好報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ickhHaURKai0tVzhLcmRuRm9ISVBCLXZ4bGRqMmFzcGRtYk4tVEZrVmZzTVZSU2xCbzRDOGZ5TFB3UXpQTU5sdDJ2SUYtUkVMQ2c0?oc=5"
+      },
+      {
+        "title": "11月天象登場 木星合月、火星合木星、獅子座流星雨",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aSGEzMWIteWRjM1Bub3JoN3p1eTAyVm0yQW9WSy1wQUNfSUNxQkIyNlo5RE9xWnZlZElBME9sUF9Dcnh5TlEyZk5fRWc3TFh3X1E?oc=5"
+      },
+      {
+        "title": "今夜賞「月入鬼宿星團」　獅子座流星雨中旬接力登場",
+        "source": "ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QWjRMU25mZjhiQjN1cGtST0QzMjlnaWtSU2h6NDJVbWUxREdiWFJsNHI1M0dyTUV5WmZYczBnSkxxVXFIbjRJcGF0RjUzc2R0eDFOTXJqNDhHMXBzdXfSAUtBVV95cUxOWkhLWEw2TWt3ejdaYURBM1NGRkluTVZ4Z0MyOUZ0YzE1SXExOGhYNWFQZ1ZpLUFnX0dhZFRHb1hjU2VYcldqeEZJRWs?oc=5"
+      },
+      {
+        "title": "11月夜空雙星伴月 11/15火星、木星相會 11/18獅子座流星雨極大期 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSS2hjNGtUZ2NUZk1JSHlFVXppVUJrVk9jUXdYZkNMMFV1MEp5OWQ3dEZfYjM3R0xCVE83TW9tdzBTeFVSa1BDZUdIZmM0MG5kYWY5X2xR?oc=5"
+      },
+      {
+        "title": "11月流星雨接連登場　南金牛座或現「火流星」",
+        "source": "Sing Tao Daily 星島日報加拿大",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdnhmeHZGZlM4MVBHRVlYWlpnLUtMaDVOYU81YkRJMU43V2VnUzdUc1djSThEQXZqc0M2dTRzQXFUNnJFS3p0Mko1UWg0YkpQRTRReExySU5CMlExRF9XcTJfcTdTMkstOG9LdF85R3pKTVlGSWdBcW5kNHdTcF9tRjdfcFZZUEZPNE5EMXRsRU4zUzdRMm42dHlzRUJYRmFCWEwwVlhCSjJhaUpTVDFIZ094Zk1VVXdMQmdTYmR1TUNfNHY5d2FSajlpN3ZCODM0YzlnOFFkVVNjZ01qSHczX0RHNFZuM3J6eWZEN2QyMElKMzM5LVNYZXc2MHJ1Z1VWQXFPcy1RWGVKemVIMnhGYTU0RE11WUFzd25HNndiR0ZhVlEwcWk0a1dCOEh6NHBvcjdTTTIxY0Jibk5vaTNIeUtLdVctcmtFS050d2wzb9IBjwFBVV95cUxPeUpRMlRnLXZvbzlmY0V4OExoOTh6ck5UNFRPMnBqY016aW1SLUhUNDg4MnFRdWQzQm9NZWdWeGdORmhBX1pSeHlBdWgtVFN4S0xGcE5IX3RsM25JZldLQlV5THVWOEVZRVJ6dmxhVW1YUVdzYXNwUVNUNnZwTU91aXVrLXFzWmw2bTNUc2RBVQ?oc=5"
+      },
+      {
+        "title": "天象預報-2026/11/18 獅子座流星雨極大期（ZHR~15）",
+        "source": "臺北市立天文科學教育館",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXdQRmkxT19RdTI0OUV5QkxTSkJxYVpRbHQ1VkRpdjg0YmVfUk5UMHZRN21xdjFsSlVKZGhRSjFscEtOOXV2QW56bC1XcGc0VFFHWWlQMmJxSU1nOWNmUWRMc1Z3OC1zRFFKSnVlZi00eDQwbm5oUG5qTmh4Mlh6MGl4MkRCTGtlLVFJc2FnYUJrbU9JUU9zMVV3WF9fTlEw?oc=5"
+      },
+      {
+        "title": "十一月夜空雙星伴月！火星、木星相會，獅子座流星雨接力登場",
+        "source": "臺北旅遊網",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yRm5jNVdtdlVRb2tCNy1ZZFJCQTBIY1VsWVB5MkJ1VWg5SGU2ZThNNVNnTWxMaGk2SkQyMGxJdXFDcFZYcDcwLWYxaG1TSGpHQ3hIdVZva0JoY2ZrNllF?oc=5"
+      },
+      {
+        "title": "11月的夜空將有三場流星雨",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUdIBZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUQ?oc=5"
+      },
+      {
+        "title": "獅子座流星雨將在十一月為夜空增彩",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cE1zb01HemdTWU5OQjdLYlBtOVBGUmRVSTFQRndienRFandjcnVQdnhRZ2hHTk96RzNpeEZqVVdNQlBiV0NwaEVmSnpOWUZyaC1XTjVwZGRzS3VaNWFZR9IBZkFVX3lxTE9yZWQwempHYmE4Q053eG9kaE0teVR5a0REQnk3dEpELW5NdmVGZ2E2bmN3TV9nRVNSU1drTUFzcjJvYkNYTy1qU1NwWXBjdGdLaGRLRVkxQ1ZMR1ZGOFpaMDlmWlRlZw?oc=5"
+      },
+      {
+        "title": "11月流星雨接連登場 南金牛座或現「火流星」",
+        "source": "加拿大星島日報",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOZDVpX1ZjX2NtSjNmU2ZCbjE1LW94OVpGbGxYT3FUS1NhV0QzVENLcGRXUWtFQ1ItRUk3M0RoNWRxb0xQSTFMWXVmbDJueTFveFltMV91S21YYld3YnZaWWxCN0Q5Umg5ZjBSOXhZMExwWmJTa3RTbmROZGFzZ2FSTDZSTlZsalprVm5sNEJnZm92ckFQU2owUTM2NndIUkM3elExN1YybFlZclJKTENwR2hpNU1uLUdBRUFvWUpyZ3V0UDVQSThwWnVyTGxMb2g4YmxIak1OOUY3V3BfaHA1d0M5RXp1NGFSOFhNa3BIYmdmVmpZbFI2dl9aUmhpeWJwQVpoYlRNQnhJTzNJMEwxT0lXODBBTEJwQ3ctRldzLVF6cXIwRk5aUzhtUWV4dy0yS2FoUDNxS1F4QVYyQWNmY3RTN2psRV9t?oc=5"
+      },
+      {
+        "title": "2026年11月流星雨：金牛座、獅子座及其他流星雨",
+        "source": "Star Walk",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IbjFSQ0hHZk03QlpJYUhXOFh1S2s1X1ctSWpQN1FuNWZrX1oyOEpoMWptdjRYeWNOemJxcDNMc2M2bm5kNjF1bGFNT1BGZ2xuam1XcXN3WGRJUHJfTllfTENuN1RwQTh1WE5v?oc=5"
+      },
+      {
+        "title": "今深夜就能看「月入鬼宿星團」 本月將迎獅子座流星雨極大期- 生活新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWJ2dVE1WnVTTVoycS1rY1QwUVFRU0NMd1FweC1lbHRDSkVrTzZXVF9Hb3hnUkNLd1VDeGl1V2I3VVdWZTBuVm1hR3JtR0hUOUs3azh6ajdDbWpYckdnQ3o5cGh4Nk10RWVZUGRPdVZtMTFjdG1OVkxNSTV5Q0MxUTFuNUhha01C?oc=5"
+      },
+      {
+        "title": "11月的夜空將有三場流星雨",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBajRWSVJpcGxpRXdTRnN0eXdHcjZOaE45bXZyZzZiNnk5bGZ2SXhMVkVMVUZYRHZORndITDRUOVhTTjlqVW5ZSkRpLVh6TzZTQ1BfTlBZNFZlT0RtOHN6WtIBZkFVX3lxTE15VlB6d0RRSWIyTkxYa2V3Qy1hNnU5R1UyRHRxUWRJcHc5ZGNtRHNMNVFpcUZNLW9nRXpINHo3cEdkS19ZTGFOdmJBZmRuZXFLM3M3NE5yQWItMWxQU1Y4aFUwNkhvUQ?oc=5"
+      },
+      {
+        "title": "獅子座流星雨達高峰火木星相伴點亮夜空| 星座命理| 生活",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mNFo4akc2Z3pKQy1nVWJrWF9CdDZZT2hmSlc1R2NTVVJJYWVtbl9nUWZ6a2VnNUloTGtMSEJmaHZrdUs0eEx6ZXdPdGtIQWJ0?oc=5"
+      },
+      {
+        "title": "獅子座流星雨達高峰火木星相伴點亮夜空| 星座命理| 生活",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92RjFnMWtqbFgycVlINE80R3hnQVpYdjhDcjlGNDNMbDk3aGhaVzNxX2RJSWpMR0VhQ0hGaURpRWJxd2RhREpWV295ZlBORmliVHkwVlA5Q25FdmFzcDBRbVJvck9xM2ZhcUFEVkl0ZUZ1UTN0?oc=5"
+      },
+      {
+        "title": "11月也能見到流星雨，11/18「獅子座流星雨」現身！最佳觀賞時間、地點，向流星許願4步驟一次看！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hoUnE1elhfdGREbklUdUI2N3ZiYS1VRGduZU1aTGhRZDBFUGwxVU5ZenZkeUE5ajNwMlA2TnczQ2NCdlBlbk9tekltUW1ZbmIyRzlJSC1HUWJkMHNtaUQ3d0pyUHZGQ293V0dIZlBGV2xwSk5qb0E1Rm1ya01DZnF1aHhkX0VWamJpbndPVQ?oc=5"
+      },
+      {
+        "title": "2026獅子座流星雨11/18登場！凌晨3小時最好看，觀賞地點、拍攝攻略",
+        "source": "ELLE",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kMTNkT055Yng3bTFrVUdHUkRNVWhOWkNQTDFWVXZCOHJmQ0d0ZEtBYTdORG4xb2E1VUZsYS1reTE0d2hDbGdERXcyNFZmZFBHOGFEVU5saTRpQkllWk5QNnRyY1czU3ktNk5raXJvekZ2cmlCSHBaYWVveG55ck0?oc=5"
+      },
+      {
+        "title": "獅子座流星雨周三爆發！11月絕美夜景　火星合木星、最亮金星接力",
+        "source": "NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FWmxpbE9KS3lhSjdBek9Kek1qVWNQYkJnc2kwRmhNWk5HX3VtZDRGcHdKQlZWYUY2Y2xoQkpDQ0w1Y2JCc21mTXVPNW7SAVJBVV95cUxNbVBCRFY5X2FmTGI0a3JGaTAybFczdUVaZTRVN05pZVk0XzJ0dG8wRU9VRVFKSGlpOE9CTXlkaWx1bk1CNjFNSDg0NHdoMVdjRExn?oc=5"
+      },
+      {
+        "title": "11月也能見到流星雨，11/18「獅子座流星雨」現身！最佳觀賞時間、地點，向流星許願4步驟一次看！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVmFSUlhBYmtVczNYbkx2UWZ4M0V6Zk54b0tUZ09mVEJ5amQ5aTJPRldjUWJCOUJ3SG9ocWhjOFNZS1Mtd2lPczBERzMwMDREU3NZejZvZmJQMlVRejkwNC1VazBZMEdzOExiZDlnRVZhVzg1cWp0VWJCcW1iSUtNMnVOX29sTjFGWDVYdXNYS2RKcGFk?oc=5"
+      },
+      {
+        "title": "2026年獅子座流星雨：極大日期、觀測技巧與歷史",
+        "source": "Star Walk",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWmlYM1VDQXFzLUNHaGstaTRtZFoyOS1aekxfT2NZN21LSFpTeGc3QjZPaUF6bTBCWkFJeDdvZllOYUt0SDBFWERha0xkVjVmbWhoRFFkVUlfcFZMeHdNQkFFaVFNdmM?oc=5"
+      },
+      {
+        "title": "11月流星雨本週登場，11/18「獅子座流星雨」最佳觀賞時間、地點，向流星許願4步驟一次看！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVS1OR3FoUWJsRll3UFVmVzlzRE1CRmQwNHVzMEdUR2dGNGdaY3AwaXV5Z3hiVE5fUHlFUUpacGI0TlZrUk9WZlpUSTlpbEI3dTU5ZGo0VUs5MUU5eHlET3VQemxMb29hcGZmVnIwWnJnZW5ONFBVLTRvcVpuaWVQVTNGdGtPTGNLYUtpSXV1aTRoM2RN?oc=5"
+      },
+      {
+        "title": "獅子座流星雨本週登場台灣觀星把握18日凌晨至天亮前| 行走台灣",
+        "source": "newsworld.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ucy1LWV83QlBkN0xjUWlZLS1UZ1RmMC1ITVhXUG1MSk5STmItVFFUNHp2UDNQSmZ0SDllb2lpb3RJdGliQUZCVVpBN1o3cHA5SGI0Y0xaUjhMUQ?oc=5"
+      },
+      {
+        "title": "今晚這時段看最清楚！2026獅子座流星雨來襲，避開月光的「黃金觀賞時間」公開",
+        "source": "Women's Health",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEFXaGltdDg0MHoyVnh6c0NYZFE2VGhwS2NWWWJRc2M2aE1yelNCR2pHQzU1b3BNVW95MGo0UmZVRWtMd0JyQXY4NnlOMnBiWHFTTl9mbWlJTjdHZldtTlBOaGl5OUdBR3U5ZnA2LS0wUEI4YlhRaDVTRld4Y3RFcmF6UkhkdmFVenZiUVEyX3hOT1VRdmRwTnRn?oc=5"
+      },
+      {
+        "title": "11月18日「獅子座流星雨」最活躍！每小時最多可見15顆流星，想許願就趁現在！",
+        "source": "GQ Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBITmpYa3dqd2dzalQ2NFdqLUhZWF9GNW9ycVNHa1VwVHh0Ukh1S01qSUZ1R3owNjY2QlFOZlBxcEY4WmhyZThrUDNwQ3JabmFWSnBIcDcyQVFhQQ?oc=5"
+      },
+      {
+        "title": "2026獅子座流星雨11/18迎極大期！凌晨2至5點觀賞，追星地點、拍攝攻略",
+        "source": "ELLE",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nODJiYW9rem5kZmRuQmdFNmNGbWNJMUNqWi01VUczLUczbmJMdGJZTjdPQ2ZLQUxQZ2FvcFNwS3VPNUp5WDJ6cG85Sk1Lelkyb01yaXhidW16TzFrUEoyYUFQdm9FUElFRWY5eUtXa1d0djVBdFBCWFhTa0h5VXc?oc=5"
+      },
+      {
+        "title": "獅子座流星雨來了！11/18凌晨迎觀賞時機，鬧鐘記得設！",
+        "source": "造咖",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Uc19kSS14Tnk1VzI3WE1Gc0dsRVppazlmZjFRREhpODVhMy1YcWxsX09XMjVweV8tSEIwTURhcWdrc2VTU0R2Ug?oc=5"
+      },
+      {
+        "title": "「獅子座流星雨」11/18登場！把握凌晨3小時黃金期",
+        "source": "TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNlFDSkJFaTBJT1JIVmZ1T09VWmh2dlBRSzRLT2ZaS2NBaXdVazV1SXRTQTJob1d2OHdJNTVKMHhLSi1PZEkwd0xVSkUwQlhNVk5fN3cwaGlZcXFKMGN4VUZUY0x4Ni1jMnF2OEowOVhMWEJCeHRMdlpOcjh2MlBSaHpYUWd4cXhuUVZDWEFMYmE1enRvSXc?oc=5"
+      },
+      {
+        "title": "11月流星雨本週登場，11/18「獅子座流星雨」最佳觀賞時間、地點，向流星許願4步驟一次看！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjcxY2IwUUQ2WlhFdHRLN2FuZkludjBWQ1pSeWQ0NkRTa1M1LWpiQ2FHZHluME0wRVAwMzRTVlFJTUpxcE1nMkFTNHBfSFBLYVZFb1lHOUh2WTQtRmc2eFFZUDlXU3J5TFJHWEFWWWl1QkVOMGhmNEx5OHgtVFc1bG9DZnlVVXNqa0Y4N05kZmpraTNP?oc=5"
+      },
+      {
+        "title": "獅子座流星雨11/18登場！極大期每小時15顆　台灣最佳觀賞時間曝",
+        "source": "NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56Y1BaTTVtR1pIRmZZQzZaNlNQT0NDa0VJcmhDR1hGQjVuQWhlMGswWWYwX0k3Tk1kR1JUaGdOZUVrUzNrbmNnYjV1OFPSAVJBVV95cUxPeHlmYkVwaDNIelNNYmFGU004TkNCRk0zbjNKYUwySUluNzQwbDZpWUk1c0ZwXzd1WThIY2dRTFU0clVacGFwOGpsb1R1NG4ycG5B?oc=5"
+      },
+      {
+        "title": "【GQ科普】2026獅子座流星雨今晚登場，關於「流星雨」的科普小知識",
+        "source": "GQ Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1BEUXZ6enhhZU1Ld1hJZWJGV0ZoVU9VNkJSb3laMnJDMm5UUXJQZllFNm5DWV9PQjluSTJZaGhmeWpnbjlHb21vVHRQeWJDelZLQnlkN0lOZ0RGSUE5bGFFQWpmaVlkWFF1NUlteUJKeFV5SURRYlJyTTREZFhKRzFXYWg4d1JZbVpTX1V5STNQcjMzVm1lSnVEVVZGVTFvU0pmb2VnTGxkck5oNWpQdw?oc=5"
+      },
+      {
+        "title": "11.18凌晨迎獅子座流星雨極大期！ 附最佳觀測時段及12星座運勢",
+        "source": "香港01",
+        "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOQllZMUpkM1J6SV8yaDh6dE5XcjFFS3hHeTJLU0dRRUtNZk5IeFh4OThuSW1YVVZSX1BRRHdJWndRNndudzA1TUZhTnpoZVUwODdiRF9OdmVld1JjQVBaVy1wcnJjZmJUUkpyamxOZm1RMkxGbUM4WWpNcFhrSUR3ZDVBTjZSQUtxSGJCUWhiY2EyS1l3ZG9ySDVpVTEwYkM1WTN1SzlNWTBKZXAyMXYtaG1JRG9CNzlDcTBXN2RpN3U3MVlRY3c5NWFtbTAtMzNfS0lpVHIxX2hYa0czOHRRcGVuZzJJZUhOU1dGVnhZTTg5c3FET2pjaURLUkgtay1qWEdMdGM3T2lNZWowaVRYRUE1QTg4QUJMdUhfTXgwQlRnZkR0TDhDalJVRWxoMW9waDZROVZPLVdFUFBMendVZmZIamM0cUw2c0ZUNl9RR1N4bzBqdEZ1ell2SGFSUzFxc0JMRlpnaW81UmtsWGtDV3E3SEIwZlFJR0ZuTVVQUzNWLUppMmgzcUd6Z2p4ZFo0S1hHZFhYekFWRlotX2VZeA?oc=5"
+      },
+      {
+        "title": "獅子座流星雨極大期到來- 神州",
+        "source": "香港文匯報",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlcHZjLXRpX09POUxSNGEyXy1sS1pGZG15aWdiRHlJRVQ0dVlySGhqbjhGRWVrVGU0NXNNTnQ0eTRuZWZIeTh4SnpjZW1kWDBZLVljQi1zaEwwRldJblRSODhNdDRWeENMbmZiWEJLSFJFV2htOVpF?oc=5"
+      },
+      {
+        "title": "快許願！北金牛座流星雨大爆發 恆春半島驚見火流星",
+        "source": "民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MdFA4c3lEYmx3bHBPUWtYVXdDdGw4bFpJOG44NFA0eG9IR3JPS2pZYV9qY2Z6dFJ2eTZ2dFpKU2JzOHR2a2dkNUowUC00QlQ3eDFKUVRXenlDVFpTbEw2Mw?oc=5"
+      },
+      {
+        "title": "恆春半島北流星雨大爆發！ 天文迷目睹超興奮",
+        "source": "壹電視",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GWUU1eF9UR2U1eWhmakFxOEY2TGdGNzdhZEtJSDhELXdVNU52Q3d6TXVtVG1qSlluT3lmZGp5Ylo3SmhHcFNMaUNEMXdOell4WDVMMVpmZlFPbV9ZUFExQkh0ZlpWaFdUVWR5ejV6aV85bHFUZFlVUHBmNEpUUQ?oc=5"
+      },
+      {
+        "title": "全台都看得到！夜空出現「超亮火流星」 絕美畫面曝光",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVldpbGJZU2t2ZkM1Zi1lSmdBWTVNWUxxbGljWVBscngxNHB4cUpKU0w5NUo5YU51V2F2ZmQtaUQ2TUktay1FMkVwTFNkcjZYbHRsZEZtdE04ekZfaWIxU1FJY1dpRHd5SmxXVnlEWVhNdHNCOWVJenlBS2s2SjJZbVRsb2llRm96REpOd09jbl9IM3ozc1E3THZ1U044cGxUMlZYVzZ6cTg2TTZ6b0s2c0pvVkJocXZVR0hVMGJOMkw3TVRKSVhvelRuWTBNX3FKZzlyTTJ5bnZCMG1UNkVDX0ZaRUhpejFfWl9lSldPbjF6NEVKUElhZl9XQXZRc0pVZmhQZE1DNGtBSXMyUzl2MTVqbEhxWlotS2JxU3cyWGVTUDhQSXRjZ3U5Ym5NVm9aY1k4RUxYS2t6aXdacWpER0h5S1p5el9nZmFSVHJOUy1BVE0?oc=5"
+      },
+      {
+        "title": "討論牆 | 快許願! 北金牛座流星雨大爆發 恆春半島驚見火流星",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yVTlaTEE0em9yVWNvWk1JZGZJY1YyQ3IwQ0I5OFhzYTNjOFhqUTl6LUZTSG5XNHRYV3JsQVN5WWcyVzNnOW51THJVZnB6cDFSSGUxUWE2T1JxQ3ZYOEFqSkRDelQ?oc=5"
+      },
+      {
+        "title": "快許願! 北金牛座流星雨大爆發恆春半島驚見火流星－民視新聞- 民視新聞網",
+        "source": "民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTVhBbGZ5U3dfREJvb25ZTjJybHAtQkVpREZwdExXY0h1bVdBMWE0VWxyZVFvTmdMNkppTl9HeHRxZUdRSFg0TzZSaWp0Z1lhMUJndjR0TnhvV1cxLU1oVDRNSG9MNnM?oc=5"
+      }
+    ],
+    "id": "f6188855",
+    "first_seen": "2026-10-29",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 2,
+      "buzz": 5
+    },
+    "score_value": 3.3,
+    "score": 3
+  },
+  {
     "subject": "落羽松",
     "category": "foliage",
     "location_name": "武陵農場大草原",
@@ -5183,15 +5576,15 @@
     "location_name": "義大世界",
     "county": "高雄市",
     "lat": 22.729,
-    "lng": 120.408,
+    "lng": 120.407,
     "status": "upcoming",
     "date_start": "2026-12-31",
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
     "summary": "義大跨年999秒煙火，摩天輪VIP席限量開賣。",
-    "lens": "16–35mm（煙火全景）、70–200mm（摩天輪與煙火壓縮）· 腳架 · 快門線",
-    "tips": "煙火時間長，可多變換構圖；注意風向避免煙霧遮擋。",
+    "lens": "16–35mm、70–200mm · 腳架 · 快門線",
+    "tips": "可把摩天輪當前景；施放時間長，可多段疊圖。",
     "appeal": 4,
     "appeal_reason": "長時間大型煙火",
     "articles": [
@@ -5355,11 +5748,11 @@
     "date_end": "2026-12-05",
     "est_end": "",
     "est_basis": "",
-    "summary": "太魯閣國家公園40週年峽谷藝術音樂季12/5於太魯閣臺地登場，有原住民族文化展演。",
-    "lens": "24–70mm（舞台與峽谷）、70–200mm（表演者）",
-    "tips": "國家公園內空拍需申請許可；建議利用官方接駁。",
+    "summary": "太魯閣40週年主場活動12/5在臺地登場，同步揭幕40週年特展。",
+    "lens": "24–70mm、70–200mm（表演者）、16–35mm（峽谷場景）",
+    "tips": "利用官方接駁；國家公園內空拍需事先申請許可。",
     "appeal": 3,
-    "appeal_reason": "峽谷場景結合文化展演",
+    "appeal_reason": "峽谷背景結合原民展演",
     "articles": [
       {
         "title": "「2026太魯閣峽谷藝術音樂季－迴聲40」12月5日主場活動登場　節目表、交通接駁及住宿資訊一次掌握",
@@ -5389,18 +5782,18 @@
     "category": "event",
     "location_name": "南投花卉嘉年華",
     "county": "南投縣",
-    "lat": 23.91,
-    "lng": 120.686,
-    "status": "ongoing",
+    "lat": 23.9,
+    "lng": 120.69,
+    "status": "starting",
     "date_start": "2026-12-01",
     "date_end": "2027-02-28",
     "est_end": "",
     "est_basis": "",
-    "summary": "南投花卉嘉年華12/1起連續三個月，從冬梅到春櫻接力綻放。",
-    "lens": "70–200mm（梅櫻特寫散景）、24–70mm（山城花景）",
-    "tips": "梅花12月下旬起較可期，出發前確認各點花況。",
+    "summary": "南投花卉嘉年華12/1登場，三個月從冬梅接力到春櫻。",
+    "lens": "70–200mm（梅櫻枝頭）、90–105mm微距",
+    "tips": "先關注梅花開花進度再出發，清晨逆光拍白梅最透亮。",
     "appeal": 3,
-    "appeal_reason": "跨區花卉接力，景點分散",
+    "appeal_reason": "跨區花季串聯，各點規模不一",
     "articles": [
       {
         "title": "南投花卉嘉年華12/1登場！賞梅追櫻泡溫泉、連續三個月花海活動一次看",
@@ -5430,18 +5823,18 @@
     "category": "foliage",
     "location_name": "杉林溪森林生態渡假園區",
     "county": "南投縣",
-    "lat": 23.637,
-    "lng": 120.793,
+    "lat": 23.6386,
+    "lng": 120.7908,
     "status": "fading",
-    "date_start": "",
+    "date_start": "2026-11-25",
     "date_end": "",
-    "est_end": "2026-12-08",
-    "est_basis": "11/28楓葉僅剩2成，水杉金黃約再撐1–2週",
-    "summary": "杉林溪楓紅進入尾聲僅剩2成，黃金水杉接力登場。",
-    "lens": "70–200mm（水杉林壓縮）、24–70mm（青楓紫葉槭漸層）· CPL",
-    "tips": "水杉林用長焦壓縮出整片金黃；午後易起霧，可拍霧中水杉氛圍。",
+    "est_end": "2026-12-12",
+    "est_basis": "11/28 楓葉僅剩2成、水杉轉黃，約再1-2週結束",
+    "summary": "杉林溪楓紅剩約2成，黃金水杉接棒登場。",
+    "lens": "70–200mm（水杉林壓縮）、24–70mm · CPL",
+    "tips": "水杉林在側逆光下金黃最明顯；楓紅已近尾聲，要拍請盡早。",
     "appeal": 4,
-    "appeal_reason": "水杉金黃與楓葉漸層色彩豐富",
+    "appeal_reason": "黃金水杉林色彩鮮明",
     "articles": [
       {
         "title": "國慶連假必去！杉林溪楓紅、銀杏變色3成 波波草鋪成紅地毯",
@@ -5597,393 +5990,6 @@
     "score": 3
   },
   {
-    "subject": "摩天輪跨年煙火、柯南無人機燈光秀",
-    "category": "event",
-    "location_name": "劍湖山世界",
-    "county": "雲林縣",
-    "lat": 23.623,
-    "lng": 120.58,
-    "status": "upcoming",
-    "date_start": "2026-12-31",
-    "date_end": "2027-01-01",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "劍湖山跨年摩天輪煙火結合柯南無人機燈光秀。",
-    "lens": "16–35mm（摩天輪與煙火）、70–200mm（無人機圖案）· 腳架 · 快門線",
-    "tips": "無人機圖案用較短曝光保持清晰，煙火用較長曝光。",
-    "appeal": 4,
-    "appeal_reason": "摩天輪煙火結合無人機",
-    "articles": [
-      {
-        "title": "劍湖山2027摩天輪跨年煙火秀 首波亮點公開",
-        "source": "報新聞 Mega News",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNeTliQVNCZTFySmp1cUtjQXlneEVSQjczak83cVVmenFJR0Z6d080SndnR3ZBaHNqUDVmbS1BSVlpR2VUSnd2NTFETW94cFY4NHpjSHBkV2tfd0x5Tk5QM2ltT1JtWVdaZURyem85VFNISy1ZdzR3M3JBUXJHQjB0SWY3UXlFcVBKWGtBT3ZsZlNzWmVJOXd2b3FRUE4tMmNpUjJMZ3hNSTBCYmtHT0Y5bFNPTmx5cmhQT2t3eklHR2dfcnY1ZGpfZHlCWkFjemt5TUF2UGhWSlhzLTQ5eW5VM1NJb0ZMeVpwNUlTeXREX1ZWazBJTXI1Z01ydEdwOWhxNE1JWU1DeXZKRmFuaDVTYThNWTIxSFJ4U1llTVVDMG9LRWtNYjBfeXN3cV9adkxMMmU2Y0xmX3gxTHZN?oc=5"
-      },
-      {
-        "title": "劍湖山跨年煙火秀出爐！全台首見柯南無人機展演　義大煙火999秒",
-        "source": "NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sc1NHMENlQm11WXZTRFgwUlVRbDV5OTM0TjZGZkhDQ2RGRDR1bGZISmgyRzNIZFV1VFJSN2lGMDdLLXRQYW5ZU1ZmazFtU2tPOGfSAVJBVV95cUxObHNTRzBDZUJtdVl2U0RYMFJVUWw1eTkzNE42RmZIQ0NkRkQ0dWxmSEpoMkczSGRVdVRSUjdpRjA3Sy10UGFuWVNWZmsxbVNrTzhn?oc=5"
-      },
-      {
-        "title": "劍湖山跨年煙火首波亮點！台灣首次《名偵探柯南》主題無人機燈光展演",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNZGpKRlRwLW1OYVh3TkZ0VkVKUy1CYktCMGNDTUtuUEdDS0w1ZEc4aGlidjhFeGlyWGFUWHF1OTlINElDUFVKcUpweGJVUWtuNHQxaVAzZFlHWnZ5LTFVLWctZkd3Ymg2ejQxM09NRnZPRml1MVNNYVpMLWU1Mi1NRWJfai1Tanp0NXlpa2ozQ1NLSUdPeFB0QnlrU3RDS0hfMEVmeUZrSV9sS1BBeWVkdTJuUlJtUFR4amZDOTRoY1NmZlZpR2d4Qzc2bWt6ZC1faTg3V0FVd01jRkdPQ2RJWUxVS09kb2psMmVsV1dGa0t5eS1wMHZtZ3lEZlplUDBPVUtEZ0VJanhGbWpHX3M0LV9HaGd4d2VsYTVDRVJjc0hKcFlZTWlZQ1ozUEc5cnFFVFBZa1dscUNiTnhVeW5KUTZ2Q081bm9Dc3N3Q3NVMDFnVFRrSHVpS1dRNndMVzdHZDloMERNVXZWYW9iOF9ZalhvRlN4N2V0ZV9lU21KZGJFOWp3eXdlZGZIWC1aa043cm9GNUFyZEYtWkZXTDZ5Q1BaSnRGcE54U2FJOG9jekdUcFk?oc=5"
-      },
-      {
-        "title": "影音／跨年煙火搶先看！義大999秒PK劍湖山柯南 搶看101「煙火房滿」",
-        "source": "TVBS新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HUDdGQkh6QVpfY3p4dExwYVVvOU9LYWdBMXVlTUl1OUpscHA2aTRUcnJhM3FaOUpKN1dhb2REWHdUY21BeXU2MnlybFM4dw?oc=5"
-      },
-      {
-        "title": "柯南現身劍湖山跨年夜！摩天輪煙火秀迎第20年無人機展演首登場– 旅遊",
-        "source": "創新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HWmpEZXNTZU5QODBuNjFjMnR3SGhuc052NzVKVDBSSEU1RWFLZG9fNXVJRkVwQy04TkVVSGh3ZGhGVGxoN0w1cmFTT3gtUQ?oc=5"
-      },
-      {
-        "title": "劍湖山20年摩天輪跨年煙火 攜手名偵探柯南打造無人機燈光秀",
-        "source": "中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KeGNLb2lpTk5HZklNUXFpWS1ZTXpoTXJpczh3N05ZLV9hVk0waEN0ODR4WE9ia0VsTTJoRjFUWDNGM2N1MktjMUhVb2o0QmdVZ2c?oc=5"
-      },
-      {
-        "title": "柯南現身劍湖山跨年夜！ 2027摩天輪煙火秀結合無人機展演",
-        "source": "觀傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KUzVWMDJjb1ZCb3BWMUVxUEZzTG1EdnhDdjdTTEdIZHprYWdDd2UzQ1lIVE94azlmWjV3aGE2VzAwMWIwYUVLUTZmOTc4elB4N2lCalVnWQ?oc=5"
-      },
-      {
-        "title": "劍湖山跨年煙火首波亮點！台灣首次《名偵探柯南》主題無人機燈光展演",
-        "source": "三立新聞網SETN.com",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16YXdhWVp6cXBvMmhlTldVYko2Vk5nelc5am8xb0dMcGItYms2emI3RExRalB1cGxrNlEtY3hDX2ZMMjByX1JlRdIBTEFVX3lxTE9fb21NZTNHVC00NF80R0pfTHg3NFR6YU1VR1Q2TlE5U3RoaWNRNm9aMnhFcEpoS19lS3V2TjdJb05ILTNDRC00S1FuXzc?oc=5"
-      },
-      {
-        "title": "2027跨年煙火搶先看！劍湖山攜手《名偵探柯南》 無人機燈光秀首度登台",
-        "source": "樂聯網",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83M1p4bUM2bmtHbWotSnUxVVdlRU0yWmx4ajNIOVRJOWtvVWN3WG5kYXpCa250bXBwX1lVeDR1VG1KakJMNzFfdkRLUQ?oc=5"
-      },
-      {
-        "title": "柯南粉跨年衝劍湖山！亞洲唯一摩天輪煙火 《名偵探柯南》無人機點亮夜空",
-        "source": "知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05eUZMZHhMbmdib1hSM3RoR3hndnZQQThXZ0o5NHJFRUl1clRlZjN5RHB0UFhNNjFXUDBjbkpyalVvM0ltNk8tZkFWZl9NUWhYRVQ2c3hhRl9WVVVGbjNPbW91VGtaay1GckRJQmJTaw?oc=5"
-      },
-      {
-        "title": "劍湖山摩天輪跨年煙火迎20週年 柯南躍上古坑夜空",
-        "source": "樂上新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IeVR2U1BHZGJVLURQNVRJcUd2UVdhMkk0TmZWS0tmYXZEWHhaS1k5YzBPcVZYT3c5Q2p3b09aX1lPUGFfYVpVbkg0LXE?oc=5"
-      },
-      {
-        "title": "柯南陪你迎2027！劍湖山跨年煙火秀首波亮點揭曉- 商情",
-        "source": "工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43cXBFbzdMY05HaFBPa2E4LUNUM0ZLNUU1c1JpVlR4UEpKbDcwa0tiUEI1ZlJJejNCMWMwM3V0WTItaTBmRkw1bDBkQmFqakZkalBRQThrWTNqTm9SN29j?oc=5"
-      },
-      {
-        "title": "柯南現身劍湖山跨年夜！摩天輪煙火秀迎第20年無人機展演首登場- 旅遊新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2toSnJwWVhmR2o0ZTB2SDlHWWltSzBtWnYxYXEybm9CQmNLZzRYMVVuaWZ4dXVqWDJZZGY2dDUwYmozR2tCNE04ODRjSkZPZjFxamFNUEdPNEV2LWo4cFAtWjNsaTlRWU9KYXFySzFPalJOdGpIR2NWU2MtNDUxMnlUZU9kVERxMFE?oc=5"
-      },
-      {
-        "title": "劍湖山20年摩天輪跨年煙火 攜手名偵探柯南打造無人機燈光秀",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPSkRGVFFoeUdIOFRZMTN5WFhGSHBEeXJXSUNKdS1MdDQ1LVA1WVc3WDFhcnIzOUdnYkNIVW1KRkp1LXU3Mk5lSDFFOUh6elNySERpWmhJaV84R2lHNkJIVGl1RFAwRkh2VHJ4eEpEd21ZQzViNnktX1Ezd0thRWJ4clpEYVpnYlFzOTVxV1c0RW9ueVc1aDBkcmEtVmFZeWdpZmVMaGxsVWN6MkNwNVd2YmFraGwwSWVvWDlMQzRzZXlXb1FxWHNFcVV5RnZ6YXBJd04zMF9VZlFTTFgwalR3U2xWQnVfQnZEczA3TmpJUnVaaGYzeUQ3d3hqT2ZpUUg3UWdoQ1A3OVVYNmVNOWxveEQ1RlBSY1J6MlpNVW9FSTR1bE1zTV93M3M2NGhoR3hBcE96UmRIN3N4T0JlNU5BTjdGTGRnX09YZTFfX01XX3F6d3lDNDRRcHhGU0p0WWJjUy1mSnF4VDFidEFVeWt2VHI2RF82ZVdNVlpFM1RRTzZpQVdDZHQ0MjlwN2ZTcHM?oc=5"
-      },
-      {
-        "title": "2027全台跨年煙火活動攻略！台北101、義大世界999秒煙火、劍湖山聯名《名偵探柯南》｜(不斷更新)",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxNN2ZnR21GN2NwZ3pPRi1RLXpLUHZFX082SkkzRm5PM0R0WWxSaEZOM2JKM3Q0UGwtdzFEZ2wzMFRIS3lvNFlIX3lZalZZZWJRM0hCdU1LVzE5UUhKTmRxUlRSekRwLU00UC1pWFR6RXZoeDlFZzh5bnk1MWR5cGdUMlZLQXZQeXlETzVVWU5BQlV2NGxzVlA0UmdITUd4RE9WQVVJSXluaGFVV1Bwd0NuVG9vWUV0QlRKOHVlb1ZHLXdxNFJqOEk5c3BHcHJ6ZGVfN2VIY0RNVFN5TVYwekp1QzJxSVFka0l3akpDY1JWZWxSSG54ejNuX29mLWpRdXFzS3d0MkFfVzlLWklfWnRjRnkyVGNiNDJMU1NGWFVPclZHeVQ5R2xqQTFUVFFHV1N6QTlWSGJhaFNSMGVrRVhHemVmMkJQc0RvR3FORVJtQndLVmZmd0hpTG92NGZFTDk2U1J4bUF6Qll4bUVJaXY0eVJfTXBvblJwSVJteDh2cGRmTUJTVHRoaDZUNkNmeXZXRHBCamVTTVFBWkh5dHdmWXdRLUxBRW5FaEVwQl9OM1NqWHRkVjZDdU5fUmRQbGo2azlYSjI3SEFwMk9IbFZvTnpIYXhGeDZnYmZBUnFhYkVidnFwazB0N1ZycC1rUHlXZHBqVWdNc0JydHJOZVd3UWo0Rjd6cUp0Z243SFFmTzNOMWlZTnh4aUNCMFpRakN6NHhvbVl1T1VHajhTaGNvVmQ0ZzU?oc=5"
-      },
-      {
-        "title": "柯南現身跨年夜空！劍湖山2027摩天輪煙火秀結合無人機展演掀話題",
-        "source": "CNMA新聞聯合網",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fVjQyMUNULUZZNHZ5OUFZUmhEd0g5bGQzRWw0RDVoT2Fub2hSTldjTUQySzN2cG02LWFITXV3OTh1UHpmdjY0ZGgtYXJaQUVGVHo0S3lCY3RoNm11SXpRZm03Zw?oc=5"
-      },
-      {
-        "title": "2027中部跨年晚會／台中、雲林、南投跨年晚會！麗寶演唱會、劍湖山柯南煙火時間地點不斷更新",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQS2pIUlVjT05Yc0hQUWxBbTRSeG5YV0YxZFUwbHRLcE5ITzBwU1UxbWdFTVZJakU0Y3VrQjZaNlpyUGJpaHY2STZzWnNQb3dlbFd1RTZrT2RGeThOX21VRXhqWEFKNEsxT0dISllKaUFiWjBndDh5RWJISHplaXBSWFY3MnFWRlo2UlpwWFdXMWtUUmhUUGZYSEFHUGtjbktCbTFEb1djY29UZnp3U1FCRlRnS3dlT25qQ050YTIyaG9ZU2pKLTdzSUZEMVlFMnk5Uy1qYTlRdDlBN3BZQTFOa3lkSkxvM1A4M3R3WFB1WmlyQUtfdUdxeE5yeEt5S1c3ZVRsX3g2aGNRTV95aVZZT3Roelpzc0hvMXEzbklzTmd2WHRsY3ktelRBYkxnMFpUZ1VXOHluOXhGMFFJbHpSZjVEVzc4WlpSVjkxNTJIbHo4a0I3c01wYUliVXNTM3NsREEtM3VHRVFoQTZGVFIwMk9zOEw4YlFudTNwN3pQX194cXFzX0dHZmVyR2ttV0FEQlcwdVdLdXdPV3Aza2ZqYl9ocEhmcFpud2pwQTdQSmk5VHhfYzFCWGVXcFFjQ01WSm9YU1lSa0c3OGllQ01ZOVJ3Sk9LNExVdmZRaVRoVC1HWUozWWhmYkc2WXpLM1NLQnJGTzUzLTBqNThRUnVoZXJhVVByQjhDNFA2eWpjc2Z3Q2xlYkRUc3pxNEJhZDZWYTY1RzI5UVVZRnNwaXdmRXNST2NQMF9YQVRGVUNCaXNhS2Jy?oc=5"
-      }
-    ],
-    "id": "33dbe9e1",
-    "first_seen": "2026-11-05",
-    "last_seen": "2026-12-02",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 2,
-      "buzz": 5
-    },
-    "score_value": 3.3,
-    "score": 3
-  },
-  {
-    "subject": "2027台灣燈會",
-    "category": "event",
-    "location_name": "苗栗（2027台灣燈會）",
-    "county": "苗栗縣",
-    "lat": 24.56,
-    "lng": 120.82,
-    "status": "upcoming",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "2027台灣燈會在苗栗，「石虎穿雨靴」等燈組曝光。",
-    "lens": "16–35mm（主燈）、24–70mm（燈組）· 腳架",
-    "tips": "藍調時刻拍主燈；開幕週人潮極多。",
-    "appeal": 4,
-    "appeal_reason": "全國最大燈會",
-    "articles": [
-      {
-        "title": "長春「鑽石之光」閃耀苗栗 科技與永續點亮台灣燈會",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cc1FmMTBHWjB5Zjg5V0ZWbXBKSlU5aS15OXVkcnY2QVgtTHBNM2RsTk1IWUxvM0Z3ZTZmeGNtLXdHMmVKYno0REhIOTFMeE8zT2JoTFpZTlVnQ2JHSXo1LXA2RWQxdVpyMmFTQw?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 京元電提案首座企業燈區揭亮點",
-        "source": "客新聞 HakkaNews",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aeDY1Z0todEpDWjZwLUtxLXZDMDRNeTl3bVBKN2xOQ2dKVWZSNElvQlhYZUxoWEsxYUVsbnQ4czBLWEZFYXRIMHFDdDhLVTZ6?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗京元電提案首座企業燈區揭亮點| 地方",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EbnFGdDhFZzFPNnY2aXp1eXBaRV9xTDEzLTh2emZTbzBzVmd1Z09pSDJTT1h2Zi1Rbi1na3lqamdhWW1sNzVVQXJxM3hlZkh2X3hqUlBtRVdSX3FnTXpj?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 長春集團打造「鑽石之光」互動燈區亮相",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUi1YZ3JNOUZrS3dPSkxVbDRTQUpMSzM3VHQySDBGSkZqU2dYYTN2NDhwMkVQTnR1LVpEWmpzcGJqUWpsOXF1d0NrX3F3b0lBZ2dydkNZOHRhUFZYS1EtRm9EQUPSAWpBVV95cUxOSzBXWmUwVzZaWmpvZjY2NUx0UkpaOGlhQUpNa1AwSzNmd0Ywb1BwSElqSGRRTG10RlNvV3IwNVJSZ2xTdjlqM21GU1NDeE1EYnhhX1BSSWVGRDlXaDQtYWgtV05neXI4SUpB?oc=5"
-      },
-      {
-        "title": "「苗栗農村，本來就有光！」 2027臺灣燈會邀地方共創農村燈區",
-        "source": "農業知識入口網",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlUzYkZBZ0p6YThEcHN6Z3RXM2tXc19GeEY1Z0kyTE1SblloYVlKbUNCWHl0aUZlU3BGaUNCZjlDZWwzVVlGS1FiN2N5QXVKUjlGUm10RVFXdWlpaGdja0g2NVhIQ1pzYUYyVDBJNDU2dVFFY2FOU0lua2JfUDFMdjhyQ2lKaTQ?oc=5"
-      },
-      {
-        "title": "苗栗數位服務將大整合！單一入口串聯2027台灣燈會吸商機",
-        "source": "中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIbFBmSXV5RDFmcmVabDJkd0ljWHFxbUxQY2FROXFXUnJRYkVpSHpKdEZQU2h5eU1rQ3l1N2ZYQVpTX3gxVElyMEhKeGwwc1NPM2ZTeUVkMlRyeFE5cUdLbTcwa3c0bmg2R3pGUnN3?oc=5"
-      },
-      {
-        "title": "苗栗農村故事 將走進台灣燈會",
-        "source": "中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zektqS3RORkJUNG94bERab29ULVQwRTFYa2htbmc4VHBld0JjVUJlY3F4MFZncS0wc2FueGFUeEp2ZW85MmR0bzFwN24ycmJmbXkwUW92NW5ySy1MXzdXbmxkY2czRlI0MHZF?oc=5"
-      },
-      {
-        "title": "2027年台灣燈會在苗栗—點亮山海慢城！全國花燈競賽盛大開跑，「燈王」寶座與豐富獎金等您來拿！",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSHdqRVNWMEZubHY1akwtVmgtUndybkp0dFRhUkszZFhQS0dGeTJqenFtY1VjbUFoRVdvM1htdjRBaWtOWG5kTkMtZWRFSGpHaTVlY3c3ZUFpd1BnSFE?oc=5"
-      },
-      {
-        "title": "2027 台灣燈會提前赴日暖身 「豐味苗栗」用茶香邀日本朋友來作客",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KWnNwWTJ5WUpUelp3MTZva1pObXB0a0JQNTJBOXFzOXVEelBXTmxheEk1TjNkaTRKZHpNX09DMzBaNi1INVYwWTBiQU5uS0hQRlRubHlhUHpiSGdSeUpISGMyY0h1ZExZa3R5Yw?oc=5"
-      },
-      {
-        "title": "從一杯貓裏紅看苗栗野望 結合台灣燈會與農村旅遊吸日客",
-        "source": "中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oYUs4S21URFlVUEJKY19abnVxSWFKNjg1ZHJTT3dpWjVsR0FPcG14OENaenNSdUFHUUVwWlhBQWJTTE5ONEZzR3RPUUtDcmE0VTBRd2VQVmR3OW1PNjFydm91RG10WERhTTEyc19R?oc=5"
-      },
-      {
-        "title": "備戰2027台灣燈會！ 苗縣府端「貓裏紅、酸柑茶」赴日交流",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWek03TXVJOUtWZDdfYzNOZEwxU2VHb2FZQzFVbEJlN0tlMVVUb2V1S2pNWWF4cHhyRVYtV1hvZEpWU2tMVlVNTUEzZDlONGxQMUV6MUxfTmtXM2hzNmI4RFpUOVXSAWpBVV95cUxOLUI3VVdRZWowWXBVN25Lb3Q5NWw4U3l5WHRBTkl3cHI3Ym93OG1tZzFLQWl1V2staW9EVnU5NENwbk5UcmNGVU1Yb21ybnYyZVpnOXF5Nlpud2JCSVV2aU5FY1FrTjZweXNn?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 台灣保來得科技燈影魅力搶先曝光",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vdXhQWFNYZjdzV3RiRHZQVlFyZkg0MFFKMGdqSVBpUURjY1dhTGtLWlhYQnpBUEJDU0x1OE9tZ0x1MnRtb1R5SVFOcVBPbVZy0gFWQVVfeXFMUDJ4b3JON2h5eFlSbjhRX0dYZllkWHlPTS1lZ0xycWlrNzlBWFZ6aHJDQjJoUkZ2TmJvTnZseFV4d1dRRGNjV0RwZEhQdjFaRldhdGVMX1E?oc=5"
-      },
-      {
-        "title": "2027台灣燈會企業燈區再添亮點 保來得打造巨型科技金剛",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeE1fbHpEd05CeG5GOHJYNXFBbG9DRHBoOXJ6QzJiUGV0NEU3bkhzaVBlUm8tVFdRa2tzRjZ2LUxSZ05pR0FubUhMUkwxY3NvVHo5TU1qcDRNdDB4MGVoZEZCODbSAWpBVV95cUxPMFJxTWhObW9ScXFVVUxXd3FGbmV5ekVmUmprc2lTSzJza2V4NzdoRWlqdXRyX2R0SDMzZFFlcWdPUGIyX0x2bHg2cUNYejREZm1KV1FqV28xa09UbHdVYlpucE1MdjhnWXZ3?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 保來得巨型「科技金剛」亮相",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1UEZ0bEdVZUUzaVltWkNVNF9GWndTQ2JUazVwVVlGMVpNb1lhd1pvZml2WmZ2SU4wbEVDUkc4NFVlYXRMX19jVzl0ZEtLVGR3ZXZKaXZkdUtaTVNJZzlDU0haY2U?oc=5"
-      },
-      {
-        "title": "備戰2027台灣燈會！ 苗縣府端「貓裏紅、酸柑茶」赴日交流",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX1hIU2tBM0d4NVVXWUZjODZQREZzR3NkODk2MmhtbTJmS29KQkRNbThBMThrcEpQcFpHZUU0VkxJYmZuQzVJZi1ZTUhzOFc1b3BSamo4QzVFUUE4M04tSmhIWkprb0XSAWxBVV95cUxQdDFCeE1KcVVSNWxKOXdNaE9ROWJYcy1CdWpzQUtzcTBmaGs1UWszU3ppUXVmUnZPSlFqbDJwXzVFZEcwVTdtZnJPRnl5RkthaXdINVlqaXI3QmR5MHdmUGdVcnotVmdtcE5lNlQ?oc=5"
-      },
-      {
-        "title": "聯大奪金不散場！ 苗栗邀青年共策2027臺灣燈會",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNckNtNTd4U2ViZGlTQllvNHkyTkpNSzBxUEZNM1h0S1VGMzRfVTJFbW1ZdGlxWHp0VWhmLUd6WE9VSUVPUjhabFJYcFhyd0dUWnRxRjhSejV0cUdFcGdXaWpGbmRZS3pSdm42eUozWnVRelI4c1U3N2htbWZMbHo1TENOaTBpcTJLVG9uQjIyazMzZzhWdWN3eUxPUGx0b1Z5T29HTDUtbGR2VTBwZjNieUJ0cExjYlVZaHhtalVJQTl3UTBnTkRGTlVGRFo1UlM1dVFVLVpLdmROTUNaM25nQ0FzbkMyRkFXNVd5YzFSRUdsQ2NoYjZnTUdPV2ZuYnJzOHdVclFZdEgyQVZpbVBrY0J6cnpHVGVPVnA4YW51c0lzaVB4MHJ0elpkbDdHVDExTXVqQXZNaVR3eW8?oc=5"
-      },
-      {
-        "title": "苗栗燈會企業燈區「巨型科技金剛」展精密工業實力",
-        "source": "中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54VEkzNndJWjB1NkNwRmZmaUI1TXhORVlIV2lFOGRfLTd0d2xLZ3FmbEkxWjFremwwZlB0OHFpN2F4YkllNldCS1hPMUZ3bnU1ZDZMWkEzTnd2NEZUR0FzTFI4c1hkLUUwWEZOWElB?oc=5"
-      },
-      {
-        "title": "台灣燈會提前赴日暖身",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGFKZ1pmbFZuSUk4ZzhoSjE5cDJjMVpLZ2dhOEJMblUxMGpiQVkxb2xCVW9xV0RCX1BNY1NOZjUwSW5PajBRb0NPalZHZi1JN0lRUThYdjJWdnBDMWplem1DTlpuRmxXUkUybW5XeWFNR1JwUWVsZ25va0g4amN4RFd0ejhUVzdDdU9PaHdWSWZBZjNkVUl1b1czektadG1QNkNZQWM5dFBNV1REaHFHYnVoeGN1amJGbTlVQjJydlVwc0l1RHlkalBGQQ?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 保來得巨型「科技金剛」亮相",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1UEZ0bEdVZUUzaVltWkNVNF9GWndTQ2JUazVwVVlGMVpNb1lhd1pvZml2WmZ2SU4wbEVDUkc4NFVlYXRMX19jVzl0ZEtLVGR3ZXZKaXZkdUtaTVNJZzlDU0haY2XSAWpBVV95cUxOYnF0VjRjS2syTXNZUl9VYTQ0Yk9fTExrYmJWOEFoNl9JT3lkaFJqTDdJb0NGdE9NS0ZZYnZpc0g1dTRraGdWOVc3TnZRU0tBcVpGVDltcjVLWWlFTDBlbVU3QXFhZi0wRS1B?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗企業燈區 群聯電子「織光之芯」先亮相",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YdDZTQlliUlgxOE1femp1WU1tWVZ3UGZPdGU5OTdxdGRVYmtEZVR4WFMzcU5KUUJJeDZUekdsd2J3MU04VkdCSmp0dkFmbF9UbnQtRmZR0gFWQVVfeXFMT1h0NlNCWWJSWDE4TV96anVZTW1ZVndQZk90ZTk5N3F0ZFVia0RlVHhYUzNxTkpRQkl4NlR6R2x3YncxTThWR0JKanR2QWZsX1RudC1GZlE?oc=5"
-      },
-      {
-        "title": "燈會還沒亮，苗栗農村先「種光」！ 居民攜手大學生共創家鄉燈藝",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sbGZmTDgtN3BwempkTWJJd1RyVk9WMjV3Y1YyanNZSUJXQmU2ODNlX3QtYV9OZzJqMENrV3BGYTR5SEYxUDg4TzAzRW1NRldveC1hQlBqbl9xYlRTcjJBeWppT2FjQUJYT0dySA?oc=5"
-      },
-      {
-        "title": "聯大奪金不散場！ 苗栗邀青年共策2027臺灣燈會",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQNXg4dlhCQkh1ZURRcTNoUTEzX0VjMWdDcVlUMUxOOUdVeDBMajZUVFhWR3lJZ3oxTVJiZUpzMWpYOE9KNnF5ZE5ZQUl6TndaVWlGalZRdVBMQmtGVVUzREFTMXIwZE9NYmZLd1F4OFZsNHU0YS00MUNxOXRjWHAtTHlnbFFLZ2VCcUN1dEdRQ1BIRy1tek10Z1JtYUlWZHpkZGV0ZW5TcWU0SjJZTkhtMzJ1cG9iTEhmaVZoRXF1bFphd0NMd21QTEFxeGdTSmdKX1Z3LWhYSEQyX1l0WWxNSEtLbGt5TXhWRnBRbGxydldBQXl6TzgtdVBzV0hyUURwVGc3RVI0blMzYnlod1M1RVI4V0dLb05LT2hEWllGZ2FCeElaakZROW5GeS03c2xhRGc?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 群聯電子推「織光之芯」融合科技與竹編工藝",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMUdFX3hzTmY1OEZiV1ZtQ0h3eU5GU0pXQzBhWHVsRTBnN3VwaUhJRVJLSWFDS2NBc1ZVeDRCQzUwdWlQOE9kY3RvMWo5VzFSaWRHeVM0VUZYQ2VtUm93NEo1Q0XSAWpBVV95cUxQcS02UTFWY1o1R1h6LWQ3UERIcnFJQUwwT0NMZjhKQlgwa1dsa1BaOFF2Sy1tS0J2U0lBQ01pWVhmZ3pMbThnS29HLXhzQkNpcFFRMUJ4U2dORm41NUQxYUUzNHJISHJxTHp3?oc=5"
-      },
-      {
-        "title": "燈會還沒亮，苗栗農村先「種光」！ 居民攜手大學生共創家鄉燈藝",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03alpNZWFYckw2UjlnV0pZdHhpZ0RqX1dHQS1oUmxVOFVMOTRna0NER1lnZ2FWTFZ6djRNRnUxXzR4SVp2Vmo2Y1gzTV8yYUpZTFB6c3ozSm5WUERLNHI1SU9sQURKMHpZbmhFckxlbEtIMG9FSkU3dA?oc=5"
-      },
-      {
-        "title": "2027台灣燈會 科技之芯點亮苗栗！群聯電子「織光之芯」",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14emZpVjR1WDBOeHZETGNnZjNqVmt2VjFUN1FxZjBfazFqX3MxbzJ3TFFuQWM1WW9YMU5oZjZkRjNuQzhTSmx1a09Ub0hIMm4xTjlsUFNiOUUwUEVxSmVGN2FBVHFsQ03SAWdBVV95cUxNeHpmaVY0dVgwTnh2RExjZ2YzalZrdlYxVDdRcWYwX2sxal9zMW8yd0xRbkFjNVlvWDFOaGY2ZEYzbkM4U0psdWtPVG9ISDJuMU45bFBTYjlFMFBFcUplRjdhQVRxbENN?oc=5"
-      },
-      {
-        "title": "2027臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOWU5CaEQ5SHRjVm1sdlMwSVpaa29KWFowQ3laNWZzMjdka1d1SUJiaTNvdV94Z0UzcXg3UHVKMzRWLXhUajh5RldFcXh1bU5zdXNocVVBZ2N6bjhpWEpuMDBfdGhBbTJJNWU2anFmX2thV25LbW52eWVvNEJCaXROdEJHNWYyb0lLbFVPX2lSLWdLMEFmMld5bWZTNDV0LVZPMEExa0xhSWg2VEp1U0p6emxncFJGbktGQzY2VmxQX3pxajBoakRJa281U2lGb09PQk1yQjduYzd0all3U0tzY2ozYkRGU1BCZXZ4SzNhY1E2SHlLMk16a1RodlVPSWRVLVdXTmVOM3ZIenV1aGpnY2QwYkNVck0yTTRLS1phYzY5S2gxcFJsbW1OeEhCU0NFS09ydWZFTW9DY21Jd2RMS1VUSzc1TF9DUkZkQUVmaGtQc1p4azNMenVDRnV5V3FldlRZZ0VfYzljMmdkVW13d2JaNkhESzdzUS1scHlkZTBNcm82THZybDRBZHhLMVQ3eUE?oc=5"
-      },
-      {
-        "title": "2027臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CWG92TUlnRzFtYXlvTG9YdjlLUlN0WFVWdUVWN2lVQnZHbDdLUWJRaWYtUm9YUEhYZFJiZE9INmJ2MV83QWdPVlBseVBheHpXc2c?oc=5"
-      },
-      {
-        "title": "迎接臺灣燈會 苗縣府邀各界共策農再燈區",
-        "source": "客家電視台",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kalJxUENRMENINk9rdlE2X2Z5eGgzWllvTjJLM2kwb0VpeXc4OEVpaFlEYTRDUkNwMHpORlRHb0ktRjZRT21sOEVoVFdaSjgtSUVnRjZsbjhiYVBxSTRNZ3ZmZG1GQQ?oc=5"
-      },
-      {
-        "title": "2027 臺灣燈會在苗栗 居民攜手青年共同打造農村再生燈區",
-        "source": "苗栗時報",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43VkdqYkpzS2tpVGlJeHRMTlJrc2FYcUVlTzREcGhpeXlmTXlMcXBZQVhLNnBuczI2RFU3V00zS1BZa01HS2FONUUxYVhzT2YzUjlpMnJUV283Wno0bGpxNnBpZDRWQQ?oc=5"
-      },
-      {
-        "title": "縣務會議 縣長建議2027台灣燈會增加客家親子大戲《燈怪》演出",
-        "source": "台灣捷報",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mUzZUMV9nYm8zbVBhUlR6WTVCamJUOC13WS1NMkYzVC1BUlM4OHVTVnk5OGJIc2tWNmktUFJnNWdDOWZDZnM4?oc=5"
-      },
-      {
-        "title": "2027台灣燈會可望與日本「雙湖」 交流鍾東錦盼展現苗栗文化特色",
-        "source": "匯流新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55dXlWZ1ZnSU5lUTZiVy05T0lIcHVJSEpHbWItamcwQnJ6MFI2RnFGd0VTdHowbURFNENJOVVVMXJ1SjF4VjZpZXhn?oc=5"
-      },
-      {
-        "title": "2027台灣燈會可望與日本「雙湖」交流 鍾東錦盼展現苗栗文化特色",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOV2JyeWlOTHhDQXdXV2xOUVpvbTExV19hZEFQeHZlc1pNUF9VVEgtb1ZiejRadU1hUlE0VlFEZ0VmQ3hiel9IR092LW0zVHJ6blppUHF6OGd1dXJWME15MWpleWEwUElKNmJNT2pyMWxNTDVMSGwycS04bjdCdUNCMlBfcHFKM2g3TVlCYW51RG1TQTBVVFhlSGJZQ0lzZmV3cllmQUxTVlNibkw3bGpZZlpTUjJPU0VVdmJsaE1YV0JJNXVyOHNlTngtUUx6QjlnUW1OSWRxSTJuOEJkNmlWSTZNYXl5R0JFdjZyd2xyRkxlV010S3p6azRJclNFcmZ2OTNIRjlyLVVCbHM1cDEtWlNsMlV5bGdFeXdWdkt6QnQtRVZDa2prTDlEUHRVVlc4SVBONGU5NmhfWmtVUWdPVm1XQTRZYU5fcnhoMjJuTVUtdG14WWFaN3loc21DR1A1d2QtaWg2bHFOXzY5b09CM0FKNFpWMWcwQlo4YUJtWlVYWnlqcnRDVQ?oc=5"
-      },
-      {
-        "title": "苗栗縣2027台灣燈會添玫瑰香氛燈區 賞燈沉浸花香五感體驗",
-        "source": "新住民全球新聞網",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOElsMy1TanRWWGdlaWI2cHZjX0xWQTNQS2kyVy1lbTE0eGx6WFNKRFRMZzBSN05KWmFYUkxfak8zMklQaEhfcjdhWjh4YVFCREx0WkRhcmFoLXIxanJNOUFFY042WVNQQ1JSX3MySEhfajY4Q2lTWjdTdXN2bkZycklnWWlOWDY5Q1dXcGZ3YWk?oc=5"
-      },
-      {
-        "title": "2027 台灣燈會在苗栗- 駐洛杉磯台北經濟文化辦事處 - roc-taiwan.org",
-        "source": "roc-taiwan.org",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvTFlvNjdfYnNPRHgyQ0Ztc3BUZWdwX05PaTBRZmN3MGhKalRvUHlqT2RzRUE1VDVBaEpRY0FLZ3RJMnF6RXJmbEJXTVF0SUtlMEZzeHV6c05SMkJYSkQ3NEVtbmxkamJFMEE?oc=5"
-      },
-      {
-        "title": "信邦捐贈輪椅與嬰兒車方便觀賞燈會 老幼或行動不便者有愛無礙",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tQ0s2ZkNYWWRYd19pS0stVHc2OHlMMi1STElVR1dDOHkyTWNiN2F1N1Jwd0VUajYzZjRFeGRwT0dPT09sME9YSFpxZmhwZlkwYzNPamlSQVd1YnVLVDFSbjE3emJISXFsbU91dg?oc=5"
-      },
-      {
-        "title": "2027 台灣燈會在苗栗- 駐洛杉磯台北經濟文化辦事處Taipei Economic and Cultural Office in Los Angeles - ROC-Taiwan.org",
-        "source": "ROC-Taiwan.org",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZklUMDV5T3NSRmJka3RvS3A0WDNoZ0JsSlFPNjl3SG1ySkdVUEVOS0JFTXZxeFBpUlZnQURUc2V4ZkdTbVk5QUZrMkR6eFNsUmVDNTc0Z3o5T0lW?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗｜拼愛心點亮冠軍大象 玩回收讓廢磚變黃金",
-        "source": "苗栗縣政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rTWRaWEhlMUJ6VEVLQ3prQ01HZVplVFBwbzdEcWgwLUJqVXNkeklNamxXeWFuX1ZtNHU4QUhlNlh4QkRSYmMyMExfN0lIRURnSHBhTFN0TGpmbDBfRVBDNWplWkg0UlJjamxQLQ?oc=5"
-      },
-      {
-        "title": "信邦捐贈300台輪椅與嬰兒車助力台灣燈會- 產業",
-        "source": "工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84ZHRjT2htTE5iMlQ3d1Z4T2xoUjU3UG5kdV9JY3BjalVmZzZhT2Vybmdqa19IMDFKSXJMSUtVdzF1SEZjdGV1REg4REtONnBVNVQzZThiUFhjaThlMl9j?oc=5"
-      },
-      {
-        "title": "信邦電子捐輪椅、嬰兒車挺台灣燈會在苗栗 老董大曝心情故事",
-        "source": "經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dDZaRDAyWk5TS1dWdmpqZUVlTjNoYzRCOE1OQXJQZWtnS2EwbjJmaENTWXhmMVlYOTgzY0hRT09CQk1UcnB2WmZLZXJzel9IMWxHQTBkc1VxZ9IBX0FVX3lxTE80b1ZfLXhZQ3Rvc2JfRHBKNnREcGdjeTJXbHR4Z3poSHJ6djhoQ2RfMzFuX0lsUXo0blhJM21PV1dvdHgzZV90ZTZ3WWs5TUdha1NIcGEzb0NvQklEWDE0?oc=5"
-      },
-      {
-        "title": "賞台灣燈會有愛無礙信邦電子捐贈輪椅與嬰兒車| 地方",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ySHJfcS1ERGZRSVNvRDNNQTFVNE5CT0ItNGRUcXE0YXRpUTVITTQ3T1otNDhSSEd1cW85ZXFiMFFsSWctb2pNMDJKUkF2QVNyVWtKejd2N1VkV1I2Qktv?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 企業暖心響應用愛點亮燈區",
-        "source": "台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UTWl2UFRCaFBEUWpNaHR5NndNcWltRHRkUlFDWUNWeWZ5QWhDSjhGNzRqeHFfdFdEeWdHN0d5SEZtb3JQVXIyLU14RmRoRk1EWm54T3VETQ?oc=5"
-      },
-      {
-        "title": "2027苗栗燈會 禾榮7.799公尺「生命之樹」",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvVVBaOTVzejNxNEJnWTMtUEZuTWFOR1poaW1XTlRqYmdaMEVxQWR1cWJyWXFvWHo4VWVfVk1lZklCNThCY21ycHFIdFBfY0xiOXJFOS12QUdhblVGcHkwU3pB0gFnQVVfeXFMTUQ2d0VqRDVKUWRORHVnQ1RHd0hmbzJhTkllVm5Pa00tajMxQ0JXcmc2THhZYkdQbVdBYmp0S29adGZTZHZMd29CVTVDeEdKWHRRbk9PeWlVckV1Q3ZqYUR2VkhrekZKbw?oc=5"
-      },
-      {
-        "title": "2027台灣燈會 東和鋼鐵以H型鋼點亮「鋼與光的對話」",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XNmx3Y1FOaUl2cjVFcG4xeTFGdFJvNTV1YXBnT0FpX1VJOUhXSjFlLV9KMjFYM2liLTRJTVhiRmhVTUVFZ1Q2dzdDbS1JUGRpTDNQejhmM2FJT3VGVXpDUmtn0gFnQVVfeXFMUHN4T1Yyb3NKWjlFbEVramdlMThlLWw3bDZ5dFFpYnU5Qk9kTGx5MER0dkZVTlFDYW9IZkUzV1I0VzdpYmlZaVZlVVQtb1l5S0Q1TVlaSlA2aEpPeHRLLXAzVElYRlROZw?oc=5"
-      },
-      {
-        "title": "2027台灣燈會在苗栗 「石虎穿雨靴」燈組藏千歲巡守隊農村故事",
-        "source": "客新聞 HakkaNews",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvNlNPV0RyYk5BRWh5cERHeHVKNWlVaGtjd1RUaGZWU0JZLVliQW4xTFlnVXZRZVJ4VlI5VHQxNkcyZVgwY3NXai0yQm5ZLTZs?oc=5"
-      },
-      {
-        "title": "鋼與光的對話 台灣燈會明年在苗栗 東和鋼鐵「鋼鐵實驗場」提案曝光",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VLWpMQWpFMElBOVNzREs0c2EzZ0tWeEtSZXE0SklVT1NuSWhFYjF3ZkdqS1VmekNOYmRjM2NVLWJEalh2N1hvT1pOVDFRemlj0gFWQVVfeXFMT2lHcXNIN1NOQVRidm04V3RXU1lNNEpBOHpaczlyX1JWS1BpaUpqQ00tMUtBQjFscF9TMlh5X0RUQ3lyM0ZOUzJSSVNDU25tZXVqQlpZdnc?oc=5"
-      },
-      {
-        "title": "看可愛石虎穿雨靴！「2027台灣燈會」元宵節苗栗登場",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNYU5Gdm5JOE1vc3hzYXZaeUl2TTc1TTJXREVRdFhVZEhNWUhUSUF2MmZsTDJmVzh1RnYzV1hxY0xmOWhyQUd2aVlKV0NtOFc0Z3lpUktjMG1FRl9JT3pkbWxNcHB3MHUybDJwR1pQOHBLT1pqeVNfclFwWnlMRFZfMm5wZC1WT0FsWmZyb0tWWDRBWVBmQTJZLUMtY1lvSFg5ZkVIWXBhcWdwSzhUMmhsMUJaVnhKaXpBMGY2RDRxY1NOU0tGN2tZd0luQmEwakNpLXdKTm5zZGNFWjktcTMwS1hfYkEzT3VEMXhlR0t3U2U1TW9aQ05nQ3FiMmxuZ01oRFYwZ19ZQXo2cWJHZjB0dE14RWs0cFMwWmV2UjdoMjdmQ09YcDJtcW1mNWdYNlNxMmdZMHoxb09HMmM3bms4?oc=5"
-      },
-      {
-        "title": "東和鋼鐵以H型鋼點亮2027台灣燈會 展開「鋼與光的對話」 | 王秀禾 | 地方新聞",
-        "source": "Storm.mg",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xY0VRREdMZllEV3VCcXU1clRBYjIwdVEzVjQwNnhhQTBvRllHLWVOOERCQnRWRk5oaTBrbEFvNXM3akI1c0pNdkI4WURuUQ?oc=5"
-      },
-      {
-        "title": "穿雨靴伸懶腰萌翻！俏皮石虎登2027台灣燈會背後藏感人故事- 生活",
-        "source": "工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jWk9oVFVwcE5vMTBlQ3E2QTJoa2FVbXFRcEF4Z0o2NUREY1czY0hudmNvZTYzVE1wSTMycjRlUVg3Nm1SUlRwV3FwUkpWaWlwZXExSVhNdVA0NjBzYXNz?oc=5"
-      }
-    ],
-    "id": "7d76f29e",
-    "first_seen": "2026-10-13",
-    "last_seen": "2026-12-01",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 2,
-      "buzz": 5
-    },
-    "score_value": 3.3,
-    "score": 3
-  },
-  {
     "subject": "農村花海",
     "category": "flower",
     "location_name": "後壁菁寮（風土旅行日花海大富翁）",
@@ -6066,22 +6072,58 @@
     "score": 3
   },
   {
+    "subject": "冠羽畫眉",
+    "category": "bird",
+    "location_name": "阿里山國家森林遊樂區",
+    "county": "嘉義縣",
+    "lat": 23.5106,
+    "lng": 120.8048,
+    "status": "ongoing",
+    "date_start": "2026-11-29",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "冬季阿里山仍可見特有種冠羽畫眉出沒。",
+    "lens": "300–600mm · 高速快門",
+    "tips": "清晨在開花或結果的樹叢旁等候；不要餵食或播放鳥音誘鳥。",
+    "appeal": 3,
+    "appeal_reason": "台灣特有種，在高山區常見",
+    "articles": [
+      {
+        "title": "阿里山冬季也能賞鳥　冠羽畫眉出沒",
+        "source": "三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSEROTU52TFlCbHFydWRvbE4xMEZTd05WSHJfTkFOa2xWV3dsam9LcjZHcE1JaTUtUWwyZTV6ZkdUcll5azBv0gFLQVVfeXFMT19DOS01ZlI5dmQ0c1RjVjJ4M3Fqa05OQUxLRWt0VE1ZZVpJNEVHdzVKS0o4SWlpRjduMFJlaVV0MlpHRzVJdndxNnJj?oc=5"
+      }
+    ],
+    "id": "5c30a23d",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 3.2,
+    "score": 3
+  },
+  {
     "subject": "礫岩峽谷、海線風車景觀",
     "category": "landscape",
     "location_name": "火炎山",
     "county": "苗栗縣",
-    "lat": 24.355,
-    "lng": 120.74,
+    "lat": 24.356,
+    "lng": 120.73,
     "status": "ongoing",
-    "date_start": "",
+    "date_start": "2026-11-28",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "火炎山大峽谷礫岩地景壯觀，可望海線、鐵砧山與海岸風車。",
-    "lens": "16–35mm（峽谷全景）、70–200mm（海線風車壓縮）",
-    "tips": "沿途曝曬需防曬；側光最能表現礫岩紋理。",
+    "summary": "火炎山礫岩大峽谷，可遠眺海岸線、風車與鐵砧山。",
+    "lens": "16–35mm（峽谷）、70–200mm（風車壓縮）",
+    "tips": "峽谷在午後側光下紋理最明顯；路段曝曬，要做好防曬。",
     "appeal": 3,
-    "appeal_reason": "獨特礫岩地形",
+    "appeal_reason": "特殊礫岩地景",
     "articles": [
       {
         "title": "[遊記] 火炎山一日遊",
@@ -6113,11 +6155,11 @@
     "date_end": "2026-12-13",
     "est_end": "",
     "est_basis": "",
-    "summary": "林家花園夜間化身光影秘境，展期至12/13。",
-    "lens": "16–35mm（古蹟與光影）、50mm（細節）· 高ISO",
-    "tips": "園內多不便架腳架，用高ISO與防手震手持拍攝。",
+    "summary": "百年古蹟夜間光影秘境展至12/13。",
+    "lens": "16–35mm、24–70mm f/2.8",
+    "tips": "古蹟內多半不能架腳架，用大光圈加穩定器手持。",
     "appeal": 3,
-    "appeal_reason": "古蹟結合夜間光影",
+    "appeal_reason": "古蹟結合光影",
     "articles": [
       {
         "title": "2026幻旅林園",
@@ -6149,9 +6191,9 @@
     "date_end": "2026-12-18",
     "est_end": "",
     "est_basis": "",
-    "summary": "五結感恩十載謝平安系列活動，包含平安遶境與民俗體驗。",
-    "lens": "24–70mm（陣頭）、70–200mm（人物特寫）",
-    "tips": "先確認遶境日期與路線；拍攝陣頭保持安全距離。",
+    "summary": "五結謝平安系列活動，結合平安遶境與民俗體驗。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "先確認遶境日期與路線；陣頭表演用高速快門凝結動作。",
     "appeal": 3,
     "appeal_reason": "地方民俗遶境",
     "articles": [
@@ -6163,114 +6205,6 @@
     ],
     "id": "4e0d2336",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-02",
-    "region": "東部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.2,
-    "score": 3
-  },
-  {
-    "subject": "客家秋收祭儀",
-    "category": "event",
-    "location_name": "內埔（六堆秋收祭）",
-    "county": "屏東縣",
-    "lat": 22.6584,
-    "lng": 120.5588,
-    "status": "ongoing",
-    "date_start": "2026-11-07",
-    "date_end": "2026-12-05",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "六堆秋收祭系列活動至12/5，含伯公祈福等客家祭儀。",
-    "lens": "24–70mm（祭儀）、85mm（人物）",
-    "tips": "祭儀時保持安靜、勿阻擋儀式動線。",
-    "appeal": 3,
-    "appeal_reason": "客家祭儀文化題材",
-    "articles": [
-      {
-        "title": "2026六堆秋收祭系列活動",
-        "source": "觀光署活動資料",
-        "link": "https://www.facebook.com/liuduihakka/?locale=zh_TW"
-      }
-    ],
-    "id": "4973c9ba",
-    "first_seen": "2026-10-27",
-    "last_seen": "2026-12-02",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.2,
-    "score": 3
-  },
-  {
-    "subject": "聖誕燈飾",
-    "category": "event",
-    "location_name": "2026台南聖誕燈節（中西區）",
-    "county": "臺南市",
-    "lat": 22.9917,
-    "lng": 120.1828,
-    "status": "ongoing",
-    "date_start": "2026-11-27",
-    "date_end": "2027-01-03",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "台南聖誕燈節進行至2027/1/3。",
-    "lens": "16–35mm（燈飾全景）、50mm f/1.8（散景）",
-    "tips": "藍調時段拍攝；可結合中西區古蹟街景。",
-    "appeal": 3,
-    "appeal_reason": "城市聖誕燈飾",
-    "articles": [
-      {
-        "title": "2026台南聖誕燈節",
-        "source": "觀光署活動資料",
-        "link": ""
-      }
-    ],
-    "id": "b2933486",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-12-02",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.2,
-    "score": 3
-  },
-  {
-    "subject": "聖誕燈飾巡禮",
-    "category": "event",
-    "location_name": "花蓮幸福聖誕城（山海共響・聖誕巡禮）",
-    "county": "花蓮縣",
-    "lat": 23.9913,
-    "lng": 121.6198,
-    "status": "ongoing",
-    "date_start": "2026-11-29",
-    "date_end": "2027-01-04",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "花蓮幸福聖誕城以十三鄉鎮故事打造聖誕燈飾巡禮。",
-    "lens": "16–35mm（燈飾全景）、50mm f/1.8（散景）· 腳架",
-    "tips": "藍調時段拍燈飾與天空；平日人潮較少。",
-    "appeal": 3,
-    "appeal_reason": "城市聖誕燈飾",
-    "articles": [
-      {
-        "title": "2026 花蓮幸福聖誕城系列｜山海共響・聖誕巡禮",
-        "source": "觀光署活動資料",
-        "link": ""
-      }
-    ],
-    "id": "8cbef6e4",
-    "first_seen": "2026-11-27",
     "last_seen": "2026-12-02",
     "region": "東部",
     "score_parts": {
@@ -6394,18 +6328,18 @@
     "category": "event",
     "location_name": "成美文化園",
     "county": "彰化縣",
-    "lat": 24.095,
-    "lng": 120.585,
+    "lat": 24.045,
+    "lng": 120.588,
     "status": "ongoing",
-    "date_start": "",
+    "date_start": "2026-11-30",
     "date_end": "2026-12-31",
     "est_end": "",
     "est_basis": "",
-    "summary": "成美文化園8公尺落羽松聖誕樹造景展至12/31，12/6有弦樂演出。",
-    "lens": "24–70mm（聖誕樹造景）、85mm（人像散景）",
-    "tips": "傍晚點燈後拍落羽松與燈飾；平日較易避開人潮。",
+    "summary": "8公尺落羽松聖誕樹造景展至12/31，12/6有弦樂演出。",
+    "lens": "16–35mm（巨型聖誕樹）、50mm（人像）",
+    "tips": "傍晚點燈後藍調時段拍攝，兼顧樹形與燈光。",
     "appeal": 2,
-    "appeal_reason": "園區節慶造景",
+    "appeal_reason": "商業節慶造景",
     "articles": [
       {
         "title": "感恩全台志工辛勞付出！成美文化園推150元優惠 邀您遊庭園賞落羽松、歡度聖誕",
@@ -6536,17 +6470,17 @@
     "location_name": "關西（關西仙草節）",
     "county": "新竹縣",
     "lat": 24.79,
-    "lng": 121.177,
+    "lng": 121.18,
     "status": "upcoming",
     "date_start": "2026-12-12",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "新竹關西仙草節12/12登場，紫色仙草花海結合市集。",
-    "lens": "70–200mm（紫花壓縮）、24–70mm（花田環境）",
-    "tips": "仙草花細小，長焦壓縮才有花海感；早晨柔光色彩最佳。",
+    "summary": "關西仙草節12/12登場，有花海與市集。",
+    "lens": "24–70mm、90–105mm微距",
+    "tips": "紫色仙草花在柔光下色彩最飽和，陰天也好拍。",
     "appeal": 3,
-    "appeal_reason": "紫色花海但植株低矮",
+    "appeal_reason": "紫色花海，規模中等",
     "articles": [
       {
         "title": "賞花海、品仙草！救援小英雄波力亮相 關西仙草節12/12登場",
@@ -6643,6 +6577,47 @@
     "score": 3
   },
   {
+    "subject": "跨年日出音樂會",
+    "category": "event",
+    "location_name": "阿里山國家森林遊樂區（阿里山日出印象音樂會）",
+    "county": "嘉義縣",
+    "lat": 23.5106,
+    "lng": 120.8048,
+    "status": "upcoming",
+    "date_start": "2027-01-01",
+    "date_end": "2027-01-01",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "海拔高處迎接新年曙光，有機會遇到雲海。",
+    "lens": "16–35mm、100–400mm · 腳架",
+    "tips": "凌晨上山人潮多，交通管制請提早規劃；做好禦寒準備。",
+    "appeal": 4,
+    "appeal_reason": "新年日出與雲海",
+    "articles": [
+      {
+        "title": "「阿里山日出印象音樂會」 海拔之巔迎曙光，一起享「樂」迎新年！",
+        "source": "旅遊經",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uYm5keFhDYlRRVy1rUWtVM1FjeHlkQ0wwbDhQQVRpOHlNQ2Etcjg1WjBZYUhLSC1tN0lPVHZvdThuT1FoTjZxT0FwSXdfOThlTDg3bEthMXlzRGNZaGRpcldtVE82YUxkdzVpdUctTTI5Rm5f?oc=5"
+      },
+      {
+        "title": "海拔之巔迎曙光！阿里山日出印象音樂會解鎖絕美雲海- 品文化",
+        "source": "觸mii",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJNnYyY0xXVFRrTlRPNTREMDEzT3lmcV9pSS1aRzl0WGlseVpCWDRObWtlQUpTZ0N6aDhrVFMxOF9ldE5OaDUzRFl5QkE2YV9GLWFvZG1tNFYwRnBLdTdkUWNTV3o5UzZzRDJoTA?oc=5"
+      }
+    ],
+    "id": "ef5e0cb2",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 2,
+      "buzz": 2
+    },
+    "score_value": 3.0,
+    "score": 3
+  },
+  {
     "subject": "嘉義燈會",
     "category": "event",
     "location_name": "嘉義燈會",
@@ -6725,94 +6700,138 @@
     "score": 3
   },
   {
-    "subject": "初雪（雪山、聖稜線）",
-    "category": "landscape",
-    "location_name": "雪霸國家公園雪山主峰線",
-    "county": "臺中市",
-    "lat": 24.383,
-    "lng": 121.232,
-    "status": "fading",
-    "date_start": "2026-11-20",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "11/20雪山、聖稜線降下初雪，隔日僅留薄雪，步道易結冰。",
-    "lens": "16–35mm（雪景稜線）、70–200mm（遠方山脈）· CPL",
-    "tips": "須備冰爪等雪季裝備；國家公園內空拍需申請許可。",
-    "appeal": 4,
-    "appeal_reason": "高山雪景難得",
-    "articles": [
-      {
-        "title": "【雪霸山區雪況提醒｜太陽露臉更要當心步道結冰溼滑與積雪】",
-        "source": "雪霸國家公園",
-        "link": "https://www.spnp.gov.tw/ch/"
-      }
-    ],
-    "id": "2372925b",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-12-02",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 2,
-      "buzz": 1
-    },
-    "score_value": 2.9,
-    "score": 3
-  },
-  {
-    "subject": "跨年日出音樂會",
+    "subject": "摩天輪跨年煙火、柯南無人機燈光秀",
     "category": "event",
-    "location_name": "阿里山國家森林遊樂區（阿里山日出印象音樂會）",
-    "county": "嘉義縣",
-    "lat": 23.51,
-    "lng": 120.8,
+    "location_name": "劍湖山世界",
+    "county": "雲林縣",
+    "lat": 23.62,
+    "lng": 120.58,
     "status": "upcoming",
-    "date_start": "2027-01-01",
+    "date_start": "2026-12-31",
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "阿里山日出印象音樂會於海拔之巔迎新年曙光。",
-    "lens": "70–200mm（日出玉山）、24–70mm（人群與舞台）· 腳架",
-    "tips": "凌晨低溫注意保暖與電池；人潮極多需提早上山。",
-    "appeal": 4,
-    "appeal_reason": "新年日出配音樂",
+    "summary": "劍湖山跨年柯南煙火與無人機秀。",
+    "lens": "24–70mm · 腳架 · 快門線",
+    "tips": "把摩天輪當前景；無人機秀用短一點的曝光避免光點糊成一片。",
+    "appeal": 3,
+    "appeal_reason": "樂園煙火加無人機",
     "articles": [
       {
-        "title": "「阿里山日出印象音樂會」 海拔之巔迎曙光，一起享「樂」迎新年！",
-        "source": "旅遊經",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uYm5keFhDYlRRVy1rUWtVM1FjeHlkQ0wwbDhQQVRpOHlNQ2Etcjg1WjBZYUhLSC1tN0lPVHZvdThuT1FoTjZxT0FwSXdfOThlTDg3bEthMXlzRGNZaGRpcldtVE82YUxkdzVpdUctTTI5Rm5f?oc=5"
+        "title": "劍湖山2027摩天輪跨年煙火秀 首波亮點公開",
+        "source": "報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNeTliQVNCZTFySmp1cUtjQXlneEVSQjczak83cVVmenFJR0Z6d080SndnR3ZBaHNqUDVmbS1BSVlpR2VUSnd2NTFETW94cFY4NHpjSHBkV2tfd0x5Tk5QM2ltT1JtWVdaZURyem85VFNISy1ZdzR3M3JBUXJHQjB0SWY3UXlFcVBKWGtBT3ZsZlNzWmVJOXd2b3FRUE4tMmNpUjJMZ3hNSTBCYmtHT0Y5bFNPTmx5cmhQT2t3eklHR2dfcnY1ZGpfZHlCWkFjemt5TUF2UGhWSlhzLTQ5eW5VM1NJb0ZMeVpwNUlTeXREX1ZWazBJTXI1Z01ydEdwOWhxNE1JWU1DeXZKRmFuaDVTYThNWTIxSFJ4U1llTVVDMG9LRWtNYjBfeXN3cV9adkxMMmU2Y0xmX3gxTHZN?oc=5"
+      },
+      {
+        "title": "劍湖山跨年煙火秀出爐！全台首見柯南無人機展演　義大煙火999秒",
+        "source": "NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sc1NHMENlQm11WXZTRFgwUlVRbDV5OTM0TjZGZkhDQ2RGRDR1bGZISmgyRzNIZFV1VFJSN2lGMDdLLXRQYW5ZU1ZmazFtU2tPOGfSAVJBVV95cUxObHNTRzBDZUJtdVl2U0RYMFJVUWw1eTkzNE42RmZIQ0NkRkQ0dWxmSEpoMkczSGRVdVRSUjdpRjA3Sy10UGFuWVNWZmsxbVNrTzhn?oc=5"
+      },
+      {
+        "title": "劍湖山跨年煙火首波亮點！台灣首次《名偵探柯南》主題無人機燈光展演",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNZGpKRlRwLW1OYVh3TkZ0VkVKUy1CYktCMGNDTUtuUEdDS0w1ZEc4aGlidjhFeGlyWGFUWHF1OTlINElDUFVKcUpweGJVUWtuNHQxaVAzZFlHWnZ5LTFVLWctZkd3Ymg2ejQxM09NRnZPRml1MVNNYVpMLWU1Mi1NRWJfai1Tanp0NXlpa2ozQ1NLSUdPeFB0QnlrU3RDS0hfMEVmeUZrSV9sS1BBeWVkdTJuUlJtUFR4amZDOTRoY1NmZlZpR2d4Qzc2bWt6ZC1faTg3V0FVd01jRkdPQ2RJWUxVS09kb2psMmVsV1dGa0t5eS1wMHZtZ3lEZlplUDBPVUtEZ0VJanhGbWpHX3M0LV9HaGd4d2VsYTVDRVJjc0hKcFlZTWlZQ1ozUEc5cnFFVFBZa1dscUNiTnhVeW5KUTZ2Q081bm9Dc3N3Q3NVMDFnVFRrSHVpS1dRNndMVzdHZDloMERNVXZWYW9iOF9ZalhvRlN4N2V0ZV9lU21KZGJFOWp3eXdlZGZIWC1aa043cm9GNUFyZEYtWkZXTDZ5Q1BaSnRGcE54U2FJOG9jekdUcFk?oc=5"
+      },
+      {
+        "title": "影音／跨年煙火搶先看！義大999秒PK劍湖山柯南 搶看101「煙火房滿」",
+        "source": "TVBS新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HUDdGQkh6QVpfY3p4dExwYVVvOU9LYWdBMXVlTUl1OUpscHA2aTRUcnJhM3FaOUpKN1dhb2REWHdUY21BeXU2MnlybFM4dw?oc=5"
+      },
+      {
+        "title": "柯南現身劍湖山跨年夜！摩天輪煙火秀迎第20年無人機展演首登場– 旅遊",
+        "source": "創新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HWmpEZXNTZU5QODBuNjFjMnR3SGhuc052NzVKVDBSSEU1RWFLZG9fNXVJRkVwQy04TkVVSGh3ZGhGVGxoN0w1cmFTT3gtUQ?oc=5"
+      },
+      {
+        "title": "劍湖山20年摩天輪跨年煙火 攜手名偵探柯南打造無人機燈光秀",
+        "source": "中華新聞雲／中華日報",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KeGNLb2lpTk5HZklNUXFpWS1ZTXpoTXJpczh3N05ZLV9hVk0waEN0ODR4WE9ia0VsTTJoRjFUWDNGM2N1MktjMUhVb2o0QmdVZ2c?oc=5"
+      },
+      {
+        "title": "柯南現身劍湖山跨年夜！ 2027摩天輪煙火秀結合無人機展演",
+        "source": "觀傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KUzVWMDJjb1ZCb3BWMUVxUEZzTG1EdnhDdjdTTEdIZHprYWdDd2UzQ1lIVE94azlmWjV3aGE2VzAwMWIwYUVLUTZmOTc4elB4N2lCalVnWQ?oc=5"
+      },
+      {
+        "title": "劍湖山跨年煙火首波亮點！台灣首次《名偵探柯南》主題無人機燈光展演",
+        "source": "三立新聞網SETN.com",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16YXdhWVp6cXBvMmhlTldVYko2Vk5nelc5am8xb0dMcGItYms2emI3RExRalB1cGxrNlEtY3hDX2ZMMjByX1JlRdIBTEFVX3lxTE9fb21NZTNHVC00NF80R0pfTHg3NFR6YU1VR1Q2TlE5U3RoaWNRNm9aMnhFcEpoS19lS3V2TjdJb05ILTNDRC00S1FuXzc?oc=5"
+      },
+      {
+        "title": "2027跨年煙火搶先看！劍湖山攜手《名偵探柯南》 無人機燈光秀首度登台",
+        "source": "樂聯網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83M1p4bUM2bmtHbWotSnUxVVdlRU0yWmx4ajNIOVRJOWtvVWN3WG5kYXpCa250bXBwX1lVeDR1VG1KakJMNzFfdkRLUQ?oc=5"
+      },
+      {
+        "title": "柯南粉跨年衝劍湖山！亞洲唯一摩天輪煙火 《名偵探柯南》無人機點亮夜空",
+        "source": "知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05eUZMZHhMbmdib1hSM3RoR3hndnZQQThXZ0o5NHJFRUl1clRlZjN5RHB0UFhNNjFXUDBjbkpyalVvM0ltNk8tZkFWZl9NUWhYRVQ2c3hhRl9WVVVGbjNPbW91VGtaay1GckRJQmJTaw?oc=5"
+      },
+      {
+        "title": "劍湖山摩天輪跨年煙火迎20週年 柯南躍上古坑夜空",
+        "source": "樂上新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IeVR2U1BHZGJVLURQNVRJcUd2UVdhMkk0TmZWS0tmYXZEWHhaS1k5YzBPcVZYT3c5Q2p3b09aX1lPUGFfYVpVbkg0LXE?oc=5"
+      },
+      {
+        "title": "柯南陪你迎2027！劍湖山跨年煙火秀首波亮點揭曉- 商情",
+        "source": "工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43cXBFbzdMY05HaFBPa2E4LUNUM0ZLNUU1c1JpVlR4UEpKbDcwa0tiUEI1ZlJJejNCMWMwM3V0WTItaTBmRkw1bDBkQmFqakZkalBRQThrWTNqTm9SN29j?oc=5"
+      },
+      {
+        "title": "柯南現身劍湖山跨年夜！摩天輪煙火秀迎第20年無人機展演首登場- 旅遊新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2toSnJwWVhmR2o0ZTB2SDlHWWltSzBtWnYxYXEybm9CQmNLZzRYMVVuaWZ4dXVqWDJZZGY2dDUwYmozR2tCNE04ODRjSkZPZjFxamFNUEdPNEV2LWo4cFAtWjNsaTlRWU9KYXFySzFPalJOdGpIR2NWU2MtNDUxMnlUZU9kVERxMFE?oc=5"
+      },
+      {
+        "title": "劍湖山20年摩天輪跨年煙火 攜手名偵探柯南打造無人機燈光秀",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPSkRGVFFoeUdIOFRZMTN5WFhGSHBEeXJXSUNKdS1MdDQ1LVA1WVc3WDFhcnIzOUdnYkNIVW1KRkp1LXU3Mk5lSDFFOUh6elNySERpWmhJaV84R2lHNkJIVGl1RFAwRkh2VHJ4eEpEd21ZQzViNnktX1Ezd0thRWJ4clpEYVpnYlFzOTVxV1c0RW9ueVc1aDBkcmEtVmFZeWdpZmVMaGxsVWN6MkNwNVd2YmFraGwwSWVvWDlMQzRzZXlXb1FxWHNFcVV5RnZ6YXBJd04zMF9VZlFTTFgwalR3U2xWQnVfQnZEczA3TmpJUnVaaGYzeUQ3d3hqT2ZpUUg3UWdoQ1A3OVVYNmVNOWxveEQ1RlBSY1J6MlpNVW9FSTR1bE1zTV93M3M2NGhoR3hBcE96UmRIN3N4T0JlNU5BTjdGTGRnX09YZTFfX01XX3F6d3lDNDRRcHhGU0p0WWJjUy1mSnF4VDFidEFVeWt2VHI2RF82ZVdNVlpFM1RRTzZpQVdDZHQ0MjlwN2ZTcHM?oc=5"
+      },
+      {
+        "title": "2027全台跨年煙火活動攻略！台北101、義大世界999秒煙火、劍湖山聯名《名偵探柯南》｜(不斷更新)",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxNN2ZnR21GN2NwZ3pPRi1RLXpLUHZFX082SkkzRm5PM0R0WWxSaEZOM2JKM3Q0UGwtdzFEZ2wzMFRIS3lvNFlIX3lZalZZZWJRM0hCdU1LVzE5UUhKTmRxUlRSekRwLU00UC1pWFR6RXZoeDlFZzh5bnk1MWR5cGdUMlZLQXZQeXlETzVVWU5BQlV2NGxzVlA0UmdITUd4RE9WQVVJSXluaGFVV1Bwd0NuVG9vWUV0QlRKOHVlb1ZHLXdxNFJqOEk5c3BHcHJ6ZGVfN2VIY0RNVFN5TVYwekp1QzJxSVFka0l3akpDY1JWZWxSSG54ejNuX29mLWpRdXFzS3d0MkFfVzlLWklfWnRjRnkyVGNiNDJMU1NGWFVPclZHeVQ5R2xqQTFUVFFHV1N6QTlWSGJhaFNSMGVrRVhHemVmMkJQc0RvR3FORVJtQndLVmZmd0hpTG92NGZFTDk2U1J4bUF6Qll4bUVJaXY0eVJfTXBvblJwSVJteDh2cGRmTUJTVHRoaDZUNkNmeXZXRHBCamVTTVFBWkh5dHdmWXdRLUxBRW5FaEVwQl9OM1NqWHRkVjZDdU5fUmRQbGo2azlYSjI3SEFwMk9IbFZvTnpIYXhGeDZnYmZBUnFhYkVidnFwazB0N1ZycC1rUHlXZHBqVWdNc0JydHJOZVd3UWo0Rjd6cUp0Z243SFFmTzNOMWlZTnh4aUNCMFpRakN6NHhvbVl1T1VHajhTaGNvVmQ0ZzU?oc=5"
+      },
+      {
+        "title": "柯南現身跨年夜空！劍湖山2027摩天輪煙火秀結合無人機展演掀話題",
+        "source": "CNMA新聞聯合網",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fVjQyMUNULUZZNHZ5OUFZUmhEd0g5bGQzRWw0RDVoT2Fub2hSTldjTUQySzN2cG02LWFITXV3OTh1UHpmdjY0ZGgtYXJaQUVGVHo0S3lCY3RoNm11SXpRZm03Zw?oc=5"
+      },
+      {
+        "title": "2027中部跨年晚會／台中、雲林、南投跨年晚會！麗寶演唱會、劍湖山柯南煙火時間地點不斷更新",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMixARBVV95cUxQS2pIUlVjT05Yc0hQUWxBbTRSeG5YV0YxZFUwbHRLcE5ITzBwU1UxbWdFTVZJakU0Y3VrQjZaNlpyUGJpaHY2STZzWnNQb3dlbFd1RTZrT2RGeThOX21VRXhqWEFKNEsxT0dISllKaUFiWjBndDh5RWJISHplaXBSWFY3MnFWRlo2UlpwWFdXMWtUUmhUUGZYSEFHUGtjbktCbTFEb1djY29UZnp3U1FCRlRnS3dlT25qQ050YTIyaG9ZU2pKLTdzSUZEMVlFMnk5Uy1qYTlRdDlBN3BZQTFOa3lkSkxvM1A4M3R3WFB1WmlyQUtfdUdxeE5yeEt5S1c3ZVRsX3g2aGNRTV95aVZZT3Roelpzc0hvMXEzbklzTmd2WHRsY3ktelRBYkxnMFpUZ1VXOHluOXhGMFFJbHpSZjVEVzc4WlpSVjkxNTJIbHo4a0I3c01wYUliVXNTM3NsREEtM3VHRVFoQTZGVFIwMk9zOEw4YlFudTNwN3pQX194cXFzX0dHZmVyR2ttV0FEQlcwdVdLdXdPV3Aza2ZqYl9ocEhmcFpud2pwQTdQSmk5VHhfYzFCWGVXcFFjQ01WSm9YU1lSa0c3OGllQ01ZOVJ3Sk9LNExVdmZRaVRoVC1HWUozWWhmYkc2WXpLM1NLQnJGTzUzLTBqNThRUnVoZXJhVVByQjhDNFA2eWpjc2Z3Q2xlYkRUc3pxNEJhZDZWYTY1RzI5UVVZRnNwaXdmRXNST2NQMF9YQVRGVUNCaXNhS2Jy?oc=5"
       }
     ],
-    "id": "ef5e0cb2",
-    "first_seen": "2026-11-29",
-    "last_seen": "2026-12-01",
-    "region": "南部",
+    "id": "33dbe9e1",
+    "first_seen": "2026-11-05",
+    "last_seen": "2026-12-02",
+    "region": "中部",
     "score_parts": {
-      "appeal": 4,
+      "appeal": 3,
       "timing": 2,
-      "buzz": 1
+      "buzz": 5
     },
-    "score_value": 2.9,
+    "score_value": 2.8,
     "score": 3
   },
   {
     "subject": "新年數鳥嘉年華（高山鳥類）",
-    "category": "bird",
+    "category": "event",
     "location_name": "觀霧國家森林遊樂區",
     "county": "新竹縣",
-    "lat": 24.506,
+    "lat": 24.505,
     "lng": 121.115,
     "status": "upcoming",
-    "date_start": "",
-    "date_end": "",
+    "date_start": "2026-12-31",
+    "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "觀霧新年數鳥嘉年華跨年登場，邀民眾上山記錄高山鳥類。",
-    "lens": "100–400mm或150–600mm（高山林鳥）",
-    "tips": "12/2–12/18平日大鹿林道刨鋪施工，每整點放行10分鐘，週末不施工；山區低溫注意保暖。",
+    "summary": "觀霧跨年數鳥嘉年華第三年登場；大鹿林道12/2–12/18平日施工管制。",
+    "lens": "300–600mm · 高速快門",
+    "tips": "12/18前平日上山請配合整點放行；清晨鳥況最佳。",
     "appeal": 3,
-    "appeal_reason": "高山鳥種多但需耐心",
+    "appeal_reason": "高山鳥類活動",
     "articles": [
       {
         "title": "跨年何處去 參加觀霧新年數鳥嘉年華",
@@ -6909,11 +6928,11 @@
     "date_end": "2027-01-03",
     "est_end": "",
     "est_basis": "",
-    "summary": "台中耶誕嘉年華12/14起串聯舊台中火車站、綠川、柳川展區。",
-    "lens": "16–35mm（車站與燈飾）、24–70mm（河岸倒影）· 腳架",
-    "tips": "綠川柳川水面倒影適合無風夜晚拍攝。",
+    "summary": "12/14起串聯舊台中火車站、綠川、柳川三大展區。",
+    "lens": "16–35mm、50mm · 腳架",
+    "tips": "綠川、柳川水面可拍燈飾倒影。",
     "appeal": 3,
-    "appeal_reason": "古蹟車站與河岸燈飾",
+    "appeal_reason": "城市燈飾搭配河岸倒影",
     "articles": [
       {
         "title": "2026台中耶誕嘉年華",
@@ -7346,6 +7365,114 @@
     "score": 3
   },
   {
+    "subject": "客家秋收祭儀",
+    "category": "event",
+    "location_name": "內埔（六堆秋收祭）",
+    "county": "屏東縣",
+    "lat": 22.6584,
+    "lng": 120.5588,
+    "status": "ongoing",
+    "date_start": "2026-11-07",
+    "date_end": "2026-12-05",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "六堆秋收祭系列活動到12/5止。",
+    "lens": "24–70mm、35mm",
+    "tips": "祭儀進行中避免使用閃光燈。",
+    "appeal": 2,
+    "appeal_reason": "地方祭儀，規模小",
+    "articles": [
+      {
+        "title": "2026六堆秋收祭系列活動",
+        "source": "觀光署活動資料",
+        "link": "https://www.facebook.com/liuduihakka/?locale=zh_TW"
+      }
+    ],
+    "id": "4973c9ba",
+    "first_seen": "2026-10-27",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
+    "subject": "聖誕燈飾",
+    "category": "event",
+    "location_name": "2026台南聖誕燈節（中西區）",
+    "county": "臺南市",
+    "lat": 22.9917,
+    "lng": 120.1828,
+    "status": "ongoing",
+    "date_start": "2026-11-27",
+    "date_end": "2027-01-03",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "台南聖誕燈節展至1/3。",
+    "lens": "16–35mm、50mm · 腳架",
+    "tips": "藍調時段拍攝，天空與燈光亮度較平衡。",
+    "appeal": 2,
+    "appeal_reason": "城市節慶燈飾",
+    "articles": [
+      {
+        "title": "2026台南聖誕燈節",
+        "source": "觀光署活動資料",
+        "link": ""
+      }
+    ],
+    "id": "b2933486",
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-12-02",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
+    "subject": "聖誕燈飾巡禮",
+    "category": "event",
+    "location_name": "花蓮幸福聖誕城（山海共響・聖誕巡禮）",
+    "county": "花蓮縣",
+    "lat": 23.9913,
+    "lng": 121.6198,
+    "status": "ongoing",
+    "date_start": "2026-11-29",
+    "date_end": "2027-01-04",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "花蓮十三鄉鎮故事化為聖誕燈飾，展至1/4。",
+    "lens": "16–35mm、50mm f/1.8（散景）· 腳架",
+    "tips": "藍調時段拍燈飾，可兼顧天空細節。",
+    "appeal": 2,
+    "appeal_reason": "城市節慶燈飾",
+    "articles": [
+      {
+        "title": "2026 花蓮幸福聖誕城系列｜山海共響・聖誕巡禮",
+        "source": "觀光署活動資料",
+        "link": ""
+      }
+    ],
+    "id": "8cbef6e4",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-12-02",
+    "region": "東部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
     "subject": "480秒煙火秀",
     "category": "event",
     "location_name": "彰化歲末演唱會（鹿港）",
@@ -7505,9 +7632,9 @@
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "草屯聖誕煙火嘉年華結合演唱會，點亮草屯夜空。",
-    "lens": "24–70mm（煙火）· 腳架 · 快門線",
-    "tips": "確認施放時間地點後提早到場；B快門搭配黑卡控制曝光。",
+    "summary": "草屯聖誕煙火嘉年華結合演唱會與商圈抽獎。",
+    "lens": "24–70mm · 腳架 · 快門線",
+    "tips": "事先確認施放位置與時間，選上風處避開煙霧。",
     "appeal": 3,
     "appeal_reason": "地方型煙火活動",
     "articles": [
@@ -8017,18 +8144,18 @@
     "category": "event",
     "location_name": "高雄市區（2026第17屆高雄同志大遊行）",
     "county": "高雄市",
-    "lat": 22.627,
-    "lng": 120.301,
+    "lat": 22.6273,
+    "lng": 120.3014,
     "status": "unknown",
     "date_start": "",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "第17屆高雄同志大遊行，彩虹旗與繽紛裝扮。",
-    "lens": "24–70mm（遊行隊伍）、85mm（人像）",
-    "tips": "拍攝特寫人像前先徵得同意；沿路線找高處拍隊伍全景。",
+    "summary": "第17屆高雄同志大遊行活動資訊公告。",
+    "lens": "24–70mm、70–200mm（人像特寫）",
+    "tips": "拍攝個人特寫前先徵得同意；順光拍彩虹旗色彩最鮮明。",
     "appeal": 3,
-    "appeal_reason": "色彩繽紛的街頭人文題材",
+    "appeal_reason": "色彩豐富的街頭遊行",
     "articles": [
       {
         "title": "2026第17屆高雄同志大遊行",
@@ -8096,9 +8223,9 @@
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "桃園跨年晚會於大園舉辦，搭配璀璨煙火秀。",
-    "lens": "24–70mm（煙火）· 腳架 · 快門線",
-    "tips": "晚會12/31晚7點開始，提早卡位上風處。",
+    "summary": "桃園跨年晚會有11組卡司，壓軸煙火秀。",
+    "lens": "24–70mm · 腳架 · 快門線",
+    "tips": "可搭機捷前往；煙火時段用B快門搭配黑卡。",
     "appeal": 3,
     "appeal_reason": "縣市級跨年煙火",
     "articles": [
@@ -8132,9 +8259,9 @@
     "date_end": "2026-12-27",
     "est_end": "",
     "est_basis": "",
-    "summary": "關山收冬戲12/12、12/27演出歌仔戲酬神，感謝風調雨順。",
-    "lens": "70–200mm（演員特寫）、24–70mm（戲台與觀眾）",
-    "tips": "後台化妝也是好題材，拍攝前先徵得同意。",
+    "summary": "關山收冬戲12/12、12/27舉辦歌仔戲酬神。",
+    "lens": "35mm、70–200mm（舞台人物）",
+    "tips": "後台化妝很有人文味，拍攝前先徵得同意。",
     "appeal": 2,
     "appeal_reason": "小型地方戲曲",
     "articles": [
@@ -8240,11 +8367,11 @@
     "date_end": "2026-11-29",
     "est_end": "",
     "est_basis": "",
-    "summary": "艋舺青山王文化季藝閣車遊行已於11/29舉行。",
-    "lens": "24–70mm（陣頭）、70–200mm（藝閣特寫）",
-    "tips": "明年可提早查路線與管制資訊卡位。",
+    "summary": "11/29藝閣車遊行已結束。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "明年可提早到遶境路線卡位。",
     "appeal": 4,
-    "appeal_reason": "傳統藝閣遶境具文化張力",
+    "appeal_reason": "傳統藝閣遶境，民俗色彩濃厚",
     "articles": [
       {
         "title": "2026艋舺青山王文化季 藝閣車遊行 11月29日萬華區周邊道路實施交通管制",
@@ -8274,18 +8401,18 @@
     "category": "event",
     "location_name": "東石港先天宮",
     "county": "嘉義縣",
-    "lat": 23.454,
-    "lng": 120.154,
-    "status": "ended",
+    "lat": 23.459,
+    "lng": 120.153,
+    "status": "unknown",
     "date_start": "2026-11-29",
-    "date_end": "2026-11-29",
+    "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "東石港先天宮王船祭典科儀於11/29舉行團拜。",
-    "lens": "24–70mm（科儀現場）、70–200mm（人物特寫）",
-    "tips": "拍攝宗教科儀保持距離、勿干擾儀式。",
+    "summary": "東石港先天宮王船祭典科儀進行中，11/29團拜。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "科儀進行中請保持距離、勿用閃光燈；送王時段請先向廟方確認。",
     "appeal": 4,
-    "appeal_reason": "王船祭具濃厚民俗色彩",
+    "appeal_reason": "王船祭具傳統文化特色",
     "articles": [
       {
         "title": "東石港先天宮王船祭典科儀 翁章梁出席團拜",
