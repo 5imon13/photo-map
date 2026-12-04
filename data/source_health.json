@@ -2,42 +2,42 @@
   "Google News": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "",
-    "last_status": "176 items"
+    "last_status": "179 items"
   },
   "觀光署活動": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
-    "last_status": "49 items"
+    "last_status": "52 items"
   },
   "花IN台北": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "FAILED: HTTPError: HTTP Error 500: Internal Server Error",
-    "last_status": "3 items"
+    "last_status": "6 items"
   },
   "國家公園": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "",
-    "last_status": "35 items"
+    "last_status": "34 items"
   },
   "森林遊樂區": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "FAILED: URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
-    "last_status": "9 items"
+    "last_status": "8 items"
   },
   "PTT": {
     "bad_runs": 0,
     "bad_since": "",
-    "last_ok": "2026-12-03 11:49",
+    "last_ok": "2026-12-04 10:56",
     "last_problem": "FAILED: HTTPError: HTTP Error 522: <none>",
     "last_status": "1 items"
   }
