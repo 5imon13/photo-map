@@ -66,17 +66,17 @@
     "location_name": "七股曾文溪口濕地（黑面琵鷺保護區）",
     "county": "臺南市",
     "lat": 23.045,
-    "lng": 120.075,
+    "lng": 120.073,
     "status": "ongoing",
-    "date_start": "",
+    "date_start": "2026-12-08",
     "date_end": "",
     "est_end": "2027-03-31",
-    "est_basis": "黑面琵鷺通常在台江度冬到隔年3-4月",
-    "summary": "黑面琵鷺正在台江度冬，台江國家公園週末有「黑琵GO」親子活動。",
-    "lens": "500–800mm（覓食與飛行）· 增距鏡 · 腳架",
-    "tips": "黑琵白天多半在休息，傍晚覓食比較活躍；賞鳥亭開放時間是11:00-16:30。",
+    "est_basis": "黑琵度冬期通常到隔年3-4月",
+    "summary": "台江國家公園推出周末黑琵GO環教活動，黑面琵鷺正在度冬。",
+    "lens": "500–600mm（個體）、100–400mm（群飛）· 腳架",
+    "tips": "可在黑面琵鷺賞鳥亭拍；傍晚有機會拍到起飛覓食。",
     "appeal": 5,
-    "appeal_reason": "全球瀕危的明星候鳥",
+    "appeal_reason": "全球稀有的度冬鳥",
     "articles": [
       {
         "title": "黑琵10月首次普查 台南480隻",
@@ -162,22 +162,143 @@
     "score": 5
   },
   {
+    "subject": "雙子座流星雨星空祭",
+    "category": "landscape",
+    "location_name": "墾丁社頂（屏東星空祭）",
+    "county": "屏東縣",
+    "lat": 21.958,
+    "lng": 120.827,
+    "status": "upcoming",
+    "date_start": "2026-12-12",
+    "date_end": "2026-12-14",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "屏東星空祭12/12在社頂舉辦，雙子座流星雨12/14晚上10點左右達極大，每小時最多約150顆。",
+    "lens": "14–24mm f/2.8以下（大範圍星空）· 腳架 · 間隔拍攝",
+    "tips": "廣角連續拍攝後再疊圖；避開燈光並注意天氣。",
+    "appeal": 5,
+    "appeal_reason": "年度最強流星雨加暗空",
+    "articles": [
+      {
+        "title": "準備好許願了嗎？雙子座流星雨12日閃耀屏東夜空",
+        "source": "彪網媒",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUWUzckZ2R09OaXZEc1VaXzVJRHVCRHMxN3RlTG1LYW9xYUFkZ283MFNuSnFnLVVUcXliak5hYWVQSGxPZTdVYjdVYXY1S1NubUhzaVJuRHNOOTlWNV9uT2NCM3ZVdmNkM2pjMUdlTW5sQnc?oc=5"
+      },
+      {
+        "title": "「屏東追星季」年度壓軸賞流星雨 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90WVBLaWhISW41Y2tkUWcwcmk1MEdJZVBiZzU2N3NoTkxEM3hIb084VjdPWHBYT2pnd1BwUWpqRnVVZkdRRXVCUkdtaF9tZGxnRzRXVjhn?oc=5"
+      },
+      {
+        "title": "12/12屏東追星去！今年最後一波「雙子座流星雨」極大期每小時150顆",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOendKeGZtbkJRQXdhNkxTZEpHa29xLVBsdkZfQm55enR0LS1mbUV1N18wQWh2MktGX0E5c1gxSl9tbWdvdUdEcVFNSlVrQTRsV2ZNUjR1bm1paFRabmF6TTdMVFAzelQ1eFE3MTJXaV9CTjZCUHR3MnkycVo2Q2JuRVVUbnh6QWxOcEgzaGJKTDlnbWRaMUlGYzFadElRdGszekVlaTFXVGN5WE0ySkJURktSai0weW1EdFk0anhCaHlTNkJTcGgxbWJJcU9HOWlwWXl4alVVVy1zVmNuWWN3ZkR6OENIMTVJSEhCTXJIWUtVVFVlY0s3S3hmZFlpeGhsN3BFLWNGWnl1Zm41MjJmNTMtWl9XenJMUWgwNXJn?oc=5"
+      },
+      {
+        "title": "來追雙子座流星雨！屏東星空祭12/12社頂登場",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12QmJQUXhzdzEtNTFxTTdocEE2LW90eHduWWRWbTltaDZtZUxNMGVpejYxNkliSm01a1pQZTNYb1RxVldrUHRWM1FmN2wtYm9LQmk3R3kwN0dvR3FlZ1VPdGVad0TSAWpBVV95cUxPZllDaGRrNnAtYk81Vy1qTTdyd290OVpKUV93VG1OWmRHUWtoNVBwTzBzSmt4WkhSUjFLRmo1V1haME41djlKM1VHa1owT3dQWWNNNVA5OHBRaldlT1JRVVQtR1UzbWItOUVn?oc=5"
+      },
+      {
+        "title": "屏東雙子座流星雨星空祭12/12社頂登場",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNW9RbVlYVG1iWmJGSDBxWEUtOTRDcHdmZTQtVjZyUG5hbUF2dE9xelBTZE9rQ1A1V0R5OXFRZzlZci0xeENMMmtMa0tUVTRzS2tpSElQOFdxaGhYUHdlaTQzVjZ1d9IBZkFVX3lxTE9QNW9RbVlYVG1iWmJGSDBxWEUtOTRDcHdmZTQtVjZyUG5hbUF2dE9xelBTZE9rQ1A1V0R5OXFRZzlZci0xeENMMmtMa0tUVTRzS2tpSElQOFdxaGhYUHdlaTQzVjZ1dw?oc=5"
+      },
+      {
+        "title": "一起來看流星雨 12日到墾丁社頂仰望雙子座流星雨",
+        "source": "經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYnpOZGJqZHJxanpkQTlJTS1oRS03TzBuUTBoUDVwU1FoRjdjNmFKZGp6UXlXaFNVMDNRcDdkVXU4MXBXemdvWUdiUVlHYWdQcEZhRVRXSkVFZC1VZFIzTXNDelBrUlhLSHVjeGNPd3NlTUx3UGM5SWtjMk04UGtrS1BCVdIBYkFVX3lxTE8tcDZacWZEY2N2cVByVHh4bVZMTEVJY01WSFpCaDVTUGJJVHdNeXNxdlBvMkdhMWlibllGbDdRREN2WXJSTkl6YURBUUI3UGEyeXIwUmpjV3BTQlRfYm83MXdn?oc=5"
+      },
+      {
+        "title": "12/12屏東追星去！今年最後一波「雙子座流星雨」極大期每小時150顆",
+        "source": "Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHSDBhUm4xVHFTSVBnUDd4UkIySllCT0JZTmhYYmtqRnBvaXZrSC1EMnMySmFSaUMyOVpVX1NreEtwOTlFMjRhRlNsSGQyMFdXbkNVYzRHdVBOd00?oc=5"
+      },
+      {
+        "title": "天象預報-2026/12/14 雙子座流星雨",
+        "source": "臺北市立天文科學教育館",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM05sT3A4SFZpUTNvZ0Vad2lvT3dZS0c4RURBU1dGZDRRZ3V2TGw5R0xnRl94TFFZRmRCa2Y1Y2RMN1dIZW5FdkdPaDZzbUJxSkg1RjJLel9wb2gxX01VUXNDWVp4b0dydU9xbkN4WU5KdlpPTUpxUWplTXo0ZG1QMEtfb2dzZi1kWVRENGNDQnpVdzB6d0d4NnltdFAwbGdW?oc=5"
+      },
+      {
+        "title": "雙子座流星雨12/14達極大期 12/24迎8年來最大滿月|樂享臺灣",
+        "source": "僑新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03bHJvVXpOOUVjbHMtcENUZUt1czFSTXpub3hBMEt5MkE4bThncDNUTTZYSkRvbnBqcml2VTIyWW5Tbmo0Sy1RamhlQQ?oc=5"
+      },
+      {
+        "title": "許願來得及！12/14雙子座流星雨每小時上看150顆",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5va1RMZjI1VEtzQS1vSEJjSGM3M1JlblU4U29LaWtvS09iMHdYWXpVN2I2N2ZPcWtwTS04eDlJU2NOcWhCN1ZxMElwc1E5UHpX0gFWQVVfeXFMT2ctdWs4R2FqX19RcFVFQ3dQVzRObjgyNzFtVTR3dkE5N2xHajkxU2FSNWRpdS14WER0NXQ3NURDQm5Zb1RaeW5pa3VWZ3pDVTI1bVI0blE?oc=5"
+      },
+      {
+        "title": "2026 年最值得期待的流星雨！「雙子座流星雨」極大期每小時最多 150 顆，最佳觀賞時間公開",
+        "source": "GQ Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TaEFUdkVQNncteGVlYUJMTjBfVDRTOU5MVTRkSktXWHBTRFl2b0lIbFEyeUwzdGtFVDZ1TTEtMjVxekRjUEtTajZNdlBycFZyeHRjUXBSNA?oc=5"
+      },
+      {
+        "title": "12月三大壓軸天象！雙子座流星雨、最大滿月接力登場",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPZGgtdVlfNmhhV3JYckNIckVVSHdxbmVpdkJBbUpJdksxWlIxTlYyNzhDVm1LTVZGVDVyaUotRXVQN0NPamNad2dKVmVWRjN6Y3JCSThPZlBkcUFiWXlzV0NfNjFhNENSQTdwVzh1OGN5dVRPengtV3FYeUlORjZxdlBteXlHUHVVLWIwaThqczdWM2VQYTJDRFh6TUhlNmVKZDBhSmc3ZFV5R21MTlN0dC12X3owbHVoR3hTR3hXSFVSNWdtajVhTDU3WC1RajBPVjYxUkE0NUJ2N2xwZS1ZU24tRkpBOE5JMGZNNExNWExEM3RYUmtXNTh3ZldVdXB3RktFbkdpeU1vMTFpSjU2aURlcjZZNXRfQ0Y3dnpMRTFBRGZzLXh5ZmNZRmNqRmNxenVNTHFkSDVUc0gxXzVHTWJrN3F0eVVDWEtfSDl2QnRMTmlC?oc=5"
+      },
+      {
+        "title": "雙子座流星雨2026「12/14晚上10點」極大！每小時最多150顆，這樣看",
+        "source": "TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdVFHSF83VW9CbVhOak1HcmxvY01mX0NoR0ZCVzhscDdEbV9SZDY3eWRmc0JUMXdlWVBNR2J0RjEtbzBXdXFsMU5TNmpXM2FVYzZ4QXJKYWhwNEkwSmtkRlJ0OUxOOWV5XzNmcFBCbWpadjFfUFZ3clRsNVZCTzJrQVVkTHlTQ2JlYjhaWDYwYVhSQ3JSV0hsdlhWUGlFZDBXejR4aC1kN3RtQzlESTBLTnl1SXVwQmpUNlNNVk11V1BJZGdiUHBKZU1WYUYwTmxSRTlfMEgyWWtaVUNBWGtRQ1NzbXktTkJfRlNQQ0pzWFJXYUo5RzIxWllMMGxlNVRscW9Gamcyb1VGZlotVktsS3NSSUhqam1RV1BSRWhncHc2cmllR0RDaWhRbmZiVnRHMTBMdExQVk9jUi1BYlEzVmpkWk52eTlPTm9SYWtSNnY?oc=5"
+      },
+      {
+        "title": "十二月雙子座流星雨極大登場 平安夜迎最大滿月",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOMGVCUm1HOVBra1V2SU1tVzE5Y1ZKaWZRR3o4VlZfb1k4OHhJOFRiU05QTnlFRGtseHU3aEJBTW56bk4tajdCQmxIejJEWlY2X3ZzODlWNkt2cGVhRm1xcnZYdzBDc3FkMkhKVG1CSGFZdW9ZTmVUUzVTVVBOUzl4WHE0LW44dzRnZjRIcW5wRVgtYTd5UlZxUXlwTEtEV05yT3RjVXpsZHJOcnNvZ0c3UUlLRWU5bWVCY1BrdkswUjlqakF1dHVmcDFxdVpfUk0wUnA1V3RRLW1GSzBmYnB3Q0N4aEM3RnNHYXhab0FqMG9wakhxcjVKd1N2ZnloTjNxOWxhSk5JZmJiOWtUaGV1Wk4ybzhOaUtTVUVVTlRCNUdjelBMZkVqWnBlbGl2ckwzM280TXo1Y0k5a1NwVUZPb0tySWZYczB2YnpXaHVB?oc=5"
+      },
+      {
+        "title": "12/14「雙子座流星雨」登場 平安夜迎接最大滿月",
+        "source": "客新聞 HakkaNews",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuYU16ODNDSE1ycFloVFRYLUlpMVZfRVRNWUMyY1pmN21LSXRhZDE3Nzd2b3d4TWZNdGVOTFJCZmtVNDdQb3JYdHZlRFJ0RF9s?oc=5"
+      },
+      {
+        "title": "準備好許願了嗎？雙子座流星雨12日閃耀屏東夜空",
+        "source": "彪網媒",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jS3VLN09hY3k5U3NDWU8yc0V5cW5tem5Lb0gyTFZ4anMxWEhvNlBhSlBJNUpQUFhWdW5YQ1lsUHhpRlFXTVFCZURzckhXT2NKSnB2NlVucmhrSkhiVTlNRzRkZklILXZ5cU5qcUh4aXhRNU1V?oc=5"
+      },
+      {
+        "title": "1小時出現150顆流星！12/14「雙子座流星雨」何時看、最佳觀賞點，向流星許願4步驟一次看！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUQ1JZUkJ5ejZ1OE5fVnFzekFwa29DeU1zT2FXd3hOeng5NVA1Zl9qN3V6LWtjdjFFc2Fud2FuajlxV2luNnE2eFduZlZLWEpYUzBNMzVBcnVrUTBacUJ2bl93TThHM3JPeS1PQlZMSHJaZDk5SVdYNWdEakNSN1BPZ1lMNWlJdE9VVktNSl85NHp4MEo3RA?oc=5"
+      },
+      {
+        "title": "雙子座流星雨12/14晚間迎極大期 每小時出現率估上看150顆",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOeks5a0xTbXI2M1RuVWN6YW5pdjBSSUZEVktQR2hCQ21xYV91R0p4VUZUTGx4ajZseFgtYjl6R0ViMTQyUUFHcVZYellOQmxsbVFWMmFCUUp2YnhEVms5dHRUTjNYT08tTmxyWjBJZmVYYVI2eGxxVUNXOXJPaVFTNjdDVzFQU2hOQTVLS2hTTmxtSmxnZGV2Z3Y5ZWFUMFE0YzY0cThiNG5PT2RnUjRWZWlsX3lpbUx3SUNPZ0dDRFh6N2RIc29SXzA5eEpsNUtXS2R6dnVsX3laWXlXQW1VMXd1Z3BzNEpsYXk5RDZSX3ZpUDJESWRGTVNBeWF4alFUczc0ZFN2UWdvYWw0aTFBdnl0WTRlQ0JLMmFOeUs5SE5sYzZQelh4Xy1lNFV5WllLTERUVEVfUFZ5WlpmMHFZS2JnOEVwTHFJakliaTZtZmVlNXV4RF9Vak1Md2hBR24weGpsVEtPRQ?oc=5"
+      }
+    ],
+    "id": "1db0a422",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 5,
+      "timing": 4,
+      "buzz": 5
+    },
+    "score_value": 4.6,
+    "score": 5
+  },
+  {
     "subject": "楓紅（台灣紅榨槭）",
     "category": "foliage",
     "location_name": "大雪山國家森林遊樂區（稍來山步道）",
     "county": "臺中市",
-    "lat": 24.252,
-    "lng": 120.92,
+    "lat": 24.258,
+    "lng": 120.928,
     "status": "peak",
     "date_start": "2026-12-04",
     "date_end": "",
-    "est_end": "2026-12-31",
-    "est_basis": "12/4 林保署宣布楓紅登場、層次分明，中高海拔紅榨槭盛期約3-4週",
-    "summary": "林業保育署推薦稍來山步道賞楓，台灣紅榨槭染紅山稜，還能搭配神木與雲海一起拍。",
-    "lens": "24–70mm（步道楓紅與山稜）、70–200mm（壓縮層次楓林）、16–35mm（雲海全景）· 腳架 · CPL",
-    "tips": "早晨順光拍山稜紅葉層次，午後逆光拍葉片透光；偏光鏡可以壓掉葉面反光，讓紅色更飽和。",
+    "est_end": "2026-12-28",
+    "est_basis": "12/4林業署宣布楓紅登場、層次分明，紅榨槭盛期約3週",
+    "summary": "林業署推薦稍來山步道，台灣紅榨槭染紅山稜，還能拍到神木和雲海。",
+    "lens": "16–35mm（稜線楓紅全景）、70–200mm（壓縮楓層、逆光葉脈）· CPL",
+    "tips": "上午順光拍稜線層次，午後逆光拍葉片透光；假日上山車多，建議早點出發。",
     "appeal": 4,
-    "appeal_reason": "中海拔原生紅榨槭搭配雲海，層次豐富",
+    "appeal_reason": "中海拔紅榨槭染紅整片山稜，還能配上雲海",
     "articles": [
       {
         "title": "大雪山楓紅美景正當！稍來山秘境步道必訪沿途美景全收錄| 旅遊",
@@ -307,18 +428,18 @@
     "category": "foliage",
     "location_name": "武陵農場",
     "county": "臺中市",
-    "lat": 24.353,
-    "lng": 121.309,
+    "lat": 24.36,
+    "lng": 121.311,
     "status": "peak",
     "date_start": "2026-12-06",
     "date_end": "",
     "est_end": "2026-12-25",
-    "est_basis": "12/6 報導進入最美賞楓期，盛期通常再維持約2-3週",
-    "summary": "武陵農場進入最美賞楓期，紅葉飄落，是今年高山楓紅的代表場景。",
-    "lens": "70–200mm（楓葉特寫與壓縮）、16–35mm（楓林與山景）· 腳架 · CPL",
-    "tips": "清晨溫度低、遊客少，適合拍落葉鋪地；假日車流多，建議平日前往。",
+    "est_basis": "12/6報導進入最美賞楓期，高海拔楓紅盛期約2-3週",
+    "summary": "武陵農場進入最美賞楓期，紅葉飄落，可拍山谷楓景。",
+    "lens": "24–70mm（楓樹與步道）、70–200mm（壓縮山谷楓層）· CPL",
+    "tips": "清晨低溫時光線柔和，楓葉色彩較飽和；有總量管制，平日比較好進場。",
     "appeal": 4,
-    "appeal_reason": "知名高山楓紅盛景",
+    "appeal_reason": "高山農場楓紅與山景同框",
     "articles": [
       {
         "title": "絕美!杉林溪\"漸層楓紅\"吸睛 武陵農場\"金黃銀杏\"爭艷│中視新聞 20261106",
@@ -374,6 +495,11 @@
         "title": "【2026全台賞楓景點推薦】絕美紅楓TOP5，武陵農場、台北奧萬大全上榜！",
         "source": "Cosmopolitan",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHFBWENwYnNhWjNwUEpaeDk2VGFENFdqYnpYSjMwdVFUTkVzUEpfTW9mUVV4Zmo5S21qOWg5M2Q2T2QtLVNZWHdBSTJXNjdycGRYWHFpbGhHZ1I2SndSS1hQTjQzZVBqQmQybzV3X1ZqUXZocUtxTjFmVG42YmpObUZCbw?oc=5"
+      },
+      {
+        "title": "迎最美賞楓期 武陵、福壽山 紅葉飄飄 | 自由電子報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGFZeTV2bFB3cGVnaFR0Zk5icmVuUHZCbXBNZ2k5d3VzV3EybkcyZmxoaFgtN3RGQURheTNud095WWxhWmtXRUlUWC04b2xmbEowWGtheTF6NFMtZVVoUFMwblVSRWZDSUpkSlIwUWtydU0tYVpjSkdQREl4QTNxQ2c0WWI?oc=5"
       }
     ],
     "id": "bf420b44",
@@ -398,13 +524,13 @@
     "status": "peak",
     "date_start": "2026-12-05",
     "date_end": "2026-12-20",
-    "est_end": "2026-12-20",
-    "est_basis": "官方活動到12/20，12/5已盛開8成",
-    "summary": "2.5公頃仙草花海盛開8成，有佩佩豬造景，被稱為「台版普羅旺斯」。",
-    "lens": "70–200mm（紫色花海壓縮）、16–35mm（花田全景）· CPL",
-    "tips": "順光拍紫色最飽和，逆光可以拍花穗透光；假日人多，可以搭官方接駁車。",
+    "est_end": "2026-12-27",
+    "est_basis": "12/5盛開8成，仙草花期約3-4週",
+    "summary": "2.5公頃紫色仙草花海盛開8成，今年有佩佩豬造景，活動到12/20。",
+    "lens": "70–200mm（壓縮紫色花海）、16–35mm（花海全景）· CPL",
+    "tips": "傍晚側逆光讓紫色更有層次；假日人多，可利用接駁車。",
     "appeal": 4,
-    "appeal_reason": "大面積紫色花海，冬季很少見",
+    "appeal_reason": "大面積紫色花海",
     "articles": [
       {
         "title": "2026仙草嘉年華",
@@ -524,18 +650,18 @@
     "category": "foliage",
     "location_name": "杉林溪森林生態渡假園區",
     "county": "南投縣",
-    "lat": 23.634,
-    "lng": 120.79,
+    "lat": 23.635,
+    "lng": 120.793,
     "status": "peak",
     "date_start": "2026-12-09",
     "date_end": "",
-    "est_end": "2026-12-25",
-    "est_basis": "12/9 報導金黃美景正盛，中海拔約再維持2週",
-    "summary": "杉林溪金黃美景正盛，人潮多到傳出遊客搖樹、抽菸的亂象。",
-    "lens": "16–35mm（金黃林相）、70–200mm（樹冠細節）· 腳架",
-    "tips": "請勿搖樹製造落葉，也不要在園區吸菸；平日清晨人少比較好拍。",
+    "est_end": "2026-12-28",
+    "est_basis": "12/9水杉轉紅，中海拔水杉盛期約2-3週",
+    "summary": "杉林溪水杉轉成金紅色，入園人數增加，有遊客搖樹、抽菸等亂象。",
+    "lens": "16–35mm（水杉林仰拍）、70–200mm（樹列壓縮）· CPL",
+    "tips": "不要搖樹製造落葉；平日早上人比較少。",
     "appeal": 4,
-    "appeal_reason": "金黃水杉林很有異國感",
+    "appeal_reason": "整片金黃水杉林很壯觀",
     "articles": [
       {
         "title": "國慶連假必去！杉林溪楓紅、銀杏變色3成 波波草鋪成紅地毯",
@@ -681,6 +807,11 @@
         "title": "「偽出國」夯！杉林溪金黃美景爆亂象 遊客搖樹.抽菸 | 華視新聞",
         "source": "LINE TODAY",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GMFhTX1B3dnhkVy1IcUdSVlJkeFNwdW8tTHVwcjVOMmxqMG1TY2I4ZWtQQzNJQTJia0ZjRHBRdVBsN0JxVVJmcEdET0FMQThoRzc4dlJB?oc=5"
+      },
+      {
+        "title": "偽出國！杉林溪水杉轉紅 入園人數成長１．５成",
+        "source": "四季線上4gTV",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05bjFzcUxxTHA2U05BU3c3XzJqZjQ2SkswQ2Q1UWdlbmZxYmV3U3JCNGh5NFhNZzY1dEVKOFJ6dFJTNENEbFdiRFdJWE1WbFdLT0VjeUpVNA?oc=5"
       }
     ],
     "id": "ff68a527",
@@ -691,72 +822,6 @@
       "appeal": 4,
       "timing": 5,
       "buzz": 5
-    },
-    "score_value": 4.5,
-    "score": 5
-  },
-  {
-    "subject": "雙子座流星雨星空祭",
-    "category": "event",
-    "location_name": "墾丁社頂（屏東星空祭）",
-    "county": "屏東縣",
-    "lat": 21.958,
-    "lng": 120.824,
-    "status": "upcoming",
-    "date_start": "2026-12-12",
-    "date_end": "2026-12-12",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "屏東追星季年度壓軸，12/12在社頂賞雙子座流星雨，極大期在12/14，每小時最多約150顆。",
-    "lens": "14–24mm f/2.8（流星廣角）· 腳架 · 快門線 · 除霧帶",
-    "tips": "用ISO 3200、f/2.8、15–20秒連續間隔拍攝再疊圖；鏡頭朝輻射點附近的高空。",
-    "appeal": 5,
-    "appeal_reason": "年度最強流星雨，搭配南台灣暗空",
-    "articles": [
-      {
-        "title": "準備好許願了嗎？雙子座流星雨12日閃耀屏東夜空",
-        "source": "彪網媒",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUWUzckZ2R09OaXZEc1VaXzVJRHVCRHMxN3RlTG1LYW9xYUFkZ283MFNuSnFnLVVUcXliak5hYWVQSGxPZTdVYjdVYXY1S1NubUhzaVJuRHNOOTlWNV9uT2NCM3ZVdmNkM2pjMUdlTW5sQnc?oc=5"
-      },
-      {
-        "title": "「屏東追星季」年度壓軸賞流星雨 | 青年日報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90WVBLaWhISW41Y2tkUWcwcmk1MEdJZVBiZzU2N3NoTkxEM3hIb084VjdPWHBYT2pnd1BwUWpqRnVVZkdRRXVCUkdtaF9tZGxnRzRXVjhn?oc=5"
-      },
-      {
-        "title": "12/12屏東追星去！今年最後一波「雙子座流星雨」極大期每小時150顆",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOendKeGZtbkJRQXdhNkxTZEpHa29xLVBsdkZfQm55enR0LS1mbUV1N18wQWh2MktGX0E5c1gxSl9tbWdvdUdEcVFNSlVrQTRsV2ZNUjR1bm1paFRabmF6TTdMVFAzelQ1eFE3MTJXaV9CTjZCUHR3MnkycVo2Q2JuRVVUbnh6QWxOcEgzaGJKTDlnbWRaMUlGYzFadElRdGszekVlaTFXVGN5WE0ySkJURktSai0weW1EdFk0anhCaHlTNkJTcGgxbWJJcU9HOWlwWXl4alVVVy1zVmNuWWN3ZkR6OENIMTVJSEhCTXJIWUtVVFVlY0s3S3hmZFlpeGhsN3BFLWNGWnl1Zm41MjJmNTMtWl9XenJMUWgwNXJn?oc=5"
-      },
-      {
-        "title": "來追雙子座流星雨！屏東星空祭12/12社頂登場",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12QmJQUXhzdzEtNTFxTTdocEE2LW90eHduWWRWbTltaDZtZUxNMGVpejYxNkliSm01a1pQZTNYb1RxVldrUHRWM1FmN2wtYm9LQmk3R3kwN0dvR3FlZ1VPdGVad0TSAWpBVV95cUxPZllDaGRrNnAtYk81Vy1qTTdyd290OVpKUV93VG1OWmRHUWtoNVBwTzBzSmt4WkhSUjFLRmo1V1haME41djlKM1VHa1owT3dQWWNNNVA5OHBRaldlT1JRVVQtR1UzbWItOUVn?oc=5"
-      },
-      {
-        "title": "屏東雙子座流星雨星空祭12/12社頂登場",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNW9RbVlYVG1iWmJGSDBxWEUtOTRDcHdmZTQtVjZyUG5hbUF2dE9xelBTZE9rQ1A1V0R5OXFRZzlZci0xeENMMmtMa0tUVTRzS2tpSElQOFdxaGhYUHdlaTQzVjZ1d9IBZkFVX3lxTE9QNW9RbVlYVG1iWmJGSDBxWEUtOTRDcHdmZTQtVjZyUG5hbUF2dE9xelBTZE9rQ1A1V0R5OXFRZzlZci0xeENMMmtMa0tUVTRzS2tpSElQOFdxaGhYUHdlaTQzVjZ1dw?oc=5"
-      },
-      {
-        "title": "一起來看流星雨 12日到墾丁社頂仰望雙子座流星雨",
-        "source": "經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYnpOZGJqZHJxanpkQTlJTS1oRS03TzBuUTBoUDVwU1FoRjdjNmFKZGp6UXlXaFNVMDNRcDdkVXU4MXBXemdvWUdiUVlHYWdQcEZhRVRXSkVFZC1VZFIzTXNDelBrUlhLSHVjeGNPd3NlTUx3UGM5SWtjMk04UGtrS1BCVdIBYkFVX3lxTE8tcDZacWZEY2N2cVByVHh4bVZMTEVJY01WSFpCaDVTUGJJVHdNeXNxdlBvMkdhMWlibllGbDdRREN2WXJSTkl6YURBUUI3UGEyeXIwUmpjV3BTQlRfYm83MXdn?oc=5"
-      },
-      {
-        "title": "12/12屏東追星去！今年最後一波「雙子座流星雨」極大期每小時150顆",
-        "source": "Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHSDBhUm4xVHFTSVBnUDd4UkIySllCT0JZTmhYYmtqRnBvaXZrSC1EMnMySmFSaUMyOVpVX1NreEtwOTlFMjRhRlNsSGQyMFdXbkNVYzRHdVBOd00?oc=5"
-      }
-    ],
-    "id": "1db0a422",
-    "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 5,
-      "timing": 4,
-      "buzz": 4
     },
     "score_value": 4.5,
     "score": 5
@@ -1099,18 +1164,18 @@
     "category": "foliage",
     "location_name": "福壽山農場",
     "county": "臺中市",
-    "lat": 24.239,
-    "lng": 121.244,
+    "lat": 24.2397,
+    "lng": 121.2445,
     "status": "peak",
     "date_start": "2026-12-06",
     "date_end": "",
     "est_end": "2026-12-25",
-    "est_basis": "12/6 報導迎最美賞楓期，盛期通常再維持約2-3週",
-    "summary": "福壽山和武陵同時進入賞楓盛期，高山農場紅葉正美。",
-    "lens": "70–200mm（紅葉層次）、24–70mm（楓樹與農場景觀）· 腳架 · CPL",
-    "tips": "上午順光時紅葉最鮮明；山區早晚溫差大，記得多帶保暖衣物和備用電池。",
+    "est_basis": "12/6報導最美賞楓期，楓紅通常再維持約2-3週",
+    "summary": "福壽山跟武陵一起進入最美賞楓期，紅葉正漂亮。",
+    "lens": "16–35mm（楓林全景）、70–200mm（楓葉特寫）· CPL",
+    "tips": "早晨可拍霧氣中的楓林；高山日夜溫差大，要帶保暖衣物。",
     "appeal": 4,
-    "appeal_reason": "高山楓紅盛期，色彩濃烈",
+    "appeal_reason": "高海拔楓林色彩濃烈",
     "articles": [
       {
         "title": "福壽山農場換上楓紅新裝！漫遊高山收藏初冬夢幻色彩！",
@@ -1131,6 +1196,11 @@
         "title": "免飛日韓！武陵、福壽山迎最美賞楓期 必拍秘境曝光",
         "source": "自由時報",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqX0pqZHhRNE5tbjFqYlctZURwSVh6bmozbXhsVjFSUHhBYkhqLTFrODliOHdybWlHb281TlpFcXBVZmg5azlsb2FibG5fbXEwZW9JZ2ZCTldTUXZiSDl0V2UyaG7SAWpBVV95cUxNT2dSVnZwUHdRYnFiejlnUk5YN20wOTRLZ0Z0eTJEeWkzWk13Q1pNUHpyTWpGMG5OeWFoQWE1MHJFWG9mRG1jRjF6dUwwVG1TT21FMmY4THVLQ2RkNXpZRWJaZkJCbll6dVpR?oc=5"
+      },
+      {
+        "title": "迎最美賞楓期 武陵、福壽山 紅葉飄飄 | 自由電子報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGFZeTV2bFB3cGVnaFR0Zk5icmVuUHZCbXBNZ2k5d3VzV3EybkcyZmxoaFgtN3RGQURheTNud095WWxhWmtXRUlUWC04b2xmbEowWGtheTF6NFMtZVVoUFMwblVSRWZDSUpkSlIwUWtydU0tYVpjSkdQREl4QTNxQ2c0WWI?oc=5"
       }
     ],
     "id": "c2a3a728",
@@ -1140,55 +1210,9 @@
     "score_parts": {
       "appeal": 4,
       "timing": 5,
-      "buzz": 3
+      "buzz": 4
     },
-    "score_value": 4.3,
-    "score": 4
-  },
-  {
-    "subject": "鐵道花海（火車穿越粉色花田）",
-    "category": "flower",
-    "location_name": "嘉義民雄浪漫鐵道花海",
-    "county": "嘉義縣",
-    "lat": 23.553,
-    "lng": 120.43,
-    "status": "peak",
-    "date_start": "2026-12-04",
-    "date_end": "",
-    "est_end": "2026-12-31",
-    "est_basis": "12/4 粉色花田盛開，冬季花海通常維持3-4週",
-    "summary": "火車從粉色花田中間穿過，可以拍到浪漫的鐵道花海畫面。",
-    "lens": "70–200mm（火車與花海壓縮）、24–70mm（全景）· 腳架",
-    "tips": "先查好火車時刻再卡位，用高速快門或追焦拍列車；不可進入鐵道範圍。",
-    "appeal": 4,
-    "appeal_reason": "火車加花海的動態構圖",
-    "articles": [
-      {
-        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫！",
-        "source": "ShareLife 台灣旅行趣",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOWpWaERZSWRvUHRCLUFBMjU3WE8tdmNZV3JIS3hQYVduSmFXaFZvZEw0d2pzRjVRT1U5MUdsUHk4Q0U5VUJIbjMzSW1RSk1acUpyZjhsSFdvQUlJdmFv?oc=5"
-      },
-      {
-        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UUkIzZnZ4dXFuQ29xR1B2aGJOODZoVWxiYzFUZEFQeGVfcllEM1lKWHFfbXRwdFR5U09hRE9IQVRITWdreF9xQzNCeks5QXh0ZmdZUU8waW5rODZm?oc=5"
-      },
-      {
-        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫！",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS19Cay1xSHoyOWhSUnNDU1NNcUIwbW1kbFo0dWlHMU11alZaY1lTSy1BWkdhTkJhaTY5SFVNQjQ5Wi1wd1BMTGM2dElpeURhYzM5LXpWQmhYNzNkRjc1QUhJTE9wLWcwQlVHUVh4SGI4RldqT3dnZEtLUG1udmotRDJfTU5PZWtVc1FmYw?oc=5"
-      }
-    ],
-    "id": "606f760f",
-    "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 5,
-      "buzz": 3
-    },
-    "score_value": 4.3,
+    "score_value": 4.4,
     "score": 4
   },
   {
@@ -1385,18 +1409,18 @@
     "category": "flower",
     "location_name": "卑南美農高台杭菊田",
     "county": "臺東縣",
-    "lat": 22.815,
-    "lng": 121.095,
+    "lat": 22.833,
+    "lng": 121.098,
     "status": "peak",
     "date_start": "2026-12-07",
     "date_end": "",
     "est_end": "2026-12-25",
-    "est_basis": "12/7 盛開，杭菊花期約3週且隨採收縮短",
-    "summary": "美農山區黃金杭菊盛開，冬日限定的金黃色花海。",
-    "lens": "16–35mm（花田與山景）、70–200mm（花海壓縮）· CPL",
-    "tips": "農民呼籲不要進入田區，請在田埂邊拍攝；早上順光金黃色最鮮明。",
+    "est_basis": "12/7盛開，杭菊約2-3週內陸續採收",
+    "summary": "美農高台黃金杭菊盛開，農民呼籲遊客不要進入田區，以免影響採收。",
+    "lens": "16–35mm（花田加山景）、70–200mm（花海壓縮）",
+    "tips": "只在田埂外拍攝，不要踩進田裡；上午順光拍金黃色最飽和。",
     "appeal": 4,
-    "appeal_reason": "高台上的金黃花田，視野開闊",
+    "appeal_reason": "高台金黃花田加縱谷山景",
     "articles": [
       {
         "title": "台東美農山區黃金杭菊盛開 農民籲遊客勿入田區影響採收",
@@ -1433,11 +1457,11 @@
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "101跨年煙火360秒，結合光雕，A-Lin擔任音樂總顧問。",
-    "lens": "24–70mm（大樓全景）、70–200mm（煙火細節）· 腳架 · 快門線",
-    "tips": "提早卡位遠處制高點；B門或2-8秒曝光，ISO 100、f/8–11。",
+    "summary": "101跨年煙火360秒，A-Lin擔任音樂總顧問，煙火搭配光雕迎接2027。",
+    "lens": "24–70mm（101全景）、70–200mm（遠距壓縮城市）· 腳架 · 快門線",
+    "tips": "下午就要卡位，周邊山區步道人潮很多；用B快門，曝光約2-8秒。",
     "appeal": 5,
-    "appeal_reason": "全台最具代表性的跨年煙火",
+    "appeal_reason": "台灣最具代表性的大型煙火",
     "articles": [
       {
         "title": "101沉浸式煙火迎2027，「饗 A Joy」跨年盛宴開放預訂日期快筆記",
@@ -1633,6 +1657,26 @@
         "title": "LEXUS跨年煙火保留席限量登場 精選三大高空餐廳 共賞台北101璀璨煙火",
         "source": "和泰汽車官網",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmajVZaGFtR0ZyLVpSWEszLURkLTQzY3g3dU9WR1Q5OEk4Mm9Gc3lKczRVS3BDZ2gzYUZPM2xZd1l3eERFbFlYVEhaX3ZMRllZRm91Rm5lQnZDdw?oc=5"
+      },
+      {
+        "title": "Lexus 跨年煙火保留席限量登場 - Yahoo",
+        "source": "Yahoo - 汽機車",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWgzRUpIZXBZdlc5VVpHcm9IZnJBeUVxRllNQTNIM2laQjNJLWl5ekEzeUpFMUppVmN5b0Zzc1Q1RnlSZ0oxVDdWbmJvQ1BJZkxLcS0zaGxicWlaMXh5a3JVemJ3b3hsMXJhWnNJTGNhbkl3N21DWHFGTmZ3ZFdlQ2pYekFldkpmQjNhTnVMdFpFTkVuTTFqc21lbnhTTVZrSUJ1WDlBeTVTWkdFM1JvbTRETy1lREV6Ym1uaVQ4bTVFaFRacl9DekRmTjZxYWtBQXl4NUljSlRMYm0yV2VMNg?oc=5"
+      },
+      {
+        "title": "2027跨年活動》全台跨年卡司、演唱會時間、煙火懶人包－活動旅遊全攻略",
+        "source": "商業周刊",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SM2VudHNrc3hZTU1RekhCTTdfQVkxZlNoQjZqT2xYRFpRbzc3NHBjNGNVclBHeU1mWDNwTnctVU5Pam8yM2k2aHg0Z01ud3JVcDFEcFJpM1pURTgyVFNVdm9n?oc=5"
+      },
+      {
+        "title": "LEXUS跨年煙火保留席限量登場 精選三大高空餐廳共賞台北101璀璨煙火",
+        "source": "台灣民眾電子報",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QVHBia240ZVgya3FhMkZkWWtnMnlZSUxZal81WGJKN04zejN6X1BaajY3aWNqTE9DMWpoTjlFZ1BEbG1paWVURA?oc=5"
+      },
+      {
+        "title": "Lexus 2026跨年煙火保留席開放預約！3大高空餐廳直擊台北101煙火、車主限定席次",
+        "source": "SiCAR 愛車酷",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94SEFnakplUk5aQXJFY29ESlppTzZiR2l0U1JwT0pYS05UaDFoQW5NT3BHOE5DRDZMd2FuaHliU3NneUdMdWpRSXBsS2FKU2liUGNwQVI0S2E4UVF0dDREVUw1N0pVYTFTM3cxdkZ0Z3hCZjNybGQwSHdR?oc=5"
       }
     ],
     "id": "08570e93",
@@ -1659,11 +1703,11 @@
     "date_end": "2026-12-31",
     "est_end": "",
     "est_basis": "",
-    "summary": "淡江大橋通車後的首場跨年煙火，20:27施放13分14秒，含瀑布煙火、超過2公里超廣角展演。",
-    "lens": "14–24mm（2公里超廣角全景）、70–200mm（瀑布煙火細節）· 腳架 · 快門線",
-    "tips": "20:27施放，比午夜早，可以和其他場次錯開；橫幅長達2公里，要用超廣角或拍多張接圖。",
+    "summary": "淡江大橋通車後的第一場跨年煙火，20:27開始放13分14秒，橫跨超過2公里。",
+    "lens": "14–24mm（2公里超廣角煙火）、24–70mm · 腳架 · 快門線",
+    "tips": "煙火寬度很大，要預留廣角；施放時間是20:27，不是午夜。",
     "appeal": 5,
-    "appeal_reason": "首次跨河大橋煙火，規模壯觀",
+    "appeal_reason": "跨河超廣角煙火加新大橋",
     "articles": [
       {
         "title": "「2027閃耀新北1314跨河煙火」禁止遙控無人機飛航活動之區域、時間及其他管理事項",
@@ -1754,6 +1798,11 @@
         "title": "新北跨河煙火13分14秒 迎接2027",
         "source": "中華新聞雲／中華日報",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52RFFRUUtvVTY2Ry03X2wxdVFHTFgyc3NKekFpbzBaSWJrUDNBanVibkhxeG13T0xiYS1GamNXdmVnRjg1QmpDQnEzRWxVTjNQdUE?oc=5"
+      },
+      {
+        "title": "2027閃耀新北1314跨河煙火",
+        "source": "新北市觀光旅遊網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wR0tJdEZsTVdHTE1mNy1IZEZKRmVLMlh4SnhQazl0bktBRzR2RXZ4S2xOR09jWk9Ta2hmX3gzakR1UlNwZVgxYXFiTFJ1WGx1V2pqaGw1QXppaDVlOXByLQ?oc=5"
       }
     ],
     "id": "40bd53f0",
@@ -1769,31 +1818,31 @@
     "score": 4
   },
   {
-    "subject": "朱鸝",
+    "subject": "山鶺鴒（稀客候鳥）",
     "category": "bird",
-    "location_name": "花蓮鯉魚潭",
-    "county": "花蓮縣",
-    "lat": 23.929,
-    "lng": 121.504,
+    "location_name": "宜蘭縣議會旁",
+    "county": "宜蘭縣",
+    "lat": 24.7311,
+    "lng": 121.763,
     "status": "ongoing",
-    "date_start": "2026-12-07",
+    "date_start": "2026-12-09",
     "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "鯉魚潭秋冬有免費生態導覽，有機會看到珍貴的朱鸝。",
-    "lens": "500–600mm（朱鸝）· 1.4x增距鏡 · 獨腳架",
-    "tips": "朱鸝常停在樹冠層，清晨活動最頻繁；參加導覽比較容易找到鳥點。",
+    "est_end": "2026-12-25",
+    "est_basis": "12/9發現，稀客候鳥停留通常數日至數週",
+    "summary": "稀客山鶺鴒出現在宜蘭縣議會旁，吸引鳥友搶拍。",
+    "lens": "500–600mm · 單腳架",
+    "tips": "保持距離，不要驚擾；稀客隨時可能離開，要盡快去。",
     "appeal": 5,
-    "appeal_reason": "珍稀的紅色留鳥",
+    "appeal_reason": "台灣少見的稀客鳥種",
     "articles": [
       {
-        "title": "【觀光】花東縱谷鯉魚潭賞鳥遇見朱鸝~WOW不只看湖光山色！免費生態導覽、認識珍貴鳥類，秋冬走進自然教室，吃美食、騎單車、玩花蓮！",
-        "source": "正聲廣播電台",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1WRzVCWWJCa0xyWmkwTzdfajJkT3ROXzM0emhHRUhIZVg1QlZXTjdCSWtpb0M0UkJCUnF0dmJBZWpyY012?oc=5"
+        "title": "候鳥稀客！＂山鶺鴒＂現蹤宜蘭議會旁愛鳥人士搶拍| 民視新聞網",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0TGx0YjB4T2tCdm81M1E4N2lITm5fQUdFX3RSM3d0RzV5aGpXanJqU2ZlM0NMSnkzZFAwMHhuY2pFdlZaeXU1MGo1RGNyOG9oV1FhODdB?oc=5"
       }
     ],
-    "id": "52648f60",
-    "first_seen": "2026-12-09",
+    "id": "e93f7328",
+    "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
     "region": "東部",
     "score_parts": {
@@ -1850,18 +1899,18 @@
     "category": "bird",
     "location_name": "高雄茄萣濕地",
     "county": "高雄市",
-    "lat": 22.89,
-    "lng": 120.185,
+    "lat": 22.893,
+    "lng": 120.182,
     "status": "ongoing",
     "date_start": "2026-12-04",
     "date_end": "",
     "est_end": "2027-03-31",
-    "est_basis": "東方澤鵟屬冬候鳥，通常停留到隔年3月",
-    "summary": "東方澤鵟再度出現在茄萣濕地，低空滑翔是賞鳥焦點，秋冬候鳥季開始。",
-    "lens": "500–600mm（猛禽飛行）· 增距鏡 · 獨腳架",
-    "tips": "用連拍和連續追焦拍低空滑翔；順光的早上和傍晚是猛禽活動高峰。",
+    "est_basis": "東方澤鵟為冬候鳥，通常停留到隔年3月",
+    "summary": "東方澤鵟再度出現在茄萣濕地，低空滑翔的身影是賞鳥焦點。",
+    "lens": "500–600mm（猛禽飛行）· 連拍 · 快門1/2000",
+    "tips": "猛禽常在早晚巡飛；用連續追焦拍滑翔姿態。",
     "appeal": 4,
-    "appeal_reason": "猛禽飛行英姿",
+    "appeal_reason": "猛禽低空飛行",
     "articles": [
       {
         "title": "茄萣濕地迎候鳥季 設翠鳥樁、智慧導覽打造友善賞鳥環境",
@@ -1961,18 +2010,18 @@
     "category": "bird",
     "location_name": "新竹香山濕地",
     "county": "新竹市",
-    "lat": 24.77,
-    "lng": 120.91,
+    "lat": 24.78,
+    "lng": 120.92,
     "status": "upcoming",
     "date_start": "2026-12-12",
-    "date_end": "2026-12-12",
+    "date_end": "",
     "est_end": "2027-03-31",
     "est_basis": "冬候鳥通常停留到隔年3月",
-    "summary": "香山濕地水鳥季12/12登場，今年已記錄95種鳥類，黑面琵鷺、白額雁有機會出現。",
-    "lens": "500–600mm（水鳥）、24–70mm（金城湖濕地景觀）· 腳架",
-    "tips": "先查潮汐，漲潮前後水鳥會靠近岸邊；水鳥季路線涵蓋金城湖和賞蟹步道。",
+    "summary": "香山濕地水鳥季12/12登場，今年已記錄95種鳥，黑面琵鷺、白額雁有機會出現。",
+    "lens": "500–600mm（水鳥）、100–400mm（鳥群）· 腳架",
+    "tips": "先查潮汐，漲潮前後鳥會被推近岸邊；可順遊金城湖。",
     "appeal": 4,
-    "appeal_reason": "鳥種豐富，有稀有鳥機會",
+    "appeal_reason": "鳥種多，有機會拍到稀有鳥",
     "articles": [
       {
         "title": "新竹賞鳥界年度盛會 香山濕地水鳥季12/12隆重登場",
@@ -2033,12 +2082,414 @@
         "title": "竹市香山濕地水鳥季12日登場 高虹安邀民眾近距離賞候鳥 | 中廣新聞網",
         "source": "LINE TODAY",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WRlpkeUNQVFE0RU43Mkd2M1oxVVZyaGpNRXBNTGU4N3c1bnIyQlgyX3I1bmllVE1QRGZGV2tONmNheWdiNDdEeXo3Zk5XbzlPZHMyQll3?oc=5"
+      },
+      {
+        "title": "冬候鳥報到 2026香山濕地水鳥季12/12登場",
+        "source": "鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6ZmhXLWdRckhaWENNcUl3aHQ1UlNHWm5oNFVfRzc3dDRyRU9hYW1WR1cxc0JiQjl3NExObUhqYXlVSmJ5eGdyZEcxeVBFRmZvNUpCZl9wQVdRbTViaWkyM3I1WkRUUQ?oc=5"
       }
     ],
     "id": "6f271c86",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-10",
     "region": "北部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 5
+    },
+    "score_value": 4.1,
+    "score": 4
+  },
+  {
+    "subject": "楓紅",
+    "category": "foliage",
+    "location_name": "奧萬大國家森林遊樂區",
+    "county": "南投縣",
+    "lat": 23.95,
+    "lng": 121.175,
+    "status": "starting",
+    "date_start": "2026-12-04",
+    "date_end": "",
+    "est_end": "2027-01-10",
+    "est_basis": "12/4約4成轉紅，奧萬大楓紅盛期通常在12月下旬，1月上中旬落葉",
+    "summary": "奧萬大楓紅約4成，配合森林楓聖誕活動，接下來會越來越紅。",
+    "lens": "24–70mm（楓林步道）、70–200mm（逆光楓葉）· CPL",
+    "tips": "12月中下旬再去成色更完整；午後山谷進光較早變暗，適合上午拍。",
+    "appeal": 4,
+    "appeal_reason": "台灣代表性的楓香林",
+    "articles": [
+      {
+        "title": "週末呼吸芬多精！走進奧萬大國家森林遊樂區，享受賞楓自然之旅",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0VXM0N2FaOFA1RjdaY0diSlFqajl3R3oySnFvbHBHRVVTTVBXc1V2WjRFSTVTMlMzY2xVVjFtd2c2S0J2ZWxXQktDSHZJdkF1VEVLR3JSQ2Vnd2lD?oc=5"
+      },
+      {
+        "title": "今年聖誕不追雪！奧萬大賞楓迎佳節森林療癒與竹編巨獸陪過節- 瘋台灣",
+        "source": "觸mii",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WkdjRC1tVUVpSTdyV1JPTXJyNEFoYmhaNnlVN0ZtbmFQdFNtN2VXaTZyc25Tak1RNWUtY2p4N0w0TE5ROGwxZlIteDNYbDE2Qk1iTlVwY2ZXbVlwby1RVE8zWmNCSnhLM1RNXw?oc=5"
+      },
+      {
+        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
+        "source": "旅遊經",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VcjQzYTViZll2ekNpV0xWYl8yWU5oNl9pV1k5WTBibndoZm9iSzF6X1BnQ181d2p2NDNnYzU3c1dMb21pTWNWd1dFMVJoUm9VekNYclBLR2VDQ1hRWmJybWY0eUZtT3hDQlpxdFg4QjgtZWxz?oc=5"
+      },
+      {
+        "title": "討論牆| 奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tTTBDejUwVkx4RzQ1Qy16Zm5hYzVmMHF2dmxpNldQa1VUa1liWXZwNHh5T0ZnQnZNQjRvNzZIV0VwQVlvU0VlMXQ2aU5jUEZwMFZHYkRCdG5MMS1ldVVpLXNZV2s?oc=5"
+      },
+      {
+        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！ - 旅遊經- 旅遊新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUhrM2RXVUxnSWlSYWNqZlowaWZCN2tJR1NGbzN6UGVyN3RYM2pVN1ZUZm9QeFYzTnBRZmVmODR5em90TGw3OXlqNGZPaVMyNk05Zm5FME40cXFWVGZEODZ5NExjRDVpLXFIQVdxemlsZnBLWmdxZ2ZZdmFFQjlubUE5S0tRWU9NaWhMYXVvNEI?oc=5"
+      },
+      {
+        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Nd0h5MEpXWnFReHdJdTZFd2Vld2gxTE1sUzFYZkpGWEJaQXF3a1Fib0ZaRmZ0VDRZX3JEdlJnbkQzMTFOVE1hWXNMWW5qM2dycWc?oc=5"
+      },
+      {
+        "title": "【2026全台賞楓景點推薦】絕美紅楓TOP5，武陵農場、台北奧萬大全上榜！",
+        "source": "Cosmopolitan",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHFBWENwYnNhWjNwUEpaeDk2VGFENFdqYnpYSjMwdVFUTkVzUEpfTW9mUVV4Zmo5S21qOWg5M2Q2T2QtLVNZWHdBSTJXNjdycGRYWHFpbGhHZ1I2SndSS1hQTjQzZVBqQmQybzV3X1ZqUXZocUtxTjFmVG42YmpObUZCbw?oc=5"
+      },
+      {
+        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
+        "source": "udn 女子漾",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzVGRHVrSGMtbEhhcDFFTHMyYkNCMUVDTkpGMkxzMkxPYjlkYWFaRDRnN0NEVFp4YURDdXJHNldmd0JfNGFGNHc5anpMeFdBeXlTVU4tRkpfYmwtbkUzS3Q4d1pONnY2bHFVZDZSUGk3aWN2OEdnMHc1UTNrZFItdjhnVdIBYkFVX3lxTE80SnVhUl9qY1R6d1lpYzA4ajI3OS1Gcl8xaGJrNXpzb0JhekxzVHlrSTZLakZoR1FGMzVSb2lZcEl4MUVvX3ZLVlp4eGFMN2ZxYm1mRVJZSmE3VGcxcHNyZkVB?oc=5"
+      }
+    ],
+    "id": "00f98a3f",
+    "first_seen": "2026-11-17",
+    "last_seen": "2026-12-10",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 5
+    },
+    "score_value": 4.1,
+    "score": 4
+  },
+  {
+    "subject": "蒸汽火車賞楓列車",
+    "category": "event",
+    "location_name": "阿里山林業鐵路（楓度翩翩賞楓列車）",
+    "county": "嘉義縣",
+    "lat": 23.51,
+    "lng": 120.804,
+    "status": "ongoing",
+    "date_start": "",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "百年蒸汽火車12月開進楓紅，限量500名已秒殺，林鐵處提醒網路上的讓票訊息是詐騙。",
+    "lens": "70–200mm（火車壓縮楓林）、24–70mm（車站環境）· 腳架",
+    "tips": "沒搶到票可以在沿線安全處拍蒸汽煙霧；不要買網路讓票。",
+    "appeal": 4,
+    "appeal_reason": "蒸汽火車加楓紅，畫面少見",
+    "articles": [
+      {
+        "title": "訊息專區-最新消息-楓紅啟程！阿里山季節限定賞楓列車11月17日開放訂票",
+        "source": "林業保育署全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nN3puYUhQM3RiQzM5RDdaOWI3RXdqLTJSUUQ2OGRDX0xMWVpOLS1lNDFyMVFYblRXTmJlbm85b2NIYWtZTFo4alozS2h3WV9Hamw3T0pn?oc=5"
+      },
+      {
+        "title": "百年蒸汽火車穿越阿里山楓紅祕境！12月限定5梯次 11／17開搶- 瘋台灣",
+        "source": "觸mii",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSWQ1RUNyazRudTB2RWVXUndXY1pjQkJtOE5JbHRmaUNLMHVLM3RuMy1ha3J6MFBFaTdFb2NLOFEzOUtHRl9zMEliXzVUQ3VxTW9yMUM3ZmdROTk5Y3lWSFpBY0hNT0pWbGwwSA?oc=5"
+      },
+      {
+        "title": "阿里山年度盛事「賞楓列車」12月登場！ 開放訂票時間、費用一次看- 生活",
+        "source": "華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jXzNtVHJWdHVBRVZ5MFNNYjBLRzc4OUIzdlFSVlBiSEVzMVlDRExnZzlCYjU2VHpDVGpKRXV2Vy1QeXVGTGQ4b2Z3RlVycmJLOVVITGdmbDJ6bUFFSHVZZWtuOEt2bHl1cU1KcQ?oc=5"
+      },
+      {
+        "title": "阿里山林鐵賞楓列車12月啟動11/17開放訂票| 生活",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzTVNmUTZ5UVJPanRMdk80VjdMUmU2SFlZOW44b2pXTW5MWURkZ0dLMEhSbHc5SnJHV2x2RWJWQUhSX0paUFJjYjBkSzBTMDNOUTVYd2JnZlhhNEwzNnln?oc=5"
+      },
+      {
+        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBub2RsYkE0MllNcWFkakgtelZHTm4xX2xYRE5acVNaNGk5WUo4RTJqQXBlVExmQkZvdnZWNmlISjNJX2FyQ1RpSjdNeTBRMVR5?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNeko3Y09iaWd6ZnNuZXYtcGdPWW11SFptY09ELWtoM1dYYUYwVVZVTG5FaU5TUk1nRk1OdGRPcHpQX0dDOHFybVo0ODJpZGt1RENSRVl6T1c2eUlTbDlPS1VvQkw1SVFVUzItWHZ6eFdsQ0NQZGZUeDYzMF8ybXFSUTBBa1A4MEk0ZnctSmcwUWJCT1NlbXBwTkxYS2JiV3gtRzRTWGxqVzgxclRxZGtLR0x4MUh2MkpvSTlfTFdQU2ZFNHZRUVNHN1VsLWZlSm1Ja1pOOWotclF0a2NHR2piMjk4clNSbTlGNnM3QWNLbWpORjNPSDFxZ1lRY3ZKQUlmQnJDV1Q4cHIxNmhGTVFGbnp3bk9QNWpQSGM1LTctTlNfU3hpMnBVR3J6Z0Z2X0hpT1ItcWN5dGw1YXZtR0hJdWhMVXNfZFBTOWFkZjc5VmtpeC1IUkNWcndoRnNOVnZyTkw1WlMtUVFfWDh5S09GYVRGOXIweVFhYmZSX2tCVGYzWlNFY0VKTnBTdDJsUQ?oc=5"
+      },
+      {
+        "title": "阿里山林鐵「楓度翩翩」賞楓列車將啟動 (圖)",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSlBBX2JDVUNVZGRDNVRERWJRN1V1cnZ4UXplSzhhVHlBQzI0aGhIcWlCSUMtY1NqVGFPQkM0cjFKLXBDMUVTT2dIWVM3VEVfN0I4dzJaZTZJSXB6ajNZa1JHTEFFTXJ2X3pWeWE1SGRIcVZ4cm5Fdnd2dDJFaDhXdGFGbGlpT19OWmhvWmtDdHVuemZHSlgtcVhybkE5ell2aldUUG5PYkJUU0o4azRqVWtLTFFDeFFrRGRJa2Z5dnNOQWNvS09qVWJSVXNMcVVZenpkdmptbUVNMGlId3NLbHdHMjZwRkZkNEo0UXRZbFg5d3V3NE1FcjhkTXZJZWtyVEoxbmZxRW1jVTdFRXpuQnFvU0xjSE54cS11cDZkUmtEQVE?oc=5"
+      },
+      {
+        "title": "阿里山年度盛事「賞楓列車」12月登場！ 開放訂票時間、費用一次看 | 華視新聞",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFl5TXo1M2xGSjAwQk5ZTlo5T0M5Z3lSWGhnYi0xTmNIQUZaS0Y0Qy1MM0JLa0xKZEF1c0Vvc0diaGw5MktYUWFnd3ZXX0RrZG9sak5KcTZJejk1dlpLcG12ZGx3Sng5dFp6UlZUd2xjT1NOMm5CZWJZb0s0dUZybjBOcURmdw?oc=5"
+      },
+      {
+        "title": "阿里山林鐵賞楓列車12月啟動 11/17開放訂票|藝文臺灣",
+        "source": "僑新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzRUNITmozOWgtUzhEdExhUXdFeEQ3ZDE0UjcxUnBmVjhnb0RucTUyQXc0eEwwRko5ZmdxVkdxbG1yX2RMTTYxXzB1cw?oc=5"
+      },
+      {
+        "title": "錯過等明年！阿里山賞楓列車11/17開放搶票，限量500名額、遊程內容一次看",
+        "source": "食尚玩家",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EbjhtNGhaY1p6cUFPcW5BN081RkV6M05SRkc0eGpPMm5HZW5ya2VQU2NZeTBEUFowSEpRV04ySjgyT1FmWE90UExpYjhIYm95Ulk0MTRVZw?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
+        "source": "旅遊經",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XbU5BSHRKa2hsUk1CU3dlYU4tdlhZZ1ZJd25DUy1aUFFOejhybUtwLWYzaFZLb0h0MlRPTEw5QmN4aS1xeFBMZDRMTEhXVThjaE5KTzhYaXlKRUU4VEdZeHBhSTRmVDNlTU1ZZmFoSDBYaV9R?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車 11/17開放訂票 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42WUR1OFJGdU8ySEZfZEROVDFOLW9KNUhiNmlkcWRRZm1fXzJuYjMxOEJmNW40ZjRaS3UxRkxiQWhKTW9oZkpuWTdlUkkyeHJZZTNUSkdR?oc=5"
+      },
+      {
+        "title": "廣角鏡／阿里山賞楓蒸汽列車 17日網路開搶",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yaTZ5T3FDZTJ2TldkZW9xTFN5V0xPU25VMjduQkgwRmhxQzQyRmFYSVR0SVh5a3Yzem13OVRaaWU1M0JfeV9jdzVkZ1dscUN6VDJVNGd30gFWQVVfeXFMTjJpNnlPcUNlMnZOV2Rlb3FMU3lXTE9TblUyN25CSDBGaHFDNDJGYVhJVHRJWHlrdjN6bXc5VFppZTUzQl95X2N3NWRnV2xxQ3pUMlU0Z3c?oc=5"
+      },
+      {
+        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOblZhLXdWcFJJT0ZOUFNEekh5OE04OTllM0ZOVzJJV3MwMmluSVYzMzhCS0VaQW5wU1JaZHEwQXlyWVowRGRwUi1hZ09xUzBMNHZhMXVwcDBzQ19NeEVSZGJxZkdVTHpkM29KQTZUeUVIN25nbFNCOERHcm0?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車11/17開賣 「限量5梯次」票價、行程亮點全攻略",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSVFCOTdZU0hIWHIyczh4WjFzdjlwY3NzVWxhWVIxWFY0MnhsT0daT3lIZzl3c2kxVXM1U2ZkRG45NTBiZWxsQzQtWkFra0VwTVpOUURMRFVPcG1RVWltNzh6aVRuRV8wT3hGcFNEb3B1V29OYXZaR1RyZEY5TGlYVU1UUXd0RVFfNnRqT1ViSm02R2NCNDFTOHlGM1pNWHRkbzhoTnZxcUtoNkgwYi1zOFRqUTl2ci0tMFlXZVpySEJxdnhhT0JmU0FGaFBLV3MxRFNMRk9oYU11eUh1dVNSc2xwb2Q2N2dpcVpwY1BwSHd1VkJyRVluOGlpV1NCYUhHTWRBUjRLZkxjdkNvcnQzRG5Nd0YyUVZtRy1RT1RJb3JCT1JYdEM5X2plekZlYmxDeHRvdHFuaTJUTEJIMmEtcU1YV1NsdTAzZmE4YlBrOUJxUl9wNTQ3Wm9FbjZnM1c3NlVrSlRtSQ?oc=5"
+      },
+      {
+        "title": "季節限定！阿里山賞楓列車11/17開放訂票",
+        "source": "客新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ON0FNczdnNVdzWG1fVGNja1lxNGNEMk82Q1E3RGg2dGlpMV9CU3hZMVFYMUFrZXk4SjYtNXdZdWxNWWs2NnBnMFBaZ2RQRlp5?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車 11/17開放訂票",
+        "source": "青年日報",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84T0xfMjQxMUtNcW1iamJWWVN4WXcxbTdoMlFQdTBtdWtPMUVDRml5c2JCZUhpeVU1UUJXWXJmbkNQTlh3WXI1WDJGaEluWFY4MEJWR1ZyQXVCTUpzdDNpMG9STktFZFNYQ0Fta213?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
+        "source": "udn 女子漾",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jam0wN3pDUVJnQ1hXZHB4Q21pQUtPRHlLTzdsWU5QY1BaQjE1U0ZZM0l3Q3cwS1l1Zzh1d1E1UEp4Q3pUVmEwTGZrRU1mUTJwYU1jeDBVelIydlpn0gFiQVVfeXFMUEJFVkxWWGJMdF9uVFZmbWFkcTA4QVhPYlMyR1dXZTJEaUl0VEE3dXZCSExyQkhpSTVTMUFLTmstYWVvcWRHdlUteS1JSXpFSnUxRWxNdlc1dzJ4OEpOTHFhOEE?oc=5"
+      },
+      {
+        "title": "阿里山林鐵賞楓列車12月啟動 「楓度翩翩」11/17開放訂票|藝文臺灣",
+        "source": "僑新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTVoxX0dxcHpsRlM5MVV4S253MWI4QWN5VGdLZEdCdzNnTGFMcDdyZUlPclktMFpVTDZINmpPR1FKMVpQUng5M1Bjdw?oc=5"
+      },
+      {
+        "title": "阿里山林鐵賞楓列車12月啟動　11/17開放訂票",
+        "source": "經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQem1oUEFYNkRkOXpyNnJsQi1VSEZ3VG1NMi1MQm5JdGNuQUFvN3hNRER6eENEdWVoZEtNZGR0UHZUaldjb1JzMWpDOTNSdHlEN0ZSOGJ0TnZudnZWY3JJRmZPdTkyVXhVMEtMam9QbWk5YWFCc1FHWEpaQVRERGR3SdIBX0FVX3lxTE5mWE1MbHE1TGlWNzMyLUlPSE5kRV9oTVFyZWhqa3VQbDZPemxMNTQtMFJZMVpRbGJsWUo0TG5DM1d2dFF2SmRHUDR0N1FOaVFxMFVrSUc5ZXNONXhxN3lN?oc=5"
+      },
+      {
+        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBub2RsYkE0MllNcWFkakgtelZHTm4xX2xYRE5acVNaNGk5WUo4RTJqQXBlVExmQkZvdnZWNmlISjNJX2FyQ1RpSjdNeTBRMVR50gFWQVVfeXFMUGpxTU9SNjZXY2R6eTRrOG5CSjRCbWJlMW9hQmpXa2M5VzRsanFpZEIxYm0tRHA5Vk1iekxkTEV5UHZkbWp1QmJSeEgxWkhKc1ZFNmczUVE?oc=5"
+      },
+      {
+        "title": "阿里山賞楓蒸汽列車 17日網路開搶",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DRDRNb2wwWHkzVEE4S3R0RVRhcE5UOW1oTm12MWpIQ2xrcTUxZW1DVzVpSHgzbE5Ea0xTRTRlXzJzZEc0N04weWw1Z0FOQW1Q0gFWQVVfeXFMTjJpNnlPcUNlMnZOV2Rlb3FMU3lXTE9TblUyN25CSDBGaHFDNDJGYVhJVHRJWHlrdjN6bXc5VFppZTUzQl95X2N3NWRnV2xxQ3pUMlU0Z3c?oc=5"
+      },
+      {
+        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TT2NiekRxRURWVDFIR2FvVDNHRWNJMzkxTVVlRWxMM21UR3E4NWVIaVBDU3FqWTZCQUE2R0haeTZYcE1TNjNONUhiMlVXNkdMRHBXenh1VHZVMTZqS0ZyU0U0SThSV05xdVpqWk04ejJ0dW9hV2pV?oc=5"
+      },
+      {
+        "title": "阿里山季節限定賞楓列車 11月17日開放訂票",
+        "source": "大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUmdFMlhDbXV2dUF5ZmJpMVVEY0huaWZYWUk3OXJ0cDlEX3laNlRtWS1PTGRtbDFrM3BvY0FQSnRlTFZ2NGIyQ2REX1l2dG1vN3BTQi1IS0NlZXB3cEMxMdIBZkFVX3lxTE0ydlNTdFhIbjIxd194NHZYdTNoRUN1dDR3ckNtcDJrWUc4cTVJR3JzQm1ISXpJM25XSW9xN0REeVBNTE91cGFkOHhhTFRuQURrd05FX0puaHRzWHdJaUkyTjh4YW9kZw?oc=5"
+      },
+      {
+        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV3l0ZFVWZjlJUEppcUxpeDBrYVFjMGtaMmRPRGRnRjFCWVpoNVRjOTh1RDlhcF9TRE51dE5CcVpPaXZXS1EtMlVlZG9qSDJiQkVVell5Vlh6MVp0T2JvbzFfdHphZ0NmSkpOUy05WjN2YU9uWHIzQUpZa2huM3Fqb3hPMA?oc=5"
+      },
+      {
+        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUnFWWWVzYkNnWVlaUVBzUmVQdHBfNC0tQmtyRXBVOUdlNzJYYnpPNkQ1NjdrWTAxWlk0Y1FZM2p1QVdUWFlwempKRGtlOFIxT2ExV0dLUXhuODNWX3d6Q3luamlKRmpkSzBZa3lnX1Q4d1ptN0gwMlhB?oc=5"
+      },
+      {
+        "title": "楓紅啟程！阿里山季節限定賞楓列車11/17開放訂票",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ydC1saXFtSDlmaFYtYkFxUk53UjgxSHRvUjNCLV9ybFpVb2lidXZCbHVKeXBhVFd2N1dNYk9EVk83dzRJdUFkUnM5ZTQzcVBkZzBvSW9jNmVFTlJIV25PM2FaUC3SAWpBVV95cUxQZFFqQXdKejNsZ25ycy1kdEtqZFFSZHY0TGpCLTZLcGpweVphUm0xbmRCZEE3OU5fc19CUEtQbU0yMUJwWE1rTXF0dktDRm1TSmJrMDFrWmFGc0h5a1VKUW0zWW1xS3EzRmFR?oc=5"
+      },
+      {
+        "title": "阿里山賞楓限定！「楓度翩翩」蒸汽主題列車11/17預約開跑- 旅遊新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2FISEVhQU16UVJkWUhGNm9YS2hNQ25rc1hIOEZIdFJfWHVQa2tOcGEyVUtZaElycUlXZ2VpRkdSMWRRVkkxa3JEcXZkd3gyR1llaVhib0xHQnN4eVpnZ2tqQWxRVW9pUXg3MVFrUERheTJVaFd0WDBGZ2drXzJuWVpSeWlJYUo2WGJSYw?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車11月17日開搶！百年蒸汽火車穿越楓紅山林，12月限定5梯次還有攝影達人帶路追雲海",
+        "source": "WalkerLand 窩客島",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTTlUQlpyZk9sSUh5VEhnRUNtRm1EX0J1Z1pMN2RIV1JUbHZvSnZ1TEhSVVZyZ0JtNk1LTHVaVTFUd2V6WEVDeU0xQzdVSWNHLWpnQ01zaVVUZW5HdUE?oc=5"
+      },
+      {
+        "title": "錯過等明年！阿里山賞楓列車11／17開放搶票，限量500名額、遊程內容一次看",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNbC1Oa0UxR0tCR0MzQmR0SWhrYlpzd3l5RUlKczVvUUhfOGpiVmF2MWdSN0xabE1MMmhRM2ZJWllPdXRUWHBpOUxhMnloODRkZnJlVjdkMDM5Q1FFY1gzZ240ZUx5LXZLSzdYeXc3cDBnbjJOUG9JdEd2U1Q3NHJWRlhOMU4xdVdJaG5yX3dtS3RtSUZNLWhCOEtSVlU0V3BES1hHQy1JS3RUeVBoamozMnozQjlCR29fa0RUMVlmWGQ4M294VGlKOUhmU0lJa1NHUXp5U0hsU19Eak45eUZxNlZfay1EWEZ0ejNyeGhVR0I5aEtxRlZrVmVPcVQxcjZKcjlJU0kxSUNOWUFPbkI1Q0VvUXpuSnQtZ2dzU1FoSnVOd2J0TnFwZTFHZ3hmWnVlcWh6a291MGtQR1Rhb3EzdkxfTFBmZFNWbG1BbHg5Y1hXR3c4UEZBRWRxcWtCX1AxUGotRFlWUTFWV0lKZGZ0TlNUbUFrQWU2LVhzOHFxcW9KZw?oc=5"
+      },
+      {
+        "title": "百年蒸汽火車開進楓紅！阿里山賞楓專列限量500名　訂票時間曝",
+        "source": "三立新聞網SETN.com",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ydVdHTGJsMU94NGlvTW8wMG9ocmdpM3ZEb1V5cm1XQmprOU1tR2t1bGRHZVIwUnlreUlwb2tVbG1kUllLbDJPNtIBTEFVX3lxTE1BV3JhYjNILWgwWFdqQ2YzaWU2dHM3c3JPdXptM3VIU2tUdk9janNxaktoSzZxNTJBU0EzZTFFN0VpcVhGQlNIQVlkMmM?oc=5"
+      },
+      {
+        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanE2Q04tWU9EZFN5c3dxMS1NUjJ0Q3hpMlBPOEpQaTl5bTg1ZDNiZ0R3blJwV0o3aS1KWm5QSDN3THc5VlJxV0J1bWlMNEhQVDd4MTJBc1kyNjRXQXZNWnNoS0FuV2NtbHNybnJtZTg0dlJ3b1dITHNRWWdRMkhTdGw0WXM?oc=5"
+      },
+      {
+        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了| 旅遊飲食",
+        "source": "太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLQkJPZU5sQkNIWVEwcVhDRk9QcUtyWERwZm5qS25MWlJTZDE2WEtpZU10dmU2cVVzWFpBNWExQ2d3aEdnLUM3SUhVWGE4ZE91MTZSVkI3S2J0ZlFR?oc=5"
+      },
+      {
+        "title": "阿里山林鐵沼平線、神木線10月24日下午1時起恢復營運；本線及祝山線10月25日恢復營運",
+        "source": "林業保育署 阿里山林業鐵路及文化資產管理處",
+        "link": "https://recreation.forest.gov.tw/News/News?id=20261024003"
+      },
+      {
+        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dVVqSnJKekFDLXd6LUJmZmlHUGN5MXdiTGc5clM3NjFhbFdlZlFCZGtULVQwamtMQUZ3Vk5uT05HUFBITEpndl8wd1lndnlEZVhHbTh3?oc=5"
+      },
+      {
+        "title": "Vogue去哪玩｜坐進百年檜木車廂看楓紅！2026阿里山「楓度翩翩」蒸汽火車11/17開搶，限定5梯次票價、行程亮點一次看",
+        "source": "Vogue Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE13MXpJWWpnLW83dFp4bkVNMER3ZVBBUUxKZEpnSTd4V2JGc1ZocmhHZUpINTN6cWhqX1A2SjM3TGVLN2tEY0JVeWljdnI2NEs1SUhUQUFEYXVoY0NWRU1pUXdmNm9IV1RPblk0bWV4YjY5Xy1kVU1jdzJPNXVwcE50bGNiVEh2amtBZWYxc0RiamVURm9NOUZDd2NZUzZuWGxvdDVMMDZWNVBzekxYV3dnLWRzRFU?oc=5"
+      },
+      {
+        "title": "阿里山賞楓季登場百年蒸汽火車必搭！沼平公園、小笠原山、祝山車站5大景點收藏高山最美秋景",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMizARBVV95cUxNZGdzRmVwM2FKTzZHdHI2amZfN2ZIM0dndmtNZTB5U08xYS1qcnZGQks1QVl6clBnVHRPODhROGtaVmRVU2RjZVM1VmZtejRBbllZSGl3bGxha2JlVWlGTGRxUzdQVkU5OHVzbC1GaFZqWk1ZMkFJVnJFMTkxOTNIOVFZS1FlOW1mZ2ZYa2VpckpzRXJWVmROUlBjajI1cl8zQlVWem8za0lDbEtUOThhN2hDZnc2bmZTY3JvZlVQMi1ibUtneUpBUDgyTm9VNWYzNnpKa3dreVRqdnRFUVJxQThWRzFCQWZvYS1fandiWGhxY201eGk1UkI5UXVvUUJDb2l3R01QVVlGRFRnc0NWYnVlMGhIX1JlZ1V6ZHFVYzFnZERYY3ROdWJYZGdYRGtIMmY4UU9aZGtUR0NPMk9sQk9xZlc1YmxvVFdZbXZxYjJrNUlhcFpCUXhMRHlKbGxfZ0xOd3lIblRSeGU2Mm9jR1dWSDhXTkJhb1pYNlUzeHNnX2hMQWE2SFE0T2xROUp4NGx5X0ZTZm5DNlFrXy1DYTgwYjNBeUk5X3EyUE9FREZOR3dQT1kyMEpvVFZsTm9TYzBGbXgtQnduYnFqLXhqQ20xMVdMZDNnajRFcWYyTWZNcVZ4U2lGdjdTUldYV2JvOXlqbEIyejFtemFRT0dFd0VQNTJRMXFMZEtPcmZDNG1mT3BMdHdwMVBtR0N4RnJZWEVibHVYZnBvQ2hRSjBFOUxRdzJGVmFmMXdfS0JyeTEwNjA0TVRkTW9LOV8?oc=5"
+      },
+      {
+        "title": "限量500名！阿里山「楓度翩翩」蒸汽火車今開搶 坐檜木車廂看楓紅",
+        "source": "知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhYktFc2NJWmF3UlU3VHdzVUdlRndZRTRnTmUxemgzeW5OZmNpUjc5MWw2SjdLTHktUjJEcV9xNklWbUU5d011a2ZIeWEzMzQ5UlJ2QmlPOHJucDJpRUoyekhKTXVycWZuWC1lT1hESQ?oc=5"
+      },
+      {
+        "title": "錯過等明年！　阿里山賞楓列車11/17開放搶票",
+        "source": "鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZWDJncGd5Yjh3S2tCeWg1WGZNcWVmeEkzU2ZDb3JtV3Q0UnBKV1hyRzFMc3FOcVhIQnBGNmRVdDNOUUlENE1qWHhvWlU3OXRBR0wzWGJqY0dnU21ZcnfSAV5BVV95cUxQWVgyZ3BneWI4d0trQnloNVhmTXFlZnhJM1NmQ29ybVd0NFJwSldYckcxTHNxTnFYSEJwRjZkVXQzTlFJRDRNalh4b1pVNzl0QUdMM1hiamNHZ1NtWXJ3?oc=5"
+      },
+      {
+        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了 | 太報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBmSUdoeUJVbkp1YjZfNGdNNm45Z3E3eEgyUVlMLUZUTTloclVrd3ppeFlYV2Z0ZW5LRlRGbUJMU1VoZVcwUWRjSjU5WGc4ZWtqM3hHOVVWUHRraTVFTk9VV0NKSFMwLXRKQmZWY0U5TW1MU0g2VmYtcnNJdVV0Wk5xdTAtdw?oc=5"
+      },
+      {
+        "title": "阿里山季節限定「楓度翩翩」主題列車開放訂票！搭百年蒸汽火車賞楓、達人領路捕捉雲海",
+        "source": "微笑台灣",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4NDk5NlRoLWpBODduMFZlZTJDU0RhVUJTMHVnTzItQXV3Y25VdF9NbVJnWk0xT2FfTTJlbEtTY2s2ODVaTF83cVFFbGl6Q0NkbEdoaw?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車11/17開搶！「楓度翩翩」主題列車12月限時5梯次，行程有哪些？時間、票價、訂票整理",
+        "source": "今周刊",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSE5rWkFncmZ3dlBBRDZtOFpvQUtRaGhnMzRrNUN0Q3l1eDc0WEhOUmZHemFzbGRKNWtjbUxKMmZjQlRXNEZPMk9GeDVpSG1pdy1zR21YMGtiaDZmN0RaUmRFVHVpeE9PczN6MUN3aTBaS04zU1IwLTFzWi1rTzVPZg?oc=5"
+      },
+      {
+        "title": "2026 阿里山賞楓列車 11/17 上午 10 點開搶！「楓度翩翩」訂票連結、5 梯次時間與票價攻略",
+        "source": "蘋果仁",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qX2N5c0swcW8zc3owVVVlTHhSaFUxZkpoRkhmZzB6TldYenlOa04yWUlvUXJFWk1ENENwZXlrN3lMSXE5Z0dQZGZ2b1A?oc=5"
+      },
+      {
+        "title": "討論牆 | 秋天小旅行去阿里山！限定賞楓列車11/17開搶",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcTZad3VLZXlmUUxPWEtsQTktV3ppYnVHcG02azNLZVh3Ny1MX01pVWtWdl9Td3B0VFZjZER1V3NmUV83V0NERWl5SmpvOTJac0llUFVvdnZfTHpDRXRENnhUV2o?oc=5"
+      },
+      {
+        "title": "討論牆 | 錯過等明年！ 阿里山賞楓列車11/17開放搶票",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrcWNvM3hQQmRfVjc3bTJYTkxnUkVZeEpMLUhPVEV2YjBmbnNHZUZEYjM3ZkNUMEltMm9DZURqUHV0aUNkT0drUHZEZXVsWVZTbjBHa0NjZXZfUGZ6aDhZUFllTmY?oc=5"
+      },
+      {
+        "title": "討論牆 | 阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZVgyck9FNFlGTW9vZ2ZMc2RaOGdQVURhOEttaEFEY3U2WHdvNElQNGk4NFRpT19vYlFOUGsyOWxzaDRnZU50cDNpc0dRNzE4d2R6VE4xcWhHSXZQblBRWThkTUk?oc=5"
+      },
+      {
+        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了 | 太報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFpXWW90SHR5RmJCekJoVGhzcXRCbHhJR2tfOXg1ZDNORU90X0Npd3FHYXNtX2NYbkJZM2tqWWkzb25DQW5tWllqUlkyNEREMWlpYTFsVVpiTWNNQ1FQbExBNkN6ZFFveTZWbm42bENKT3hsUFZfLW9oamVqb2F5M3ZMeVU?oc=5"
+      },
+      {
+        "title": "錯過等明年！　阿里山賞楓列車11/17開放搶票",
+        "source": "鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUWNMM3Bjc3Q0WHhScEdBMUotUVN5Z2c3R3cxMGNrbERUdlp2NTM5Sk1NOUVNdUtKa2o4TVpNbEpPSlpzOVdMN0lUd0UyQTJBODBYdE9VRzXSAV5BVV95cUxQWVgyZ3BneWI4d0trQnloNVhmTXFlZnhJM1NmQ29ybVd0NFJwSldYckcxTHNxTnFYSEJwRjZkVXQzTlFJRDRNalh4b1pVNzl0QUdMM1hiamNHZ1NtWXJ3?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車 11/24 上午 10 點再開搶！12/8 第二梯次訂票連結、票價與付款攻略",
+        "source": "蘋果仁",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NQ280SUJxTkEwS2JGNzcxb2kwNFFPWi1DeExMc2J0TzJ6eU90UHN4THN2NERIVmlHaXFsV0JtMWc5dHZnRndxdlp2Sng?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車 12/1 上午 10 點再開搶！12/15 第三梯次訂票連結、票價整理",
+        "source": "蘋果仁",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NX3Bfb2VUNWtLQy1qMUcwNkFuUS15Q2Q4cmhrRkNvQVMxa2pQOEJENE9rT2xleFQ1all1M2g3RU5oWDdjMjE4TGFEVHg?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車秒殺爆紅 林鐵急喊「讓票訊息是詐騙」",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zWGhzLWlYdExOaDFIRDMyNkpGMVFCZF9KdzU4cVRkamFQREFvdjRsUnBPRDRKRkxMQXMwSG95bjJpaHdlc3gxWER6UDZZb3V5WThWZmFVVDhjaWVfVFpSbzRBREp5dkl50gFuQVVfeXFMUFhrMktaRWNYcTQzamVBSHdPUW9Kd2ZaVHJRNy05SHkzVy1NX0p5cUtCQ2N5eV9pWTRKaGxiTzdKN3VUcElicUg3UFozMERMZEdXVWVPMGx3WFRrLURVRXBxOTdEWG5Tdno3SlFMZHc?oc=5"
+      },
+      {
+        "title": "楓紅季節限定！ 阿里山林鐵「百年蒸汽火車」12月開行",
+        "source": "新唐人亞太電視台",
+        "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQNV9Ib2hxZklJU25JMmg5SHgtVmZsYnZnVlZ1MFZET1FjOEo1dGtkQThyWjQtcm9hNmJ0Z0xJZHFadXdKeDNkTkxzT1ZqUnJWQVhfcERQd1phWE55R3VaSGhibDVZaFhaOVhvbGxUR3MyNlZkc290NVpJb01rMTBzZVdtQk9aYUg4dzgxa2JoWUFuZkFOenRDcHNaWWJXakdQYlBLNE1wajRWWXVRTE1FNjNPa0U3c0RieUVIQ0w2WklHQTJlSVdiVVZrZHEyMHlUQzNxY3VhNF9JTmItYTZQcmVFYllfVTlkR3h6aU96Tm1pdnkxb0tXQi1VQkM3N2FxM0dGY1ZJNF9qYjNIcTVrajNYVVQ4ZGRoZzFWY0NPbGluN2RIcXgwa0pfQndDTG9scDlDRHRHb2V3NGZHNmRQZkpPVWpXOFpnenNFQ1AteXFKb2tBdS1qMnNUNnBqWHoyVElVUUZxY29ERUw4TER5NGpnbFREQVhNeXRiUGhSYmI?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車秒殺爆紅 林鐵急喊「讓票訊息是詐騙」",
+        "source": "CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xdG1OUEIzT0pNcnlmNUJpUmE3TkEtVEo4VnY3c01OWk9MUGRSZU9RaG9uZm16V1lHaFRXbWZiamJXSVpoWGRWRUc4bFZNZ1h4czd1X1Qtc3o?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車暴紅 林鐵急喊：網「讓票訊息」是詐騙！",
+        "source": "華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53RUdoa2hsM1lrSlJpdDIyaUthNzhwTHJXX1Fscll6R3hYS2lXcndsX3BmQURDTHRneTRRVEtVamx2dU85V185RFFIVjQzNk5ESGJHa1V2dlF6R1lWTGNUMFdfVVM1aURNU3BxZnRXdlA?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車暴紅 林鐵急喊：網「讓票訊息」是詐騙！",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2JnTnR6cFcybXp2LXZCZzdGZ3NEd0tES05TUmpfbnl2ZDAyS1VnMEtjTGg3U3hKTVZpS1BKLURKNmxnVk5TY1dTWkFGNW8xdHk0c3hHbGtWOFBJWUVMaGNPYUN1TktmbjFnTkp3dWo0VFIxNmVOV1p4QTB5NFl4QTkxM1gyenc?oc=5"
+      },
+      {
+        "title": "網售賞楓列車名額恐有詐 林鐵處呼籲轉售讓票要當心｜#鏡新聞",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOZTBybHM4VzAyTHcyNEx6VVBDYWgtMm5Td29wLWg0bTduZ25reVR2QVI3TnUxNEFWZS1KNnNmYlFlb0VVVTNaNTVSWEo3c0ZFTGhuSFRSQWcwZVdUMmVTM29aMTlmMHNYQWZnN3oyTDhGVkxiQUVMRktKZGI2OUN6QVM3TTBxejlkNTNhRm1PdVU4Y09sdHpaSVZsWlA4WDVwUUdYOU5xUzFiU3czSmtGMUJGUmd0bmdOY2NxYUptV1htRVRFWlhKWk9KanhvRzQ3VzhudlJKZkRBbFBld1E1bi1YWnpabGhnWHA4N045WmFnQjlrMXNWOFFLYWp2eDhwY1pwTmJ6cC1wbkxkVXVaaDFnNm4tLVMtZHBtQXVRZG96REVWRUtBMVFnbm1kaTlzMXJFWWtXdWtrOFlUY2t2OGhhQ0FpcTFnRzF6NU1kRGJlYzVkaElORDVWckdVaURlUEpESEhKUlM2RGhTdVV4U2JlYVAxX0JHdVZ5S2ZHOS1jZ2hSTHZMRVQ5UE1Mdw?oc=5"
+      },
+      {
+        "title": "網售賞楓列車名額恐有詐 林鐵處呼籲轉售讓票要當心",
+        "source": "鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xS2xnYlhNSUhWeGx4S1FqV09hN2c4YzlxVDE4NWxJdEt6WXAyR3ZyUjgtdE13X1FPdTBZNEZGX2haUjVIVV9pSXVNcWR4OUtqdUdKOUJwVHQ?oc=5"
+      },
+      {
+        "title": "阿里山賞楓列車一票難求！社群平台出現讓票貼文 林鐵處示警：詐騙陷阱",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQQTBObWdTN2VGdFdTSU9IT3RZcllESmpNQk1xeXQ3bDI0ZUc3aUZPX05aM1AtTTVfM3BITmpPdXNXOHFEQ2IydER2SGFxVTVaQUpTOXJXbXFoZm1hNEhHV2poUTBFbkQwNFE5T01PUHpoMWRyMTZMLXJVWXhSb2VLSmR4REJmVm51dHBtQjR1ZmdwSkVoRVpMdDdTcFliYm5nRlRvTVJvNTQtcmVLMnBUMFlOOVA4Nmc1U0pYamhScm9MZC1JcjVsME9QbDFKWGRyb0RyQmlIcVVBMmdFM05xR254VDVmZExmcmpvallNN1BBWmtUanMtcFkyRWJMalExX1NoOXpIanoxMTIwcXJVZWJ3M2VVR2dwUlZvLTQwYXBWNnBDX2liTkswemFHNVRqV1NBQWlJRW9ISVQ2NXNFUEpfbVdMMWp2emo4RjN3QjlpajBxRmxBSEpISGg1SVdFc3NpVUw4X0M5SEVxVE4tMWJ5SE03RXFGRUxyMnFwZktCd0hSMF9WU3lvM3FudjRJLVpIT0J6RmFHZm4tQjZPMmNpTXUtZFpSSEl6N1E0UUdDcFRh?oc=5"
+      },
+      {
+        "title": "影音／阿里山秒殺賞楓列車網上有票讓？ 林鐵處揭詐騙新招",
+        "source": "TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jX1lsNHZYM2VDYkVNbllMWks3NDBQWVYwOTEtS3hEaG4ydmNmTm04Y1puZjBSX254QmxOclNKR0YtTFhlT2xqSVd4YnFfWnM?oc=5"
+      }
+    ],
+    "id": "fa8b6f33",
+    "first_seen": "2026-11-02",
+    "last_seen": "2026-12-10",
+    "region": "南部",
     "score_parts": {
       "appeal": 4,
       "timing": 4,
@@ -3625,12 +4076,12 @@
     "date_start": "2026-12-03",
     "date_end": "",
     "est_end": "2026-12-20",
-    "est_basis": "12/3 公園處稱賞菊正當時，菊展通常到12月中下旬",
-    "summary": "士林官邸菊展正盛，八角亭新換花藝，中式庭園也有新造景。",
-    "lens": "100mm微距（菊花細節）、24–70mm（庭園造景）",
-    "tips": "有攝影比賽，總獎金3萬元；陰天的柔光適合拍花型細節。",
+    "est_basis": "12/3賞菊正當時、八角亭新花替換，菊展通常12月中下旬結束",
+    "summary": "士林官邸菊展正好看，八角亭換上新花，中式庭園也有新造景。",
+    "lens": "24–70mm（造景）、100mm微距（菊花細節）",
+    "tips": "陰天光線柔和，適合拍花藝；也有攝影比賽可以參加。",
     "appeal": 3,
-    "appeal_reason": "精緻菊藝，但題材常見",
+    "appeal_reason": "精緻花藝造景",
     "articles": [
       {
         "title": "菊展火熱籌備中 綠雕大師作品向亨利.馬諦斯致敬",
@@ -3748,15 +4199,15 @@
     "lat": 23.9,
     "lng": 120.37,
     "status": "peak",
-    "date_start": "2026-12-05",
+    "date_start": "2026-12-06",
     "date_end": "",
     "est_end": "2026-12-20",
-    "est_basis": "12/5 正值賞花期，蕎麥花期約2-3週",
-    "summary": "二林蕎麥花正開，雪白花田配手打蕎麥麵活動。",
-    "lens": "16–35mm（白色花田）、100mm微距（小花細節）· CPL",
-    "tips": "白花容易過曝，要稍微減曝光；斜光比較能拍出花田的層次。",
+    "est_basis": "12/6賞花活動，蕎麥花期約2-3週",
+    "summary": "二林蕎麥花海配合手打蕎麥麵活動，白色花田正在開。",
+    "lens": "16–35mm（白色花海）、70–200mm · CPL",
+    "tips": "多雲天光線柔和，白花比較不會過曝；可以拍低角度，以天空當背景。",
     "appeal": 3,
-    "appeal_reason": "雪白花田很清新",
+    "appeal_reason": "少見的白色蕎麥花田",
     "articles": [
       {
         "title": "（有影片）／白色蕎麥花海成冬季亮點 二林蕎麥產業朝觀光加工發展",
@@ -3817,235 +4268,49 @@
     "score": 4
   },
   {
-    "subject": "楓紅",
-    "category": "foliage",
-    "location_name": "奧萬大國家森林遊樂區",
-    "county": "南投縣",
-    "lat": 23.95,
-    "lng": 121.175,
-    "status": "starting",
+    "subject": "鐵道花海（火車穿越粉色花田）",
+    "category": "flower",
+    "location_name": "嘉義民雄浪漫鐵道花海",
+    "county": "嘉義縣",
+    "lat": 23.553,
+    "lng": 120.435,
+    "status": "ongoing",
     "date_start": "2026-12-04",
     "date_end": "",
-    "est_end": "2027-01-05",
-    "est_basis": "12/4 楓紅約4成，約2週後滿紅，再維持1-2週",
-    "summary": "奧萬大楓紅約4成，搭配森林楓聖誕活動，接下來會越來越紅。",
-    "lens": "70–200mm（楓葉特寫）、16–35mm（楓林步道）· 腳架 · CPL",
-    "tips": "楓紅還在轉色，紅綠交錯也很適合入鏡；陰天散射光最適合拍林下楓紅。",
+    "est_end": "2026-12-31",
+    "est_basis": "12/4報導花況正好，花期約3-4週",
+    "summary": "火車從粉色花田旁駛過，是有鐵道元素的花海場景。",
+    "lens": "70–200mm（火車加花田壓縮）、24–70mm · 快門1/1000以上",
+    "tips": "先查好列車時刻再卡位；不要靠近軌道。",
     "appeal": 4,
-    "appeal_reason": "全台知名楓紅森林",
+    "appeal_reason": "火車穿過花海，畫面動感",
     "articles": [
       {
-        "title": "週末呼吸芬多精！走進奧萬大國家森林遊樂區，享受賞楓自然之旅",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0VXM0N2FaOFA1RjdaY0diSlFqajl3R3oySnFvbHBHRVVTTVBXc1V2WjRFSTVTMlMzY2xVVjFtd2c2S0J2ZWxXQktDSHZJdkF1VEVLR3JSQ2Vnd2lD?oc=5"
-      },
-      {
-        "title": "今年聖誕不追雪！奧萬大賞楓迎佳節森林療癒與竹編巨獸陪過節- 瘋台灣",
-        "source": "觸mii",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WkdjRC1tVUVpSTdyV1JPTXJyNEFoYmhaNnlVN0ZtbmFQdFNtN2VXaTZyc25Tak1RNWUtY2p4N0w0TE5ROGwxZlIteDNYbDE2Qk1iTlVwY2ZXbVlwby1RVE8zWmNCSnhLM1RNXw?oc=5"
-      },
-      {
-        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
-        "source": "旅遊經",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VcjQzYTViZll2ekNpV0xWYl8yWU5oNl9pV1k5WTBibndoZm9iSzF6X1BnQ181d2p2NDNnYzU3c1dMb21pTWNWd1dFMVJoUm9VekNYclBLR2VDQ1hRWmJybWY0eUZtT3hDQlpxdFg4QjgtZWxz?oc=5"
-      },
-      {
-        "title": "討論牆| 奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tTTBDejUwVkx4RzQ1Qy16Zm5hYzVmMHF2dmxpNldQa1VUa1liWXZwNHh5T0ZnQnZNQjRvNzZIV0VwQVlvU0VlMXQ2aU5jUEZwMFZHYkRCdG5MMS1ldVVpLXNZV2s?oc=5"
-      },
-      {
-        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！ - 旅遊經- 旅遊新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUhrM2RXVUxnSWlSYWNqZlowaWZCN2tJR1NGbzN6UGVyN3RYM2pVN1ZUZm9QeFYzTnBRZmVmODR5em90TGw3OXlqNGZPaVMyNk05Zm5FME40cXFWVGZEODZ5NExjRDVpLXFIQVdxemlsZnBLWmdxZ2ZZdmFFQjlubUE5S0tRWU9NaWhMYXVvNEI?oc=5"
-      },
-      {
-        "title": "奧萬大楓紅約4成，欣賞不一樣的聖誕「紅」 森林楓聖誕，感受有手感且療癒的耶誕佳節！",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Nd0h5MEpXWnFReHdJdTZFd2Vld2gxTE1sUzFYZkpGWEJaQXF3a1Fib0ZaRmZ0VDRZX3JEdlJnbkQzMTFOVE1hWXNMWW5qM2dycWc?oc=5"
-      }
-    ],
-    "id": "00f98a3f",
-    "first_seen": "2026-11-17",
-    "last_seen": "2026-12-10",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 4,
-      "buzz": 4
-    },
-    "score_value": 4.0,
-    "score": 4
-  },
-  {
-    "subject": "波斯菊花海",
-    "category": "flower",
-    "location_name": "嘉義花海生活節",
-    "county": "嘉義市",
-    "lat": 23.47,
-    "lng": 120.42,
-    "status": "peak",
-    "date_start": "2026-12-05",
-    "date_end": "",
-    "est_end": "2026-12-25",
-    "est_basis": "12/5-6 活動時花海盛開，波斯菊盛花期約3週",
-    "summary": "28公頃粉色波斯菊與金黃花浪，花海生活節12/5-6已辦完，花田仍可欣賞。",
-    "lens": "70–200mm（花海壓縮）、16–35mm（低角度花田）· CPL",
-    "tips": "傍晚逆光讓波斯菊花瓣透光；低角度貼近花叢可以拍出前景散景。",
-    "appeal": 3,
-    "appeal_reason": "大面積花海，但題材常見",
-    "articles": [
-      {
-        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延！",
+        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫！",
         "source": "ShareLife 台灣旅行趣",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2ZC1uQjE0T3dvendWQzJvN0RhdEhjazEwM0hqRGNwUE5ya09sbllOcjdxZEtjeDRsMDg4YkJNMFlHSXdXSmhXeXlqZmh1SDE2bEdBMG13cGE2cTJSSTA4?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOWpWaERZSWRvUHRCLUFBMjU3WE8tdmNZV3JIS3hQYVduSmFXaFZvZEw0d2pzRjVRT1U5MUdsUHk4Q0U5VUJIbjMzSW1RSk1acUpyZjhsSFdvQUlJdmFv?oc=5"
       },
       {
-        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延",
+        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫",
         "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lQWJabWxVd1RNSHlyclZXem9nVEJDWVhMUE02bUZ6NTlEWlNGUzZuUXEtbVlaSkhGcmVtcU9WSDl6WWxDUkMyV0hWTE5JSWV6LThZMUF1c1RmTVF2?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UUkIzZnZ4dXFuQ29xR1B2aGJOODZoVWxiYzFUZEFQeGVfcllEM1lKWHFfbXRwdFR5U09hRE9IQVRITWdreF9xQzNCeks5QXh0ZmdZUU8waW5rODZm?oc=5"
       },
       {
-        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lQWJabWxVd1RNSHlyclZXem9nVEJDWVhMUE02bUZ6NTlEWlNGUzZuUXEtbVlaSkhGcmVtcU9WSDl6WWxDUkMyV0hWTE5JSWV6LThZMUF1c1RmTVF2?oc=5"
-      },
-      {
-        "title": "【2026嘉義花海生活節】20公頃超美波斯菊！黃阿瑪的後宮生活聯名",
-        "source": "吃貨瑪莉",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE13SElTcWtMV0RDc3plMElmdjgtbkV2dFl6Y3NPNGlQNDJHdEdKRDA4SG5uMWU5OE5aYjJfNg?oc=5"
-      },
-      {
-        "title": "千人擠爆太保花海！「米米」萌翻有機田　親子合力拔蘿蔔",
-        "source": "ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xMTZJSkpWZ01hSmx6bjNwVVhDdWhXZ2FEWFpXYkxFTEo5UjZFUmJXc1VqOHlHU08wLXdvYWRwQUdiY1ItS0M1ekxtYXBMaDR0bWRzRWFiZFNRU0hhZkHSAUtBVV95cUxOZGU4SkxKajJiVjdLSGFHOFJwbzJkQTZUYnpocDJJMVpuNTMweWh6Z2tteklqa3V5ejdtM183Qm1LNjRuTmpRXzI1LTQ?oc=5"
-      },
-      {
-        "title": "嘉市花海生活節本周末登場！萌貓黃阿瑪魅力席捲28公頃花田",
-        "source": "三星傳媒",
-        "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNVzd2QWV6VThyQ2xBUlJDV3lWMXc1b1ctUjhDRV9TdGExVVJWOFZya1AwQ01vWlhHWnE1SENsd2xKT1pCRXY2UVhtS3JiV3M2VHNGaEVfdXFicm9oLWwtQXVUaVJXcFdTQm5fRk15WUZVeW9uelUwZzRkZjVFcF9pSk95OXNfMk1qeVpFMTV4ZUNvd2libWR1Z0JWNTJMZ09iZDFETnBJcjdzV3ZNNnNRblRHRmpjZUxhWmRqLVlIajQ0bGRMdGFEdDNBNW9XMkZsRmJCWHFybE14aXA4UlhNbWxsWXEzemZyS2VIMlhIZ3dyZzVsUnhHUnRKQ0RlbW1heUJLQUlQejdnaGgwZUpaS1Q1SWlVMnRZeVJpdDk1Y2JXaFZsSkZuQnpXYXNvUE01SGY0MjllbzZ1S0lBdTRtVzJVcWxTRUdSYWdTYXBId0tZNzNGcl93MTc3dExqTmlUdEN1REZLY3JfZ0E5SXYyM25Yd2FkLVJkTlZhOHpsRk5sOEpINW01SXBSemtES3dadVh3VFJYbXZzMGgzRHc?oc=5"
-      },
-      {
-        "title": "黃阿瑪萌貓席捲28公頃花田 嘉義花海生活節周末登場",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Z0cxdl93Wnh5MEp3dkRuMUllN05HeWkzT0lMejFRblBSVFZIVnhBMzRTSDQ5V2dXb0h1OXlPZG51djlsS291Z0Jkb2xUeDRs0gFWQVVfeXFMTmxYMTRWQ1dXZk0tUlRnRUdubHZYaTh5YXZZMmhpTUhIUk1TQWc1M2IxNlBqb20tS1ZJdlF2S3Rha1FHLTZYTkxadG5xRnpYSjYtbmhDRUE?oc=5"
-      },
-      {
-        "title": "28公頃花田超壯觀 嘉義花海生活節週末亮相",
-        "source": "焦點時報",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXV3FqeklORGRkY2Nha1E5T1NIRU5HYkQ2WF9tcmpER2R5YXV0TW9WX3Fzd1F0bWlJYUlZZ2Y5dkNhQ1YxTE9SV011Z2tLaXFMNEM2Mlh6bw?oc=5"
-      },
-      {
-        "title": "貓奴周末衝嘉義！「黃阿瑪」現身28公頃花海 12／5浪漫登場",
-        "source": "中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZnY3LU5zck5Ud1UxamM0SDJFWW10X2dtX2lVVFRiWjhxZ0twZnFoeXM3ZGZEUVdJWURjaGpFZkM0S1FWYWQzSGtOQnNHTXFzTWpZZUtVOWVReXc3b0Q5TUp4bkN0RE56ZVd0R013?oc=5"
-      },
-      {
-        "title": "嘉義市花海生活節週末登場 萌貓黃阿瑪魅力席捲28公頃花田",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQV2ZITnVKLVpRRDdYR2VXR3M0ZmVqVU9jcXBKMWRxRmFKV0xZMk9BX0hSSUI5dFZHYTNPM1k5eVF3M1NacVM5dFUzdjZ0NHUyajhFdlZKWnZpM0tmMDYzNTFWVGgxM3RNbmJnTWZBMkRVbEMwWUlDbk9ENHJjc195N0QwOVZDMEJMVENzZEVWcG1UQlNWZmhNVHFyRmFiaEVWVmIyYlVOTVpCYTFFRVVfaWs0dGlHcWFMTXVZbjFhOWxSbVV2aHljS1NGR21pMTdRT0F3WW5nS3VJeHhTSy14SGtmSmhtdndIdE1XR2tCa3F2dFcyUVBuV0wycENWemlGc0NXZXJRTU1YcXliZ2JZTklCVDczUDBiZmdsZ2V2bHVrUFlEUVF3RVlYWG5BTUV0elZKUXlqc1JuNmF2MEh2R3RrZFJkMVY5Q3dmOW5aOURnbzFhX081SHdvLTJnZGF0UXZRd2huV3NQQ1dDS0JrN3FHLUZXbjRJeGQxT0xrZEVfa1k?oc=5"
-      },
-      {
-        "title": "嘉義市花海生活節週末登場萌貓黃阿瑪魅力席捲28公頃花田- 股市爆料同學會",
-        "source": "CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RUzRBaVpxN0tKWE5yQkIxX0xSRkpEV2NKRjk4MVZPUnJqNFhRbC1yZUV2R2xybFpVOW1rb3hMUUp6SUlTaUw2U29pR3FsV21MdHdfRUFhelo?oc=5"
-      },
-      {
-        "title": "產地直送旅宿餐桌 嘉義市花海節展現農遊新魅力",
-        "source": "觀傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ibGYxLWdaaXU4d0tkNjlNWGxVeS1QeGdLT1FkUnNkVGhGdlhxOV94cWZxMUIzTU9vV2pHMzluREVpcHZYZTBpN0ZZWWRDOFF2UVBuM05JSQ?oc=5"
-      },
-      {
-        "title": "聯名黃阿瑪的後宮生活萌翻花田！嘉義花海生活節十二月登場",
-        "source": "信吉衛視+",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oS2gwR2I4b05CRUxXa2xjcl9NSmVKMi1QbG5VbnpqTkZRV0ozajJqbXFGZHlaLXN4U0VpVDNwWWtnVlFyN01rY1Vjb1dWU1Bs?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節12月登場！黃阿瑪萌貓助陣 邀民眾漫遊28公頃花田體驗農村",
-        "source": "焦點時報",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jcjNVT2IyMk40b05NY0lzYUJuYjl5M3d2dldMQ25EV3RwSDZhNkVXcklOUUlubndoUnU0RDF3Q3VjWEZwRW9yZG1fdnZlWlh0TEtFT1JRTQ?oc=5"
-      },
-      {
-        "title": "嘉義市花海生活節啟動 12月5日、6日盛會",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54c1dCNTlvNkV6ZTc0NjZVeV94NVBTUWRqNzhRLWFmMmc3MF9fWjlVZkR2U0UwWXJrSU4yLS1ZZ2kwR0J3RmdTbzFJLUlmNnZLdFE?oc=5"
-      },
-      {
-        "title": "嘉義市長黃敏惠推動農村再生成果豐碩，花海節黃阿瑪萌力助陣！",
-        "source": "環球日報社",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LSHRpV2JMUVNacjRnamd4TlZDM1QwRU40ZGtneV83S1hQR25nOFltSGFGTTN1WFNrS2R1d0YyUUhkWFM3RmR5RElzOUh5bWphak1oQm9qWHc0dkRlczhJTW9BLWprVGxReWdQRlJYMDRzLWM?oc=5"
-      },
-      {
-        "title": "黃阿瑪現身嘉義花海！黃敏惠合體萌貓 28公頃花田12/5登場 - 墨新聞-MORE News",
-        "source": "墨新聞-MORE News",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiZXhWTW9pUHVoMk9zN29hb2dfeWg5eWMwelJ1dUdhb2pwcjczdzFOdEFuN1JpQVhPeVdZaVppRWRkZw?oc=5"
-      },
-      {
-        "title": "萌貓「黃阿瑪」助陣 嘉義花海生活節12/5登場",
-        "source": "新唐人亞太電視台",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1udElDT1hZdE9SSWh6eXN1TUVxcmhvbldhbFh5NW4xQ3BNeVRqRWRKTWJIbTFEZHBCX2d0WFFneEpVcEk1WUdUdFNleGZkMmxaLXQwTjl6bjNFdFBhNFVONzdocUw?oc=5"
-      },
-      {
-        "title": "萌貓「黃阿瑪」助陣 嘉義花海生活節12/5登場",
-        "source": "新唐人亞太電視台",
-        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNN3RCN2szcXhvbUFrRVo3SURjZzI2eUNpLTdkSEFBbk8zRTBQb1VVYkRoeTk3NjZEUS1HMkltR2Q1QmhfOU5kLWg5SUpUcEFiTXppX25aN1BhaDhsZ0o2Q0oySS0xT0pFR2JkZFNKSzNvYWVPNDJoV1BuUENBVUVDYlp3c0FEZjBnN2xqbmpKMC1uVDUyRjl4dVBzRFhrcjFhdU9ucGZid19nNnk3d3I3SGktSWFpOVo3WTdMZ2hkTkZjeDBaalZkWUVEbTVzQkVNb0VuR2E2NXFYdHBINlU2ZENaOUJRejhIWFprT2x4dC00MkM1aVRSVWJWMTRmTlFPLURuTlBVbEJvX29HN0pwNExmM2FHS0xMZzhGT1pGMlV6UEtneWpDX2VGUG00NnZKN2pUX2Mxb1BFT1FoV1NKRFNjcEtWM3NXckE?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節週末登場 「黃阿瑪」助陣",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeFpCc3hTc09rMkFRX1l2RktDOTZvNVlrNjB0NlRpZW9FMEVQRC01NEd6b0hnM0Nxb2RKNFFsdHRTbTJTR1FFMWs5TzJyR09BazZjNUg2UEl6NkVBQTljTi1UUVVrd2d3YW0zamF3czl4MThfeUdGeDZwUG1hak5ndTJGTDVGUDVBVUFpbGtBeHVnWDNsSEg2TzZrREY5OU1faVNRMXlEX0ZxWThsRW5IdklDVF9PYk1BTDNYUFZkUF9HdERkcmlRX1lSamRLcWxvc1l6RlhIeVY3Z1B4RnhMeUpabWhIVXdPVjdOZDRqd2VfMUdEdmRCcXp5amlWVk9mQlFvWHJJOEdPVDJaOFRhRGZWV1RyUQ?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節攜手人氣IP黃阿瑪湧人潮 台電設節電專區闖關送好禮",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CS1dCdUFDSTNZOUp6U2p0WXRSb2hjTVdtLXF1cDR6T2xnVnFLejZXOFpsSkZQc2xrRE53eDE5Z0xvWm1IY0xYdzJ2UWNXbDFM0gFWQVVfeXFMTncyWlhLMlQ2c0Z3SGpRaEZHaFM3Vm9fZEs5bjAzSkRzNlU4LTlmenJ1andaMHV6eXF1RTZ6Sk9PNGxpY3p6NFd6RlRoWWRDQl9XUWZDU0E?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節登場 台電趣味節電闖關人氣旺",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOGF5RkpDZ2lPRHJwbGJxazBlSUtJSFh2YjlIYjJKNlZrbG5hRjcyR05CMk1OTEs1Sm4tUWJnZVk2TUs2akxNSnF1SEZaaXFmcFhzdDVsQ0Y1QXA1TXNSV2hYZTbSAWpBVV95cUxQcGxvbERmbXJWNTVvMER5OFdjSlprT2RGNDFXR2JsdUpOSlZmeHZaNkJfWmR0X0ZYMUQtOWdRdXlMUU1UOUFNVFlNLVo3eEtRY0lKalhJWGR1eHpWNUdpbFFQUHJva2E3M2RR?oc=5"
-      },
-      {
-        "title": "賞花也翻牌 台電在嘉義花海生活節設三道節電關卡 - 墨新聞-MORE News",
-        "source": "墨新聞-MORE News",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5weFpDUEZBVXhwNmlEdC1XRVBHZFNUdno0VXRBRHI4VGlfMkhNa1ltb2tGT0U4YUZCbTR3Sk0wOEJOQQ?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節12/5、6登場 28公頃花田找黃阿瑪，節目與免費接駁一次看",
-        "source": "maygoddejia.com.tw",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTVJ4T2dTeUdxSEFHV2RUY21jMnFYcG14MGVSOUxCYUhzelNzajZDNzVwVUFzUGRwSTVxR0ZIbzJFTUlwX3A4UmRZcFBCTW5naGlSMkJid215MnAxakxlRGlwSEp0dw?oc=5"
-      },
-      {
-        "title": "嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
+        "title": "嘉義民雄浪漫鐵道花海！火車穿越粉色花田超浪漫！",
         "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNRUEtldG5hZnp0ZE9fakhlSXpJVDhERThDZDFna2lHeGNWTVJZVDRUMmd2aVhmdWp6MmVacnNZeGdqQmw4S3RGRXoxUERUU1E1OGMtYTBVdVR5a2pwak4xZFVrQVJwZlR0dU9CSmE3VTQwNWs5M3B6TXp2T1Z0N2xWdFVqSHJ4aU5qVQ?oc=5"
-      },
-      {
-        "title": "嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNRUEtldG5hZnp0ZE9fakhlSXpJVDhERThDZDFna2lHeGNWTVJZVDRUMmd2aVhmdWp6MmVacnNZeGdqQmw4S3RGRXoxUERUU1E1OGMtYTBVdVR5a2pwak4xZFVrQVJwZlR0dU9CSmE3VTQwNWs5M3B6TXp2T1Z0N2xWdFVqSHJ4aU5qVQ?oc=5"
-      },
-      {
-        "title": "討論牆 | 嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9US2tZajVQU3ZzNFUzckJJblFlU2tiNG5vV2tRRjV3LVYyZUZHQ1BIQUItcmpsWDhmMEw3M3pLUWVLRVhXRWhyOUFXMDV1Y2ljdDBuaEhBTERKQUNPbTRnWFVGTTc?oc=5"
-      },
-      {
-        "title": "嘉義花海生活節 台電趣味節電闖關人氣旺",
-        "source": "東森新聞",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkJkS2RtbXAwcEZTVlpyZEc4WWJ1eW5Ock80dThrUVRKMDd1QW56WFo5aVBqcXRyZkU0STQ4ZGI3SGVwWFpONGtNb2lQQlNGNk1aMQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS19Cay1xSHoyOWhSUnNDU1NNcUIwbW1kbFo0dWlHMU11alZaY1lTSy1BWkdhTkJhaTY5SFVNQjQ5Wi1wd1BMTGM2dElpeURhYzM5LXpWQmhYNzNkRjc1QUhJTE9wLWcwQlVHUVh4SGI4RldqT3dnZEtLUG1udmotRDJfTU5PZWtVc1FmYw?oc=5"
       }
     ],
-    "id": "b747d3c4",
-    "first_seen": "2026-11-05",
+    "id": "606f760f",
+    "first_seen": "2026-12-01",
     "last_seen": "2026-12-10",
     "region": "南部",
     "score_parts": {
-      "appeal": 3,
-      "timing": 5,
-      "buzz": 5
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 3
     },
-    "score_value": 4.0,
+    "score_value": 3.9,
     "score": 4
   },
   {
@@ -4053,18 +4318,18 @@
     "category": "foliage",
     "location_name": "宜蘭三層坪",
     "county": "宜蘭縣",
-    "lat": 24.805,
-    "lng": 121.733,
+    "lat": 24.853,
+    "lng": 121.75,
     "status": "ongoing",
-    "date_start": "2026-12-03",
+    "date_start": "2026-12-08",
     "date_end": "",
-    "est_end": "2027-01-10",
-    "est_basis": "12月初開放散客，宜蘭落羽松通常到1月上旬轉紅",
-    "summary": "礁溪三層坪落羽松秘境開放預約，每天限500人、免費入園。",
-    "lens": "16–35mm（落羽松倒影）、24–70mm（水景構圖）· 腳架 · ND減光鏡",
-    "tips": "一定要先預約，每天限500人；清晨無風時水面倒影最完整。",
+    "est_end": "2027-01-15",
+    "est_basis": "12月初開放預約，宜蘭落羽松通常12月下旬至1月中轉紅",
+    "summary": "礁溪三層坪落羽松秘境開放預約，每天限500人，免費入園。",
+    "lens": "16–35mm（水景倒影）、70–200mm（局部紋理）· CPL · 腳架",
+    "tips": "要先預約；早上第一個時段人少，水面較平靜。",
     "appeal": 4,
-    "appeal_reason": "落羽松水景倒影很上相",
+    "appeal_reason": "落羽松水中林景觀",
     "articles": [
       {
         "title": "超美秘境重新開放預約！有宜蘭雲山水之稱的落羽松新景點",
@@ -4208,11 +4473,11 @@
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "2027台灣燈會在苗栗，13大特色燈區已曝光，包括迪士尼《動物方城市》和廣源光亭。",
-    "lens": "16–35mm（主燈全景）、24–70mm（燈區細節）· 腳架",
-    "tips": "藍調時刻拍主燈最有層次；開幕初期人潮多，平日晚上比較好拍。",
+    "summary": "2027台灣燈會在苗栗舉辦，已公布13個特色燈區，包括迪士尼《動物方城市》。",
+    "lens": "16–35mm（大型主燈）、24–70mm · 腳架",
+    "tips": "藍調時段拍主燈最有層次；燈會期間人潮多，平日夜晚比較好拍。",
     "appeal": 5,
-    "appeal_reason": "全國最大型的燈會",
+    "appeal_reason": "全國最大燈會",
     "articles": [
       {
         "title": "長春「鑽石之光」閃耀苗栗 科技與永續點亮台灣燈會",
@@ -4523,6 +4788,11 @@
         "title": "2027台灣燈會在苗栗｜廣源光亭 以水為根，以光為橋，連結產業與未來",
         "source": "苗栗縣政府全球資訊網",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Qjh3bDVlZEpjRGpyU193czhNZnZ4cEZhUHJuRG5INklwcVc3ejIzZ0tOUGIxaENWRDVWQkxLV2pObEFPN1plbVpWeGV2ek1reF8xUTExZnZzcXRKazc2YW1TQ1JmbGhWc2dvSg?oc=5"
+      },
+      {
+        "title": "「2027台灣燈會」在苗栗 13特色燈區亮相 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Z2xEcXdLLVFFbGNITHZKdkNSdWp4aGRveU1SZUJrQ0gtQzZKYkJ2SWtqUnJTd2lqNnFMUDFFREdDcVBRUFBENi1nWjh1N0czUVRsY1VR?oc=5"
       }
     ],
     "id": "7d76f29e",
@@ -4538,52 +4808,6 @@
     "score": 4
   },
   {
-    "subject": "落羽松、櫸木轉色",
-    "category": "foliage",
-    "location_name": "信義商圈",
-    "county": "臺北市",
-    "lat": 25.036,
-    "lng": 121.566,
-    "status": "peak",
-    "date_start": "2026-12-06",
-    "date_end": "",
-    "est_end": "2026-12-31",
-    "est_basis": "12/6 落羽松與櫸木轉色，平地約維持3週",
-    "summary": "信義商圈的落羽松和櫸木轉色，和聖誕歲末氛圍交織成城市秋冬街景。",
-    "lens": "24–70mm（街景）、70–200mm（樹冠與建築壓縮）",
-    "tips": "傍晚聖誕燈點亮時，可以同時拍到秋色和燈飾。",
-    "appeal": 3,
-    "appeal_reason": "城市秋色街景",
-    "articles": [
-      {
-        "title": "信義商圈迎冬日美景 落羽松與櫸木交織浪漫氛圍",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43bnQ4d01rQUhDZGdmbzVDQ3hMYVpwVWpVVXg5STBaV1cwQ1pROEZJVFJXbmFIUVBHNkRUaHpEcHpWMTFrbDk1ZlZ3RV9VcDJmREE?oc=5"
-      },
-      {
-        "title": "信義商圈落羽松轉紅 公園處邀民眾歲末林蔭漫步",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yTHdrQm5BSGp2M2sxV0Zvb3Q3WDh6OUphNXhtYUhocmk0Tmd4VGtPakFtOGtWajdYZFY2Z21KQ0c1eEdVYWJmN3BoWS01NXU1aXc?oc=5"
-      },
-      {
-        "title": "信義商圈更多林蔭了!!聖誕與歲末最佳漫步景點",
-        "source": "臺北市政府全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUFh6eDNuNjJJYzhqMC1lc0Z2a0diRDBSdDRMWXdEWDQyTXhjVVFfby1CSjRzZ2VsRjdXWlRqNTdkS1E1MFdkMFdqdXd1UHlqQl9YVjhBTXB0TmRoc3hrSzh1c3JaVThLSUs4QnJkWjl1Ql9jTE1lcHNZTUpweW9DX3RnWjk?oc=5"
-      }
-    ],
-    "id": "cffbbde7",
-    "first_seen": "2026-12-07",
-    "last_seen": "2026-12-10",
-    "region": "北部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 5,
-      "buzz": 3
-    },
-    "score_value": 3.8,
-    "score": 4
-  },
-  {
     "subject": "紅豆景觀花田",
     "category": "flower",
     "location_name": "2026大寮紅豆花田季",
@@ -4593,11 +4817,11 @@
     "status": "peak",
     "date_start": "2026-12-12",
     "date_end": "2026-12-13",
-    "est_end": "2026-12-20",
-    "est_basis": "12/7 花海已滿開，景觀花期約2週",
-    "summary": "高雄今年第一個花季登場，大寮景觀花海已經滿開，12/12-13辦花田季。",
-    "lens": "16–35mm（花田全景）、70–200mm（花海壓縮）· CPL",
-    "tips": "活動當天人多，建議早上提早到；順光拍色彩最飽和。",
+    "est_end": "2026-12-25",
+    "est_basis": "12/7報導花海滿開，景觀花田約維持2-3週",
+    "summary": "高雄首發花季，大寮景觀花海已經滿開，花田季在12/12-13舉辦。",
+    "lens": "16–35mm（花田全景）、70–200mm",
+    "tips": "平日去比較好拍；傍晚側光拍花色。",
     "appeal": 3,
     "appeal_reason": "農村景觀花田",
     "articles": [
@@ -4634,18 +4858,18 @@
     "category": "foliage",
     "location_name": "三灣水漾落羽松秘境",
     "county": "苗栗縣",
-    "lat": 24.646,
-    "lng": 120.95,
+    "lat": 24.643,
+    "lng": 120.953,
     "status": "starting",
     "date_start": "2026-12-05",
     "date_end": "",
     "est_end": "2027-01-15",
-    "est_basis": "12/5 轉色倒數，低海拔落羽松通常在12月底到1月初轉紅",
-    "summary": "三灣16甲落羽松林開始轉色，免費參觀，攝影人已在討論最佳賞期。",
-    "lens": "16–35mm（林相與倒影）、70–200mm（樹冠色塊）· 腳架 · CPL",
-    "tips": "傍晚側逆光能讓橘紅樹冠發亮；有水面時選無風的清晨拍倒影。",
+    "est_basis": "12/5轉色倒數，低海拔落羽松通常12月底至1月初最紅",
+    "summary": "16甲落羽松林免費參觀，正在轉色，攝影達人分享了最佳賞期。",
+    "lens": "16–35mm（林相倒影）、70–200mm（樹列壓縮）· CPL",
+    "tips": "清晨無風時拍水面倒影；12月下旬再去顏色較完整。",
     "appeal": 4,
-    "appeal_reason": "大片落羽松林，轉紅時色彩壯觀",
+    "appeal_reason": "大面積落羽松林配水景",
     "articles": [
       {
         "title": "討論牆 | 苗栗。台三線上的浪漫美景三灣水漾落羽松秘境",
@@ -4855,6 +5079,42 @@
     "score": 4
   },
   {
+    "subject": "朱鸝",
+    "category": "bird",
+    "location_name": "花蓮鯉魚潭",
+    "county": "花蓮縣",
+    "lat": 23.928,
+    "lng": 121.506,
+    "status": "ongoing",
+    "date_start": "2026-12-07",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "鯉魚潭秋冬賞鳥有機會遇見珍貴的朱鸝，還有免費生態導覽。",
+    "lens": "500–600mm（朱鸝）· 1.4x增距鏡 · 單腳架",
+    "tips": "清晨鳥況最好；可以參加生態導覽了解鳥點。",
+    "appeal": 4,
+    "appeal_reason": "珍稀的紅色鳥種",
+    "articles": [
+      {
+        "title": "【觀光】花東縱谷鯉魚潭賞鳥遇見朱鸝~WOW不只看湖光山色！免費生態導覽、認識珍貴鳥類，秋冬走進自然教室，吃美食、騎單車、玩花蓮！",
+        "source": "正聲廣播電台",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1WRzVCWWJCa0xyWmkwTzdfajJkT3ROXzM0emhHRUhIZVg1QlZXTjdCSWtpb0M0UkJCUnF0dmJBZWpyY012?oc=5"
+      }
+    ],
+    "id": "52648f60",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
+    "region": "東部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 3.7,
+    "score": 4
+  },
+  {
     "subject": "跨年999秒煙火",
     "category": "event",
     "location_name": "義大世界",
@@ -5036,42 +5296,6 @@
     "score": 4
   },
   {
-    "subject": "礫岩峽谷、海線風車景觀",
-    "category": "landscape",
-    "location_name": "火炎山",
-    "county": "苗栗縣",
-    "lat": 24.355,
-    "lng": 120.731,
-    "status": "ongoing",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "山友實地回報，火炎山大峽谷礫岩地景壯觀，可以遠眺海線、鐵砧山和風車。",
-    "lens": "16–35mm（峽谷地景）、70–200mm（遠方風車與海岸線）· CPL",
-    "tips": "眺望海線的路段很曬，要做好防曬；側光才能拍出礫岩峽谷的立體感。",
-    "appeal": 4,
-    "appeal_reason": "台灣少見的惡地峽谷地景",
-    "articles": [
-      {
-        "title": "[遊記] 火炎山一日遊",
-        "source": "PTT Hiking",
-        "link": "https://www.ptt.cc/bbs/Hiking/M.1796022212.A.62E.html"
-      }
-    ],
-    "id": "5f45edc2",
-    "first_seen": "2026-11-30",
-    "last_seen": "2026-12-10",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.7,
-    "score": 4
-  },
-  {
     "subject": "摩天輪跨年煙火、柯南無人機秀",
     "category": "event",
     "location_name": "劍湖山世界",
@@ -5208,58 +5432,22 @@
     "score": 4
   },
   {
-    "subject": "冠羽畫眉",
-    "category": "bird",
-    "location_name": "阿里山國家森林遊樂區",
-    "county": "嘉義縣",
-    "lat": 23.511,
-    "lng": 120.805,
-    "status": "ongoing",
-    "date_start": "2026-12-07",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "阿里山冬季也能賞鳥，特有種冠羽畫眉經常出沒。",
-    "lens": "300–600mm（林鳥）· 增距鏡",
-    "tips": "冠羽畫眉常成群在灌叢活動，提高ISO換取快門；清晨最活躍。",
-    "appeal": 4,
-    "appeal_reason": "台灣特有種，造型討喜",
-    "articles": [
-      {
-        "title": "阿里山冬季也能賞鳥　冠羽畫眉出沒",
-        "source": "三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSEROTU52TFlCbHFydWRvbE4xMEZTd05WSHJfTkFOa2xWV3dsam9LcjZHcE1JaTUtUWwyZTV6ZkdUcll5azBv0gFLQVVfeXFMT19DOS01ZlI5dmQ0c1RjVjJ4M3Fqa05OQUxLRWt0VE1ZZVpJNEVHdzVKS0o4SWlpRjduMFJlaVV0MlpHRzVJdndxNnJj?oc=5"
-      }
-    ],
-    "id": "5c30a23d",
-    "first_seen": "2026-12-01",
-    "last_seen": "2026-12-10",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.7,
-    "score": 4
-  },
-  {
     "subject": "落羽松與台北101同框",
     "category": "foliage",
     "location_name": "台北松智公園",
     "county": "臺北市",
     "lat": 25.0365,
-    "lng": 121.5675,
+    "lng": 121.567,
     "status": "peak",
     "date_start": "2026-12-09",
     "date_end": "",
     "est_end": "2026-12-31",
-    "est_basis": "12/9 已呈橘紅色，平地落羽松橘紅期約2-3週",
-    "summary": "搭捷運就能到，松智公園的橘紅落羽松可以和101大樓同框入鏡。",
-    "lens": "16–35mm（落羽松仰拍101）、70–200mm（壓縮樹冠與大樓）· CPL",
-    "tips": "下午側光時橘紅最鮮明；藍調時刻101點燈後可以拍色溫對比。",
+    "est_basis": "12/9已橘紅，市區落羽松盛期約2-3週",
+    "summary": "松智公園落羽松轉成橘紅，可以跟台北101同框，搭捷運就能到。",
+    "lens": "16–35mm（仰拍落羽松加101）、24–70mm",
+    "tips": "傍晚藍調時段101亮燈，跟橘紅樹冠很搭；仰拍注意不要讓天空過曝。",
     "appeal": 3,
-    "appeal_reason": "城市地標配落羽松，構圖獨特",
+    "appeal_reason": "都市地標配季節色彩",
     "articles": [
       {
         "title": "捷運就能到！台北松智公園橘紅落羽松同框101大樓！",
@@ -5280,6 +5468,42 @@
       "appeal": 3,
       "timing": 5,
       "buzz": 2
+    },
+    "score_value": 3.7,
+    "score": 4
+  },
+  {
+    "subject": "落羽松與九重葛",
+    "category": "foliage",
+    "location_name": "中台禪寺",
+    "county": "南投縣",
+    "lat": 23.9893,
+    "lng": 120.9637,
+    "status": "ongoing",
+    "date_start": "2026-12-10",
+    "date_end": "",
+    "est_end": "2027-01-10",
+    "est_basis": "12/10報導落羽松轉色，埔里落羽松通常1月上旬落葉",
+    "summary": "中台禪寺落羽松和九重葛一起入鏡，紅色與桃紅色交錯，畫面莊嚴寧靜。",
+    "lens": "24–70mm（寺院建築加樹景）、70–200mm（局部色塊）",
+    "tips": "寺院境內要保持安靜、注意拍攝禮儀；上午順光拍建築與樹色。",
+    "appeal": 4,
+    "appeal_reason": "宗教建築配兩種季節色彩，畫面特殊",
+    "articles": [
+      {
+        "title": "討論牆 | 南投中台禪寺冬日美學！落羽松與九重葛交織肅謐美景！",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TYUU0TWNScy1kVDZmQnl5d21oQmJZMzN5aGdTSzJvZTJwRjd0eUluNUxHYmN0VjlVa1lYX3dTSGVoalFaS1VPbGtTSm1idnctN1A4ejlQdkZ4NDluSmJBZjE3RFY?oc=5"
+      }
+    ],
+    "id": "b1ecb078",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 4,
+      "buzz": 1
     },
     "score_value": 3.7,
     "score": 4
@@ -5452,18 +5676,18 @@
     "category": "foliage",
     "location_name": "月眉濕地落羽松大道",
     "county": "桃園市",
-    "lat": 24.866,
-    "lng": 121.26,
+    "lat": 24.879,
+    "lng": 121.27,
     "status": "ongoing",
-    "date_start": "",
+    "date_start": "2026-12-05",
     "date_end": "",
     "est_end": "2027-01-10",
-    "est_basis": "平地落羽松通常12月底到1月初轉紅後落葉",
-    "summary": "大溪月眉人工濕地有300多株、種了七年的落羽松森林，屬季節限定景觀。",
-    "lens": "16–35mm（林道）、70–200mm（色塊壓縮）· 腳架",
-    "tips": "濕地水面在無風清晨可以拍倒影；附近的山豬湖生態園區可以一起順遊。",
+    "est_basis": "12月初季節限定報導，平地落羽松轉紅通常延續到1月上旬",
+    "summary": "大溪月眉人工濕地有300多株七年生落羽松，冬季限定景色。",
+    "lens": "16–35mm（濕地倒影）、70–200mm",
+    "tips": "清晨無風時拍濕地倒影；可以跟山豬湖排在同一天。",
     "appeal": 3,
-    "appeal_reason": "成林的落羽松濕地",
+    "appeal_reason": "濕地落羽松林",
     "articles": [
       {
         "title": "2026 11 10 月眉濕地落羽松大道",
@@ -5528,18 +5752,18 @@
     "category": "foliage",
     "location_name": "新莊頭前運動公園",
     "county": "新北市",
-    "lat": 25.06,
-    "lng": 121.46,
-    "status": "starting",
+    "lat": 25.064,
+    "lng": 121.459,
+    "status": "ongoing",
     "date_start": "2026-12-04",
     "date_end": "",
     "est_end": "2027-01-10",
-    "est_basis": "12/4 報導秋意濃，平地落羽松約12月下旬滿紅、1月上旬掉葉",
-    "summary": "頭前公園落羽松開始換色，都市裡就能拍秋景。",
-    "lens": "24–70mm（林間步道）、70–200mm（樹冠壓縮）· CPL",
-    "tips": "傍晚斜射光讓紅褐色更暖；假日親子多，清晨拍比較乾淨。",
+    "est_basis": "12/4報導秋意濃，低海拔落羽松通常1月上旬落葉",
+    "summary": "頭前公園落羽松已有秋意，適合親子生態散步順便拍照。",
+    "lens": "24–70mm、70–200mm（樹冠層次）· CPL",
+    "tips": "下午側光拍樹冠色彩；水邊可拍倒影。",
     "appeal": 3,
-    "appeal_reason": "都市公園落羽松，好拍但常見",
+    "appeal_reason": "市區公園落羽松",
     "articles": [
       {
         "title": "新莊頭前運動公園3.5公頃！3層樓滑梯 深秋落羽松換添新裝",
@@ -5609,8 +5833,184 @@
     ],
     "id": "a3f2d7b8",
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-10",
     "region": "北部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 4,
+      "buzz": 5
+    },
+    "score_value": 3.6,
+    "score": 4
+  },
+  {
+    "subject": "落羽松聖誕樹",
+    "category": "event",
+    "location_name": "成美文化園",
+    "county": "彰化縣",
+    "lat": 24.0605,
+    "lng": 120.5662,
+    "status": "ongoing",
+    "date_start": "2026-12-04",
+    "date_end": "2026-12-31",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "8公尺高的落羽松聖誕樹展到12/31，園區的落羽松也正在轉色。",
+    "lens": "16–35mm（聖誕樹全景）、50mm（夜間人像）",
+    "tips": "黃昏到入夜之間拍，可兼顧天色與燈光；門票與交通請先查官方資訊。",
+    "appeal": 3,
+    "appeal_reason": "落羽松林配聖誕佈置",
+    "articles": [
+      {
+        "title": "感恩全台志工辛勞付出！成美文化園推150元優惠 邀您遊庭園賞落羽松、歡度聖誕",
+        "source": "三星傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95WWU0bTRsd1dlTm9XTURRRTNmdEtJM19tcWtOU0lrMnNQaGRHeXRhTERJYWdTRE1KNTUwUlduaFR0Tkk0NWVuemVfUVRuS1hNWnVzVFFsNV9vLUZGU0FINl9R?oc=5"
+      },
+      {
+        "title": "成美文化園推150元年末感恩優惠邀您漫遊庭園迎接聖誕與落羽松季",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOMjdzVFctOU1jS3JHdk5HR0hFTXljMlBIYmpWRG41VUhuVXdUb2w1ZXdMVmJQQ3VJa0dpaWx3bGxudFIzTDl4M2c3cnQwTndoNEtzQ2dSNkNjamxfY0hpWTAxU0FhckZpbnpmNFEtSVJ5X0ZrdHlnVUJzbllXbF9UbndsdmlLUVB4NUdKbkVxV193OENmcTRETG83ZjZmYUpldTNWMDNCX3hkS0NKSmk5dC1EVC1PR1U0N2d3QW5FLS0tbThiQnRqZGdfYjVOeGpPanIyRzFJU3lCOGRwVjJJTUhIMVBzSDlKcWFYZFF5LWdyX3dZbFJjQjVOZ2JBSFdzTjMwNDBQbVQ4cWVlWGd1VXBXYXRLWXk4dzlnbTNkMHpVMVE0M29BUHpIODJmSlNEN0ZfNi1mSG1YbDhxTHJYT1BvMFFVb3Ixa2VIRURmMEJ0QXBnS1FPdk1OTG5JSHAtLW5qSW1ZYjBGQTVTZC1OOEZoOC1nSGQxTnVyQ3FKblFJeVpfNUpRQmdGeEFpMXIwV200TDA1eFJnZzVnd3hIWldwd2g2QjQ?oc=5"
+      },
+      {
+        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxORzR6cU5LOHNuc2MtZVhxdTVnRC0wTE1mVDRIRkNsdWp3aW9IU3BLTDBveF9lY0pVMVg5Q05Yd09TZEd0dXdNdUo2R29zbmhEYmo0NUFZQTlDZXNKZC1GNlM4MHA5dXpvNGVudXg1UTdQUndWSFljeWhIUnFyRnphaEwtOTFidlhsbi02cGJMcWNHTXlVXzNlUXVyX21aTzBaLUxEZXk5MnBiYjg3UE9MekVGN085VGdBS0d6M1JZbVNFckZxeWl1LXNxeGZyUEJSdi1jX3Z6Snpaal9MMFQwdktHSkkxN1J0VHpSSXpqT3p2eFQ4WFktOTJTOTZwWEtfVUgybng0bmZiam5ZYktzeXRuX3hCeFpxM1VnckpxUG9na3JGMU9HOHdHNUVwYUgxX01GZ0NMd045UXM1emhkNzdlSDFOaVZXQjhDUkNla2dpeU5KOG84UGhRYTZxWXFFbmVnclNhd2wyQzlXU1ZsTFNaNXZJaHp5bEx2VW1sN0lBR2RWRGpnam9aa3ptdUI1ck51UV9sREZQaVNtZmJycmdDaGk5WGhPSUpiOGZsaDNiRi1BaE5UY0hB?oc=5"
+      },
+      {
+        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOcUVVUEhXNHJkRGlGUTFtckVDdlF0bjNhekZZSEItME9lZy1ZR1E2WjdhY0hZOXk2bXdFc0UweFNhZUNxNUVuNW85S1JaRmUxTnRORnJual8wX3d5ck5IUHZFQWdlMXVxZEQ2V2pLNzFkc05IYWtYeVRlamRHcElEbTlhTGZ6QkVlTmlCcEhxbkpZN19WdWhFSXhTemdsa3YwZ29oQWNfQzJ4a1RfcWJrQ2EtNTl2NUpBQ1FpckhOTll5QWdVSEVYOEdZQkpPSXkxSlhObVluM3ZRdy00S1RlQTZlZHh3SFRNTHpzSm5vamsyWmNhS2RZTElFY0lkOU1BYllXUlcxM25YVGNxeGFnZXJUV093dWVYb3VDVGpZU1R5bmw3QTdiY3ZaR0g5Sld2Wk5iN3BMa3I3SlZiWXppMVlXcXNWLTd1Y3FPbnFwZUxhWlNCYk9xQzhlUkdxLTh3ZEtqOHJGY0djTUNDSGloMlZLZHRWNWMtMDY1TnY4VE9xb1VjUXdITGUzNGp4Y2N2dl9iZjFZOWZtUVZNeFBjRjF3R0tIZ0M4aVJ6OXVmNDRTWmVMUE1ScjUtb2JBNFlSV1FzRFNiNFg3OWhOYXpObVJKQ0JLeG15ZjZTUWNtQnQ?oc=5"
+      },
+      {
+        "title": "志工朋友看過來！成美文化園祭年末感恩優惠",
+        "source": "Life 生活網",
+        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQellfVWRUVXc4UzRZeGFSNHFYUkJEZVoxYko1aHhORGFMNHJZcDdzWVdMbGhuaVhvSWJzVWF6ZXRzSGs3aXVYbFUzRnBPT3M1QmZ1eVlDWkdxSEtPUEd4NFVyYVZYOGgxSVg0ajY3YzBGOHdZSjVIci1yM2ZZeC14Y3FOOW54QkRnTEZ6MlNnSDhsN0NfS3JVQlFjNFFFNFVyelJpVkYzOWdpNlp1RlVtRFFCSFVGMVpETEVidVhTbEhSSkZyLXlmTzZpSTVhNHBaamdUc1hqZUpLR0Vqc3luMXFSalU4RHJOYW1lRXZ4QlZvNjRkVW1KcUM5MGd1VVJ3azRjSVNFN2Vqc0FYZmZ3SHBtVGozS1dqVXo0Z3JtajAyWGhnMUJCRVgyUjU?oc=5"
+      },
+      {
+        "title": "討論牆 | 感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV082T2ZEZ2g1ampHTldUaDhaTTFDX1NMUjVWbFEweVJtYU1MMkhNeTV2MEZIWDJob3IxZlZCOHJFZDJfNV9IaFdoQ1BCOHpQanF4UjRsanVoaEFURUJUWHdUZGc?oc=5"
+      },
+      {
+        "title": "忙了一整年換自己放假！成美文化園邀志工賞美景",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FcnNUdjJYMWE5TlRyajkyYUFUVURKaHZrQ2dGQWE5QUFONnhXSm9rYVNZMHJmQlNWcFJQNGJpaTR5SWg1SFROb0JLUk9kQU9Nenc?oc=5"
+      },
+      {
+        "title": "志工朋友看過來！成美文化園祭年末感恩優惠- 生活新聞",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1J6WjdGdWhJVjFrS21CZ2VJZlRVZUJCS0xzaFpMSVQ5QlQ3dWtXcHhlWWgtRGhUdGJVYWFESjd6anEzMThLbGtHc3NES081dDl3TW5BdjhQc0tBRzZfWFRwc1lmdGN4UmlMWVZfWGV4cW5YWW5jUE5LSlVZTTF5VGNyckptZjhaZXc?oc=5"
+      },
+      {
+        "title": "志工朋友看過來！成美文化園祭年末感恩優惠",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52MWpVY3VCZXNOeUpoQXk0MW1TUjE5aVpRMUdsV3NaaVJwMW41cTBGRV9aazJWRHE0b0M2N1dJTE5wSUpNMFhtMDY2cDdqZG1leEE?oc=5"
+      },
+      {
+        "title": "忙了一整年換自己放假！成美文化園邀志工賞美景",
+        "source": "觀傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wWUFJUzhzb1RCYno2RmhpTXA1OUVuVXpKdVVoU0tVaTBwYW5nejFkRUh3bVlIM2NhdDBrYUR0akFYbGVRQi1ibHREdmQyMVVGcFlnSWduUQ?oc=5"
+      },
+      {
+        "title": "彰化成美文化園迎聖誕！8公尺落羽松聖誕樹與弦樂浪漫登場",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sejZTZ3p2VG9wVFoyM0JLZVlJZHVkeDVSdWhfam1CUW4xa1ZjZDVSZjltSGpDc3lGWk1uWU5jM2I2cVRES3lwT3A2S2M2dGhXd1ZlZEpB?oc=5"
+      },
+      {
+        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTd09rWkpqa0tXZ1BMd20zcUFMLS1LOWZZMHNFd1JMYzBlblNJellmb0NRMTFUSmloWmNlQTJEUDZvM1RZeTExMERCYUdqVWt2b2c?oc=5"
+      },
+      {
+        "title": "成美文化園感謝全台志工 推150元優惠迎聖誕落羽松季",
+        "source": "中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xY3dnNHJGZEQwUk5wZmpVWkt3ZUozd1FKM09FWlFtU2hrUG1aLXhzWWp1bWgzbXZGYzVUT3BtVU5oTDl6MGJvWklmN3hfdlBKZlB2THVB?oc=5"
+      },
+      {
+        "title": "落羽松聖誕樹在彰化　淡水有泡泡雪花、外牆七彩燈光秀",
+        "source": "ETtoday旅遊雲",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NHJpZ3F5bTJncURBRzdjUVg4OGRGRmVlWVBQZG13RXd3bF83ZWJkMWQ4Nl9Lc0pYUFY5dVBzdFU1MU9YVG5YMGxjb1d6endXc0licTJDbFJqd9IBT0FVX3lxTE0xWUt1eE0wZjQ1YnhwUjNSdFFIOXlvUDZwN09Ick53TDVyMUtzT1RWSnNxc2ptTnI3Z2xYOEpPNjlqRzhQaHVJMEJwZXo3WkE?oc=5"
+      },
+      {
+        "title": "成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOOHRSalZXei1NRkRSS1VxSmpDMmp5QTBicGJfeEJmbzVnbW5ST0FsQ29oMEtfZkdETFU3Y0J2LVdxWTc1WlFMR3o3a09KWFVhMld5U09JRUdWa0ZQSVdwc0h6cmNkX19RWVJKdjRTbUdmcU4zdmhDZXFQRWhCWVdEVUFld0tTbkNGZU41UUR4TGowal9LWXlTanZ5UVRkUVVZazNMSVJMWWpGM2dmNHctRXAwLXU3X3dqa09KdlNkSVlMZmpuVzR5SHE4NHRnMmIzb3dMY0J3ejQwc2tycWFobmZua3ZxLXNXWEdHNWpheUxzczZ4OHRwZ2FkMjI3UTVUZHpCSmIyUjFBUE1LSUg2bHhnQmU5RDNWM3kwUlRCS19aVkZ6OFZ6MS1fSTU4Z21SZ0M1cy1ZaGowWHdBTktjZ1BIMWs2dDdZODBWdUdIT3VWcnZTM0NBUWFHTmQ2MFc5Z1JWT2lZMS0?oc=5"
+      },
+      {
+        "title": "討論牆 | 成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KaHR6R0luVGRmRDJKUzA1LUdSbG1YTTdScmQxUmFZV2JiLVFUaHZOM1pid3FHemdYNXVCSmFaLUoyTHcwSzFFYS1sNGI2a3l6Tld1WHJsVWRxaEs4dUtvMlUydUs?oc=5"
+      },
+      {
+        "title": "免費入園、門票半價！2026成美文化園「彰化最大10米落羽松聖誕樹」亮相對中「味、全、龍」任1字免票拍到飽",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02X0FORy1kYVJSYnNPMDEwRkpETTlBRGhmYXRYZ21QSVA1bGhNZjlNQjJsNWhjdDdsU3lKZk9wWk05c0kwUlR6TzZxamRGYU03R2lnTVNXTHZJZllK?oc=5"
+      },
+      {
+        "title": "免費入園、門票半價！2026成美文化園「彰化最大10米落羽松聖誕樹」亮相 對中「味、全、龍」任1字免票拍到飽",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vQWJsVTVKQ0JFWGJWTTBiTVpZVjAtaDVUeEZsQ1pXV1V4TTU2bjVrMVJVRFpzQ2paWkpldk1hMlhZTHdVQm1XUklfQVFLU2NX?oc=5"
+      },
+      {
+        "title": "成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZlIwOWpxS2pjdkdzU1FhSV9fSnBBdEpHVUw0S0RfUnNPaEVobGFyNjlOOTBLcEtBRk9OcnhyNTRZRDd0cWFWNkdhTy1pZDJQbWI1RVRnZnk1cVVic2htMlNLaFAzR2JsdjdvcHFqQXBtYnpIYXJjT1JSMmhLbUpvd3Y4enU0cUVPMlJIMTIyckRNNy1PMllsNzBtUHpFajFtb003SGlyU1R2UlI4WTg1M2daQTRTeVVnaGFSalpOTE5YSVA2Z0VSbU8wWUVycWRVcEdCaUNvX3lDN1ZGRlQ4X0lYMlRwWl9Ecm4wQ1RzT1IzVWdleU45M0pkWGQ0enhwUE1IQjc2cTdTRUVodUFBV0tVanRWTlJBelRSOW9jOG1ld3JDRXBLV2ZGMA?oc=5"
+      },
+      {
+        "title": "討論牆 | 成美文化園門票買一送一！春節限定最美「日系落羽松秘境」網美必拍。",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUGpIMnphcmpJTjBHSkFfVEhrM2RnZGFnaFZZZTJsWnFtcE1lRmV6MnBHTWdrSmJHY3E3X3FPOTF0Rm9GclAxUFlzN01RRDl2anNvMVNlVGgxTzYtWjJ1WW1xeXA?oc=5"
+      },
+      {
+        "title": "聖誕氣氛拉滿！成美文化園巨型聖誕樹、兔兔軍團萌翻天",
+        "source": "觀傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsajlBMWNHSnVTbWUxMzlyUEl2eFdNY2lHS1BRZGd5cVpsVExqRjVHTGFLckF0SmJGZ203MTZONWlsV1BiMmUwblU0TVpGc2h1emd5X2FSMA?oc=5"
+      },
+      {
+        "title": "成美文化園聖誕造景展至12月31日 8公尺落羽松樹、12月6日弦樂演出",
+        "source": "moonvoke.com",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUENwYnVudjdtc0JheGpQcWs0T1Ztcktudm4xTUxJd3JXVG5SYzN1X0VqSUFPc1JobTdOV1NQdTRzdjB2VmlXWVo1dFNoWjZLNXFobmlPNkdlZ0dNTmR3UUxCQUxRRjlBSHBUZ1hMRQ?oc=5"
+      },
+      {
+        "title": "成美文化園打造冬日打卡景點 感受浪漫聖誕氛圍 | 青年日報",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEZfeUp4aENBaEhQTTZCUTVBMGpYTjloMm5uMGMtVFRueWNJb1QtcVpjckxlbGwtdllJWkxoaUJMMHV2dDNkYTU3cmxjeUdibmZ5YmVnamdSczZBcV9FNUZwcWVTS2dpNE9yb3JTbFZQUXhKYlR3RWR0UVlody1QX0dJWQ?oc=5"
+      },
+      {
+        "title": "冬日打卡秘境！成美文化園聖誕造景浪漫登場",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQOGRidXNYaDVtcHFNQlpoNjRwVDVVa2RoZERPbDlncVlON01nXy1vOVVfS3FmUy1YNjlXVFFjS2w4SXBnSnlNc1lSLTJsaUMtM2hqUlB0d0MyYlhvZjhFRTFPUlVVLWJacDFDVDlzQl81QkcxX3kxY1hqWm1ZMjBGQTVES1B5b2dZRWxUTTVvOG9WanV1XzlPQzdxek9iYWp4OXdWSTJNcERjV2RRcEpxdEE3cEN4TEZKNHRyYUxQa09GZmZEaGE2X1ZZeEQzdFdrZ1Jnc2p2LURXTTQxMGJpalFKNk01UGd1bms4T3RJMGNqdFBjT2tGMkpMeVN5UnYtZ0xBZ1lmdWxuU0dyaEpIakFoU1ZQQWdpVFMxNzM3ZXJqTk1ta3d0MjZsdlBfNFV1Z2JRUEJiSEM?oc=5"
+      },
+      {
+        "title": "彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOQkNwUjdUR2JhVEVZMU4tb1hfbjdjSVFVQ1BKVTFyNE90alFidk1NcjlJbGRtN3RiYTJudm9obmFmM0ZwOFBQak9DUXBWd3hjNmlVM1ZrNzE4dWtnYTVnR2kxcUtEdUlBaFgyYk16emxNclFaM0dGa1dwR1VCTWY3ZWZMU2F6Y2NsNzNMYXRMUG1vX2RnRjlTQWVjT3YzaXhrWHVNaUVhcjRBRjZZNXFnRXU4SUR5cDRCWTlWUGxfd2xKVTdKaDNJdE5kZzdjQTNFZHBIYVU1Y0VVck10VGwtT2UxMnY2eU1fdzFBSGw0ZWpGYlV4YUNOTDNOd25LTzN0MHUzQlRiUXdkLWlTeVFscEhkck5OZGt3UEE4MzB1MmFydWlRWUdsZjJoeWNTX1RGeTlLNE02S3RGdFdIX3RaTzJoS3VqMnNTRUdOb2NGXzBWWXNqd1FBS1pjS0NlWTR4bFFmZ3VPV2l6emdnMUZaSm5uN3pLdw?oc=5"
+      },
+      {
+        "title": "成美文化園打造冬日打卡景點 感受浪漫聖誕氛圍",
+        "source": "青年日報",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yRWhEaEl6Z2QwcDdMVTg1d0NzWHdBaWdGYkJlNmtnVHlIdmNHVXFaNW91ckJ1UEZHOWhOVzg0cVdpNXVWT2ZGN2luX3l6NVFEQ0hVX1JCYXN6YTY5ZnhSdjdyckFhRlJ3OURlRVRB?oc=5"
+      },
+      {
+        "title": "成美文化園落羽松聖誕樹展至12/31｜12/6弦樂上半場免費，門票與交通怎麼查",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoTUFSVmtHdHFXY1FockYwNVRHUEVqOWJUeXZYUFVuNFB2SVFIOTI4UVFZRWk3WGhGdkQxYms5X2hha1VmZlZ1MWtlUlFhM2pkWEE?oc=5"
+      },
+      {
+        "title": "討論牆 | 彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUjliUzR0dDFBMllid3ZpOVhEbmtKSGJHQUxobGt2SWRqenFKSVVibExsc2xSR2FqTk9RZlNGOERFczNiclBUOHJQU0pGTF90VFp5M3NnQy1hNU4xeVFqbE5CUFU?oc=5"
+      },
+      {
+        "title": "成美文化園落羽松",
+        "source": "maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTI3eFhRQkNiRXdaMGVySXVPOW0xQkZoeUNxNm5YbWJ0VF85aUFuNDRkQjQ1V2d6UUxoamwtY2psOWREVWxnNXhRa3N5YVMyM3lxN0MxeWQzblhURTJLMHlGXzBHWDJ1MnZGSXhaZjkzMEJNaG1zaWtTUlUzbHBrQnVaYnFHbzJWNW1UTjE1aFY0NlMwYW1SZnZKZ2U2YUhhMFRZRmVhaw?oc=5"
+      }
+    ],
+    "id": "83daa6c0",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-10",
+    "region": "中部",
     "score_parts": {
       "appeal": 3,
       "timing": 4,
@@ -5794,11 +6194,11 @@
     "date_end": "2026-12-27",
     "est_end": "",
     "est_basis": "",
-    "summary": "新北耶誕城卡娜赫拉主題，到12/27；12/11-13有演唱會。",
-    "lens": "16–35mm（主燈）、50mm f/1.8（散景）· 腳架",
-    "tips": "演唱會期間人潮特別多，建議平日晚上去拍主燈。",
+    "summary": "新北耶誕城卡娜赫拉主題燈飾展到12/27。",
+    "lens": "16–35mm（主燈）、50mm f/1.8",
+    "tips": "平日晚上人比較少；藍調時段拍主燈。",
     "appeal": 3,
-    "appeal_reason": "大型耶誕燈飾",
+    "appeal_reason": "大型聖誕燈飾",
     "articles": [
       {
         "title": "2026新北歡樂耶誕城",
@@ -6037,37 +6437,47 @@
     "score": 4
   },
   {
-    "subject": "初雪（雪山、聖稜線）",
-    "category": "landscape",
-    "location_name": "雪霸國家公園雪山主峰線",
-    "county": "臺中市",
-    "lat": 24.383,
-    "lng": 121.232,
-    "status": "unknown",
-    "date_start": "2026-11-20",
+    "subject": "落羽松、櫸木轉色",
+    "category": "foliage",
+    "location_name": "信義商圈",
+    "county": "臺北市",
+    "lat": 25.0393,
+    "lng": 121.5665,
+    "status": "ongoing",
+    "date_start": "2026-12-06",
     "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "11/20雪山、聖稜線降下初雪，雪管處提醒步道可能結薄冰。",
-    "lens": "16–35mm（雪景山稜）、70–200mm（聖稜線壓縮）· 冰爪",
-    "tips": "須備雪季裝備與冰爪，黑森林、圈谷容易結冰；國家公園內空拍需申請許可。",
-    "appeal": 5,
-    "appeal_reason": "台灣高山雪景少見",
+    "est_end": "2027-01-05",
+    "est_basis": "12/6落羽松與櫸木交織，市區行道樹轉色通常維持到1月初",
+    "summary": "信義商圈落羽松和櫸木一起轉色，適合歲末街拍。",
+    "lens": "24–70mm（街景）、70–200mm（壓縮林蔭）",
+    "tips": "可以搭配聖誕燈飾拍夜景；用長焦壓縮行道樹層次。",
+    "appeal": 3,
+    "appeal_reason": "都市行道樹秋冬色彩",
     "articles": [
       {
-        "title": "【雪霸山區雪況提醒｜太陽露臉更要當心步道結冰溼滑與積雪】",
-        "source": "雪霸國家公園",
-        "link": "https://www.spnp.gov.tw/ch/"
+        "title": "信義商圈迎冬日美景 落羽松與櫸木交織浪漫氛圍",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43bnQ4d01rQUhDZGdmbzVDQ3hMYVpwVWpVVXg5STBaV1cwQ1pROEZJVFJXbmFIUVBHNkRUaHpEcHpWMTFrbDk1ZlZ3RV9VcDJmREE?oc=5"
+      },
+      {
+        "title": "信義商圈落羽松轉紅 公園處邀民眾歲末林蔭漫步",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yTHdrQm5BSGp2M2sxV0Zvb3Q3WDh6OUphNXhtYUhocmk0Tmd4VGtPakFtOGtWajdYZFY2Z21KQ0c1eEdVYWJmN3BoWS01NXU1aXc?oc=5"
+      },
+      {
+        "title": "信義商圈更多林蔭了!!聖誕與歲末最佳漫步景點",
+        "source": "臺北市政府全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUFh6eDNuNjJJYzhqMC1lc0Z2a0diRDBSdDRMWXdEWDQyTXhjVVFfby1CSjRzZ2VsRjdXWlRqNTdkS1E1MFdkMFdqdXd1UHlqQl9YVjhBTXB0TmRoc3hrSzh1c3JaVThLSUs4QnJkWjl1Ql9jTE1lcHNZTUpweW9DX3RnWjk?oc=5"
       }
     ],
-    "id": "2372925b",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-12-07",
-    "region": "中部",
+    "id": "cffbbde7",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-10",
+    "region": "北部",
     "score_parts": {
-      "appeal": 5,
-      "timing": 2,
-      "buzz": 1
+      "appeal": 3,
+      "timing": 4,
+      "buzz": 3
     },
     "score_value": 3.4,
     "score": 3
@@ -6109,318 +6519,22 @@
     "score": 3
   },
   {
-    "subject": "蒸汽火車賞楓列車",
-    "category": "event",
-    "location_name": "阿里山林業鐵路（楓度翩翩賞楓列車）",
-    "county": "嘉義縣",
-    "lat": 23.51,
-    "lng": 120.804,
-    "status": "upcoming",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "阿里山林鐵百年蒸汽火車12月限定開行賞楓專列，每趟限量500名，車票秒殺。",
-    "lens": "70–200mm（火車與楓紅壓縮）、24–70mm（車頭與蒸汽）· 腳架",
-    "tips": "林鐵已提醒網路讓票訊息是詐騙，請只走官方管道購票；沿線拍攝要遵守鐵道安全規定，不可進入軌道。",
-    "appeal": 4,
-    "appeal_reason": "蒸汽火車加楓紅，很少見的組合",
-    "articles": [
-      {
-        "title": "訊息專區-最新消息-楓紅啟程！阿里山季節限定賞楓列車11月17日開放訂票",
-        "source": "林業保育署全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nN3puYUhQM3RiQzM5RDdaOWI3RXdqLTJSUUQ2OGRDX0xMWVpOLS1lNDFyMVFYblRXTmJlbm85b2NIYWtZTFo4alozS2h3WV9Hamw3T0pn?oc=5"
-      },
-      {
-        "title": "百年蒸汽火車穿越阿里山楓紅祕境！12月限定5梯次 11／17開搶- 瘋台灣",
-        "source": "觸mii",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSWQ1RUNyazRudTB2RWVXUndXY1pjQkJtOE5JbHRmaUNLMHVLM3RuMy1ha3J6MFBFaTdFb2NLOFEzOUtHRl9zMEliXzVUQ3VxTW9yMUM3ZmdROTk5Y3lWSFpBY0hNT0pWbGwwSA?oc=5"
-      },
-      {
-        "title": "阿里山年度盛事「賞楓列車」12月登場！ 開放訂票時間、費用一次看- 生活",
-        "source": "華視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jXzNtVHJWdHVBRVZ5MFNNYjBLRzc4OUIzdlFSVlBiSEVzMVlDRExnZzlCYjU2VHpDVGpKRXV2Vy1QeXVGTGQ4b2Z3RlVycmJLOVVITGdmbDJ6bUFFSHVZZWtuOEt2bHl1cU1KcQ?oc=5"
-      },
-      {
-        "title": "阿里山林鐵賞楓列車12月啟動11/17開放訂票| 生活",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzTVNmUTZ5UVJPanRMdk80VjdMUmU2SFlZOW44b2pXTW5MWURkZ0dLMEhSbHc5SnJHV2x2RWJWQUhSX0paUFJjYjBkSzBTMDNOUTVYd2JnZlhhNEwzNnln?oc=5"
-      },
-      {
-        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBub2RsYkE0MllNcWFkakgtelZHTm4xX2xYRE5acVNaNGk5WUo4RTJqQXBlVExmQkZvdnZWNmlISjNJX2FyQ1RpSjdNeTBRMVR5?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNeko3Y09iaWd6ZnNuZXYtcGdPWW11SFptY09ELWtoM1dYYUYwVVZVTG5FaU5TUk1nRk1OdGRPcHpQX0dDOHFybVo0ODJpZGt1RENSRVl6T1c2eUlTbDlPS1VvQkw1SVFVUzItWHZ6eFdsQ0NQZGZUeDYzMF8ybXFSUTBBa1A4MEk0ZnctSmcwUWJCT1NlbXBwTkxYS2JiV3gtRzRTWGxqVzgxclRxZGtLR0x4MUh2MkpvSTlfTFdQU2ZFNHZRUVNHN1VsLWZlSm1Ja1pOOWotclF0a2NHR2piMjk4clNSbTlGNnM3QWNLbWpORjNPSDFxZ1lRY3ZKQUlmQnJDV1Q4cHIxNmhGTVFGbnp3bk9QNWpQSGM1LTctTlNfU3hpMnBVR3J6Z0Z2X0hpT1ItcWN5dGw1YXZtR0hJdWhMVXNfZFBTOWFkZjc5VmtpeC1IUkNWcndoRnNOVnZyTkw1WlMtUVFfWDh5S09GYVRGOXIweVFhYmZSX2tCVGYzWlNFY0VKTnBTdDJsUQ?oc=5"
-      },
-      {
-        "title": "阿里山林鐵「楓度翩翩」賞楓列車將啟動 (圖)",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSlBBX2JDVUNVZGRDNVRERWJRN1V1cnZ4UXplSzhhVHlBQzI0aGhIcWlCSUMtY1NqVGFPQkM0cjFKLXBDMUVTT2dIWVM3VEVfN0I4dzJaZTZJSXB6ajNZa1JHTEFFTXJ2X3pWeWE1SGRIcVZ4cm5Fdnd2dDJFaDhXdGFGbGlpT19OWmhvWmtDdHVuemZHSlgtcVhybkE5ell2aldUUG5PYkJUU0o4azRqVWtLTFFDeFFrRGRJa2Z5dnNOQWNvS09qVWJSVXNMcVVZenpkdmptbUVNMGlId3NLbHdHMjZwRkZkNEo0UXRZbFg5d3V3NE1FcjhkTXZJZWtyVEoxbmZxRW1jVTdFRXpuQnFvU0xjSE54cS11cDZkUmtEQVE?oc=5"
-      },
-      {
-        "title": "阿里山年度盛事「賞楓列車」12月登場！ 開放訂票時間、費用一次看 | 華視新聞",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFl5TXo1M2xGSjAwQk5ZTlo5T0M5Z3lSWGhnYi0xTmNIQUZaS0Y0Qy1MM0JLa0xKZEF1c0Vvc0diaGw5MktYUWFnd3ZXX0RrZG9sak5KcTZJejk1dlpLcG12ZGx3Sng5dFp6UlZUd2xjT1NOMm5CZWJZb0s0dUZybjBOcURmdw?oc=5"
-      },
-      {
-        "title": "阿里山林鐵賞楓列車12月啟動 11/17開放訂票|藝文臺灣",
-        "source": "僑新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzRUNITmozOWgtUzhEdExhUXdFeEQ3ZDE0UjcxUnBmVjhnb0RucTUyQXc0eEwwRko5ZmdxVkdxbG1yX2RMTTYxXzB1cw?oc=5"
-      },
-      {
-        "title": "錯過等明年！阿里山賞楓列車11/17開放搶票，限量500名額、遊程內容一次看",
-        "source": "食尚玩家",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EbjhtNGhaY1p6cUFPcW5BN081RkV6M05SRkc0eGpPMm5HZW5ya2VQU2NZeTBEUFowSEpRV04ySjgyT1FmWE90UExpYjhIYm95Ulk0MTRVZw?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
-        "source": "旅遊經",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XbU5BSHRKa2hsUk1CU3dlYU4tdlhZZ1ZJd25DUy1aUFFOejhybUtwLWYzaFZLb0h0MlRPTEw5QmN4aS1xeFBMZDRMTEhXVThjaE5KTzhYaXlKRUU4VEdZeHBhSTRmVDNlTU1ZZmFoSDBYaV9R?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車 11/17開放訂票 | 青年日報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42WUR1OFJGdU8ySEZfZEROVDFOLW9KNUhiNmlkcWRRZm1fXzJuYjMxOEJmNW40ZjRaS3UxRkxiQWhKTW9oZkpuWTdlUkkyeHJZZTNUSkdR?oc=5"
-      },
-      {
-        "title": "廣角鏡／阿里山賞楓蒸汽列車 17日網路開搶",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yaTZ5T3FDZTJ2TldkZW9xTFN5V0xPU25VMjduQkgwRmhxQzQyRmFYSVR0SVh5a3Yzem13OVRaaWU1M0JfeV9jdzVkZ1dscUN6VDJVNGd30gFWQVVfeXFMTjJpNnlPcUNlMnZOV2Rlb3FMU3lXTE9TblUyN25CSDBGaHFDNDJGYVhJVHRJWHlrdjN6bXc5VFppZTUzQl95X2N3NWRnV2xxQ3pUMlU0Z3c?oc=5"
-      },
-      {
-        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOblZhLXdWcFJJT0ZOUFNEekh5OE04OTllM0ZOVzJJV3MwMmluSVYzMzhCS0VaQW5wU1JaZHEwQXlyWVowRGRwUi1hZ09xUzBMNHZhMXVwcDBzQ19NeEVSZGJxZkdVTHpkM29KQTZUeUVIN25nbFNCOERHcm0?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車11/17開賣 「限量5梯次」票價、行程亮點全攻略",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSVFCOTdZU0hIWHIyczh4WjFzdjlwY3NzVWxhWVIxWFY0MnhsT0daT3lIZzl3c2kxVXM1U2ZkRG45NTBiZWxsQzQtWkFra0VwTVpOUURMRFVPcG1RVWltNzh6aVRuRV8wT3hGcFNEb3B1V29OYXZaR1RyZEY5TGlYVU1UUXd0RVFfNnRqT1ViSm02R2NCNDFTOHlGM1pNWHRkbzhoTnZxcUtoNkgwYi1zOFRqUTl2ci0tMFlXZVpySEJxdnhhT0JmU0FGaFBLV3MxRFNMRk9oYU11eUh1dVNSc2xwb2Q2N2dpcVpwY1BwSHd1VkJyRVluOGlpV1NCYUhHTWRBUjRLZkxjdkNvcnQzRG5Nd0YyUVZtRy1RT1RJb3JCT1JYdEM5X2plekZlYmxDeHRvdHFuaTJUTEJIMmEtcU1YV1NsdTAzZmE4YlBrOUJxUl9wNTQ3Wm9FbjZnM1c3NlVrSlRtSQ?oc=5"
-      },
-      {
-        "title": "季節限定！阿里山賞楓列車11/17開放訂票",
-        "source": "客新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ON0FNczdnNVdzWG1fVGNja1lxNGNEMk82Q1E3RGg2dGlpMV9CU3hZMVFYMUFrZXk4SjYtNXdZdWxNWWs2NnBnMFBaZ2RQRlp5?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車 11/17開放訂票",
-        "source": "青年日報",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84T0xfMjQxMUtNcW1iamJWWVN4WXcxbTdoMlFQdTBtdWtPMUVDRml5c2JCZUhpeVU1UUJXWXJmbkNQTlh3WXI1WDJGaEluWFY4MEJWR1ZyQXVCTUpzdDNpMG9STktFZFNYQ0Fta213?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車限定5梯次將開動 開放訂票預備開搶！",
-        "source": "udn 女子漾",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jam0wN3pDUVJnQ1hXZHB4Q21pQUtPRHlLTzdsWU5QY1BaQjE1U0ZZM0l3Q3cwS1l1Zzh1d1E1UEp4Q3pUVmEwTGZrRU1mUTJwYU1jeDBVelIydlpn0gFiQVVfeXFMUEJFVkxWWGJMdF9uVFZmbWFkcTA4QVhPYlMyR1dXZTJEaUl0VEE3dXZCSExyQkhpSTVTMUFLTmstYWVvcWRHdlUteS1JSXpFSnUxRWxNdlc1dzJ4OEpOTHFhOEE?oc=5"
-      },
-      {
-        "title": "阿里山林鐵賞楓列車12月啟動 「楓度翩翩」11/17開放訂票|藝文臺灣",
-        "source": "僑新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTVoxX0dxcHpsRlM5MVV4S253MWI4QWN5VGdLZEdCdzNnTGFMcDdyZUlPclktMFpVTDZINmpPR1FKMVpQUng5M1Bjdw?oc=5"
-      },
-      {
-        "title": "阿里山林鐵賞楓列車12月啟動　11/17開放訂票",
-        "source": "經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQem1oUEFYNkRkOXpyNnJsQi1VSEZ3VG1NMi1MQm5JdGNuQUFvN3hNRER6eENEdWVoZEtNZGR0UHZUaldjb1JzMWpDOTNSdHlEN0ZSOGJ0TnZudnZWY3JJRmZPdTkyVXhVMEtMam9QbWk5YWFCc1FHWEpaQVRERGR3SdIBX0FVX3lxTE5mWE1MbHE1TGlWNzMyLUlPSE5kRV9oTVFyZWhqa3VQbDZPemxMNTQtMFJZMVpRbGJsWUo0TG5DM1d2dFF2SmRHUDR0N1FOaVFxMFVrSUc5ZXNONXhxN3lN?oc=5"
-      },
-      {
-        "title": "百年蒸汽火車載客追楓！阿里山賞楓列車12月開跑 每梯限100人",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBub2RsYkE0MllNcWFkakgtelZHTm4xX2xYRE5acVNaNGk5WUo4RTJqQXBlVExmQkZvdnZWNmlISjNJX2FyQ1RpSjdNeTBRMVR50gFWQVVfeXFMUGpxTU9SNjZXY2R6eTRrOG5CSjRCbWJlMW9hQmpXa2M5VzRsanFpZEIxYm0tRHA5Vk1iekxkTEV5UHZkbWp1QmJSeEgxWkhKc1ZFNmczUVE?oc=5"
-      },
-      {
-        "title": "阿里山賞楓蒸汽列車 17日網路開搶",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DRDRNb2wwWHkzVEE4S3R0RVRhcE5UOW1oTm12MWpIQ2xrcTUxZW1DVzVpSHgzbE5Ea0xTRTRlXzJzZEc0N04weWw1Z0FOQW1Q0gFWQVVfeXFMTjJpNnlPcUNlMnZOV2Rlb3FMU3lXTE9TblUyN25CSDBGaHFDNDJGYVhJVHRJWHlrdjN6bXc5VFppZTUzQl95X2N3NWRnV2xxQ3pUMlU0Z3c?oc=5"
-      },
-      {
-        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TT2NiekRxRURWVDFIR2FvVDNHRWNJMzkxTVVlRWxMM21UR3E4NWVIaVBDU3FqWTZCQUE2R0haeTZYcE1TNjNONUhiMlVXNkdMRHBXenh1VHZVMTZqS0ZyU0U0SThSV05xdVpqWk04ejJ0dW9hV2pV?oc=5"
-      },
-      {
-        "title": "阿里山季節限定賞楓列車 11月17日開放訂票",
-        "source": "大紀元",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUmdFMlhDbXV2dUF5ZmJpMVVEY0huaWZYWUk3OXJ0cDlEX3laNlRtWS1PTGRtbDFrM3BvY0FQSnRlTFZ2NGIyQ2REX1l2dG1vN3BTQi1IS0NlZXB3cEMxMdIBZkFVX3lxTE0ydlNTdFhIbjIxd194NHZYdTNoRUN1dDR3ckNtcDJrWUc4cTVJR3JzQm1ISXpJM25XSW9xN0REeVBNTE91cGFkOHhhTFRuQURrd05FX0puaHRzWHdJaUkyTjh4YW9kZw?oc=5"
-      },
-      {
-        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV3l0ZFVWZjlJUEppcUxpeDBrYVFjMGtaMmRPRGRnRjFCWVpoNVRjOTh1RDlhcF9TRE51dE5CcVpPaXZXS1EtMlVlZG9qSDJiQkVVell5Vlh6MVp0T2JvbzFfdHphZ0NmSkpOUy05WjN2YU9uWHIzQUpZa2huM3Fqb3hPMA?oc=5"
-      },
-      {
-        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUnFWWWVzYkNnWVlaUVBzUmVQdHBfNC0tQmtyRXBVOUdlNzJYYnpPNkQ1NjdrWTAxWlk0Y1FZM2p1QVdUWFlwempKRGtlOFIxT2ExV0dLUXhuODNWX3d6Q3luamlKRmpkSzBZa3lnX1Q4d1ptN0gwMlhB?oc=5"
-      },
-      {
-        "title": "楓紅啟程！阿里山季節限定賞楓列車11/17開放訂票",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ydC1saXFtSDlmaFYtYkFxUk53UjgxSHRvUjNCLV9ybFpVb2lidXZCbHVKeXBhVFd2N1dNYk9EVk83dzRJdUFkUnM5ZTQzcVBkZzBvSW9jNmVFTlJIV25PM2FaUC3SAWpBVV95cUxQZFFqQXdKejNsZ25ycy1kdEtqZFFSZHY0TGpCLTZLcGpweVphUm0xbmRCZEE3OU5fc19CUEtQbU0yMUJwWE1rTXF0dktDRm1TSmJrMDFrWmFGc0h5a1VKUW0zWW1xS3EzRmFR?oc=5"
-      },
-      {
-        "title": "阿里山賞楓限定！「楓度翩翩」蒸汽主題列車11/17預約開跑- 旅遊新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2FISEVhQU16UVJkWUhGNm9YS2hNQ25rc1hIOEZIdFJfWHVQa2tOcGEyVUtZaElycUlXZ2VpRkdSMWRRVkkxa3JEcXZkd3gyR1llaVhib0xHQnN4eVpnZ2tqQWxRVW9pUXg3MVFrUERheTJVaFd0WDBGZ2drXzJuWVpSeWlJYUo2WGJSYw?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車11月17日開搶！百年蒸汽火車穿越楓紅山林，12月限定5梯次還有攝影達人帶路追雲海",
-        "source": "WalkerLand 窩客島",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hTTlUQlpyZk9sSUh5VEhnRUNtRm1EX0J1Z1pMN2RIV1JUbHZvSnZ1TEhSVVZyZ0JtNk1LTHVaVTFUd2V6WEVDeU0xQzdVSWNHLWpnQ01zaVVUZW5HdUE?oc=5"
-      },
-      {
-        "title": "錯過等明年！阿里山賞楓列車11／17開放搶票，限量500名額、遊程內容一次看",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNbC1Oa0UxR0tCR0MzQmR0SWhrYlpzd3l5RUlKczVvUUhfOGpiVmF2MWdSN0xabE1MMmhRM2ZJWllPdXRUWHBpOUxhMnloODRkZnJlVjdkMDM5Q1FFY1gzZ240ZUx5LXZLSzdYeXc3cDBnbjJOUG9JdEd2U1Q3NHJWRlhOMU4xdVdJaG5yX3dtS3RtSUZNLWhCOEtSVlU0V3BES1hHQy1JS3RUeVBoamozMnozQjlCR29fa0RUMVlmWGQ4M294VGlKOUhmU0lJa1NHUXp5U0hsU19Eak45eUZxNlZfay1EWEZ0ejNyeGhVR0I5aEtxRlZrVmVPcVQxcjZKcjlJU0kxSUNOWUFPbkI1Q0VvUXpuSnQtZ2dzU1FoSnVOd2J0TnFwZTFHZ3hmWnVlcWh6a291MGtQR1Rhb3EzdkxfTFBmZFNWbG1BbHg5Y1hXR3c4UEZBRWRxcWtCX1AxUGotRFlWUTFWV0lKZGZ0TlNUbUFrQWU2LVhzOHFxcW9KZw?oc=5"
-      },
-      {
-        "title": "百年蒸汽火車開進楓紅！阿里山賞楓專列限量500名　訂票時間曝",
-        "source": "三立新聞網SETN.com",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ydVdHTGJsMU94NGlvTW8wMG9ocmdpM3ZEb1V5cm1XQmprOU1tR2t1bGRHZVIwUnlreUlwb2tVbG1kUllLbDJPNtIBTEFVX3lxTE1BV3JhYjNILWgwWFdqQ2YzaWU2dHM3c3JPdXptM3VIU2tUdk9janNxaktoSzZxNTJBU0EzZTFFN0VpcVhGQlNIQVlkMmM?oc=5"
-      },
-      {
-        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanE2Q04tWU9EZFN5c3dxMS1NUjJ0Q3hpMlBPOEpQaTl5bTg1ZDNiZ0R3blJwV0o3aS1KWm5QSDN3THc5VlJxV0J1bWlMNEhQVDd4MTJBc1kyNjRXQXZNWnNoS0FuV2NtbHNybnJtZTg0dlJ3b1dITHNRWWdRMkhTdGw0WXM?oc=5"
-      },
-      {
-        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了| 旅遊飲食",
-        "source": "太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLQkJPZU5sQkNIWVEwcVhDRk9QcUtyWERwZm5qS25MWlJTZDE2WEtpZU10dmU2cVVzWFpBNWExQ2d3aEdnLUM3SUhVWGE4ZE91MTZSVkI3S2J0ZlFR?oc=5"
-      },
-      {
-        "title": "阿里山林鐵沼平線、神木線10月24日下午1時起恢復營運；本線及祝山線10月25日恢復營運",
-        "source": "林業保育署 阿里山林業鐵路及文化資產管理處",
-        "link": "https://recreation.forest.gov.tw/News/News?id=20261024003"
-      },
-      {
-        "title": "秋天小旅行去阿里山！限定賞楓列車11/17開搶 | Newtalk",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dVVqSnJKekFDLXd6LUJmZmlHUGN5MXdiTGc5clM3NjFhbFdlZlFCZGtULVQwamtMQUZ3Vk5uT05HUFBITEpndl8wd1lndnlEZVhHbTh3?oc=5"
-      },
-      {
-        "title": "Vogue去哪玩｜坐進百年檜木車廂看楓紅！2026阿里山「楓度翩翩」蒸汽火車11/17開搶，限定5梯次票價、行程亮點一次看",
-        "source": "Vogue Taiwan",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE13MXpJWWpnLW83dFp4bkVNMER3ZVBBUUxKZEpnSTd4V2JGc1ZocmhHZUpINTN6cWhqX1A2SjM3TGVLN2tEY0JVeWljdnI2NEs1SUhUQUFEYXVoY0NWRU1pUXdmNm9IV1RPblk0bWV4YjY5Xy1kVU1jdzJPNXVwcE50bGNiVEh2amtBZWYxc0RiamVURm9NOUZDd2NZUzZuWGxvdDVMMDZWNVBzekxYV3dnLWRzRFU?oc=5"
-      },
-      {
-        "title": "阿里山賞楓季登場百年蒸汽火車必搭！沼平公園、小笠原山、祝山車站5大景點收藏高山最美秋景",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMizARBVV95cUxNZGdzRmVwM2FKTzZHdHI2amZfN2ZIM0dndmtNZTB5U08xYS1qcnZGQks1QVl6clBnVHRPODhROGtaVmRVU2RjZVM1VmZtejRBbllZSGl3bGxha2JlVWlGTGRxUzdQVkU5OHVzbC1GaFZqWk1ZMkFJVnJFMTkxOTNIOVFZS1FlOW1mZ2ZYa2VpckpzRXJWVmROUlBjajI1cl8zQlVWem8za0lDbEtUOThhN2hDZnc2bmZTY3JvZlVQMi1ibUtneUpBUDgyTm9VNWYzNnpKa3dreVRqdnRFUVJxQThWRzFCQWZvYS1fandiWGhxY201eGk1UkI5UXVvUUJDb2l3R01QVVlGRFRnc0NWYnVlMGhIX1JlZ1V6ZHFVYzFnZERYY3ROdWJYZGdYRGtIMmY4UU9aZGtUR0NPMk9sQk9xZlc1YmxvVFdZbXZxYjJrNUlhcFpCUXhMRHlKbGxfZ0xOd3lIblRSeGU2Mm9jR1dWSDhXTkJhb1pYNlUzeHNnX2hMQWE2SFE0T2xROUp4NGx5X0ZTZm5DNlFrXy1DYTgwYjNBeUk5X3EyUE9FREZOR3dQT1kyMEpvVFZsTm9TYzBGbXgtQnduYnFqLXhqQ20xMVdMZDNnajRFcWYyTWZNcVZ4U2lGdjdTUldYV2JvOXlqbEIyejFtemFRT0dFd0VQNTJRMXFMZEtPcmZDNG1mT3BMdHdwMVBtR0N4RnJZWEVibHVYZnBvQ2hRSjBFOUxRdzJGVmFmMXdfS0JyeTEwNjA0TVRkTW9LOV8?oc=5"
-      },
-      {
-        "title": "限量500名！阿里山「楓度翩翩」蒸汽火車今開搶 坐檜木車廂看楓紅",
-        "source": "知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhYktFc2NJWmF3UlU3VHdzVUdlRndZRTRnTmUxemgzeW5OZmNpUjc5MWw2SjdLTHktUjJEcV9xNklWbUU5d011a2ZIeWEzMzQ5UlJ2QmlPOHJucDJpRUoyekhKTXVycWZuWC1lT1hESQ?oc=5"
-      },
-      {
-        "title": "錯過等明年！　阿里山賞楓列車11/17開放搶票",
-        "source": "鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZWDJncGd5Yjh3S2tCeWg1WGZNcWVmeEkzU2ZDb3JtV3Q0UnBKV1hyRzFMc3FOcVhIQnBGNmRVdDNOUUlENE1qWHhvWlU3OXRBR0wzWGJqY0dnU21ZcnfSAV5BVV95cUxQWVgyZ3BneWI4d0trQnloNVhmTXFlZnhJM1NmQ29ybVd0NFJwSldYckcxTHNxTnFYSEJwRjZkVXQzTlFJRDRNalh4b1pVNzl0QUdMM1hiamNHZ1NtWXJ3?oc=5"
-      },
-      {
-        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了 | 太報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBmSUdoeUJVbkp1YjZfNGdNNm45Z3E3eEgyUVlMLUZUTTloclVrd3ppeFlYV2Z0ZW5LRlRGbUJMU1VoZVcwUWRjSjU5WGc4ZWtqM3hHOVVWUHRraTVFTk9VV0NKSFMwLXRKQmZWY0U5TW1MU0g2VmYtcnNJdVV0Wk5xdTAtdw?oc=5"
-      },
-      {
-        "title": "阿里山季節限定「楓度翩翩」主題列車開放訂票！搭百年蒸汽火車賞楓、達人領路捕捉雲海",
-        "source": "微笑台灣",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4NDk5NlRoLWpBODduMFZlZTJDU0RhVUJTMHVnTzItQXV3Y25VdF9NbVJnWk0xT2FfTTJlbEtTY2s2ODVaTF83cVFFbGl6Q0NkbEdoaw?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車11/17開搶！「楓度翩翩」主題列車12月限時5梯次，行程有哪些？時間、票價、訂票整理",
-        "source": "今周刊",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSE5rWkFncmZ3dlBBRDZtOFpvQUtRaGhnMzRrNUN0Q3l1eDc0WEhOUmZHemFzbGRKNWtjbUxKMmZjQlRXNEZPMk9GeDVpSG1pdy1zR21YMGtiaDZmN0RaUmRFVHVpeE9PczN6MUN3aTBaS04zU1IwLTFzWi1rTzVPZg?oc=5"
-      },
-      {
-        "title": "2026 阿里山賞楓列車 11/17 上午 10 點開搶！「楓度翩翩」訂票連結、5 梯次時間與票價攻略",
-        "source": "蘋果仁",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qX2N5c0swcW8zc3owVVVlTHhSaFUxZkpoRkhmZzB6TldYenlOa04yWUlvUXJFWk1ENENwZXlrN3lMSXE5Z0dQZGZ2b1A?oc=5"
-      },
-      {
-        "title": "討論牆 | 秋天小旅行去阿里山！限定賞楓列車11/17開搶",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcTZad3VLZXlmUUxPWEtsQTktV3ppYnVHcG02azNLZVh3Ny1MX01pVWtWdl9Td3B0VFZjZER1V3NmUV83V0NERWl5SmpvOTJac0llUFVvdnZfTHpDRXRENnhUV2o?oc=5"
-      },
-      {
-        "title": "討論牆 | 錯過等明年！ 阿里山賞楓列車11/17開放搶票",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrcWNvM3hQQmRfVjc3bTJYTkxnUkVZeEpMLUhPVEV2YjBmbnNHZUZEYjM3ZkNUMEltMm9DZURqUHV0aUNkT0drUHZEZXVsWVZTbjBHa0NjZXZfUGZ6aDhZUFllTmY?oc=5"
-      },
-      {
-        "title": "討論牆 | 阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsZVgyck9FNFlGTW9vZ2ZMc2RaOGdQVURhOEttaEFEY3U2WHdvNElQNGk4NFRpT19vYlFOUGsyOWxzaDRnZU50cDNpc0dRNzE4d2R6VE4xcWhHSXZQblBRWThkTUk?oc=5"
-      },
-      {
-        "title": "阿里山賞楓季新玩法！百年蒸汽火車限額500人 「票價、時間」公布了 | 太報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFpXWW90SHR5RmJCekJoVGhzcXRCbHhJR2tfOXg1ZDNORU90X0Npd3FHYXNtX2NYbkJZM2tqWWkzb25DQW5tWllqUlkyNEREMWlpYTFsVVpiTWNNQ1FQbExBNkN6ZFFveTZWbm42bENKT3hsUFZfLW9oamVqb2F5M3ZMeVU?oc=5"
-      },
-      {
-        "title": "錯過等明年！　阿里山賞楓列車11/17開放搶票",
-        "source": "鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUWNMM3Bjc3Q0WHhScEdBMUotUVN5Z2c3R3cxMGNrbERUdlp2NTM5Sk1NOUVNdUtKa2o4TVpNbEpPSlpzOVdMN0lUd0UyQTJBODBYdE9VRzXSAV5BVV95cUxQWVgyZ3BneWI4d0trQnloNVhmTXFlZnhJM1NmQ29ybVd0NFJwSldYckcxTHNxTnFYSEJwRjZkVXQzTlFJRDRNalh4b1pVNzl0QUdMM1hiamNHZ1NtWXJ3?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車 11/24 上午 10 點再開搶！12/8 第二梯次訂票連結、票價與付款攻略",
-        "source": "蘋果仁",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NQ280SUJxTkEwS2JGNzcxb2kwNFFPWi1DeExMc2J0TzJ6eU90UHN4THN2NERIVmlHaXFsV0JtMWc5dHZnRndxdlp2Sng?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車 12/1 上午 10 點再開搶！12/15 第三梯次訂票連結、票價整理",
-        "source": "蘋果仁",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NX3Bfb2VUNWtLQy1qMUcwNkFuUS15Q2Q4cmhrRkNvQVMxa2pQOEJENE9rT2xleFQ1all1M2g3RU5oWDdjMjE4TGFEVHg?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車秒殺爆紅 林鐵急喊「讓票訊息是詐騙」",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zWGhzLWlYdExOaDFIRDMyNkpGMVFCZF9KdzU4cVRkamFQREFvdjRsUnBPRDRKRkxMQXMwSG95bjJpaHdlc3gxWER6UDZZb3V5WThWZmFVVDhjaWVfVFpSbzRBREp5dkl50gFuQVVfeXFMUFhrMktaRWNYcTQzamVBSHdPUW9Kd2ZaVHJRNy05SHkzVy1NX0p5cUtCQ2N5eV9pWTRKaGxiTzdKN3VUcElicUg3UFozMERMZEdXVWVPMGx3WFRrLURVRXBxOTdEWG5Tdno3SlFMZHc?oc=5"
-      },
-      {
-        "title": "楓紅季節限定！ 阿里山林鐵「百年蒸汽火車」12月開行",
-        "source": "新唐人亞太電視台",
-        "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQNV9Ib2hxZklJU25JMmg5SHgtVmZsYnZnVlZ1MFZET1FjOEo1dGtkQThyWjQtcm9hNmJ0Z0xJZHFadXdKeDNkTkxzT1ZqUnJWQVhfcERQd1phWE55R3VaSGhibDVZaFhaOVhvbGxUR3MyNlZkc290NVpJb01rMTBzZVdtQk9aYUg4dzgxa2JoWUFuZkFOenRDcHNaWWJXakdQYlBLNE1wajRWWXVRTE1FNjNPa0U3c0RieUVIQ0w2WklHQTJlSVdiVVZrZHEyMHlUQzNxY3VhNF9JTmItYTZQcmVFYllfVTlkR3h6aU96Tm1pdnkxb0tXQi1VQkM3N2FxM0dGY1ZJNF9qYjNIcTVrajNYVVQ4ZGRoZzFWY0NPbGluN2RIcXgwa0pfQndDTG9scDlDRHRHb2V3NGZHNmRQZkpPVWpXOFpnenNFQ1AteXFKb2tBdS1qMnNUNnBqWHoyVElVUUZxY29ERUw4TER5NGpnbFREQVhNeXRiUGhSYmI?oc=5"
-      },
-      {
-        "title": "阿里山賞楓列車秒殺爆紅 林鐵急喊「讓票訊息是詐騙」",
-        "source": "CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xdG1OUEIzT0pNcnlmNUJpUmE3TkEtVEo4VnY3c01OWk9MUGRSZU9RaG9uZm16V1lHaFRXbWZiamJXSVpoWGRWRUc4bFZNZ1h4czd1X1Qtc3o?oc=5"
-      }
-    ],
-    "id": "fa8b6f33",
-    "first_seen": "2026-11-02",
-    "last_seen": "2026-12-10",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 4,
-      "timing": 2,
-      "buzz": 5
-    },
-    "score_value": 3.3,
-    "score": 3
-  },
-  {
     "subject": "芒花",
     "category": "grass",
     "location_name": "草嶺古道",
     "county": "新北市",
-    "lat": 24.99,
-    "lng": 121.9254,
+    "lat": 25.0172,
+    "lng": 121.9425,
     "status": "fading",
-    "date_start": "2026-11-14",
+    "date_start": "2026-11-13",
     "date_end": "2026-12-13",
-    "est_end": "2026-12-15",
-    "est_basis": "芒花季官方到12/13，12月中芒花通常已飛絮轉淡",
-    "summary": "草嶺古道芒花季到12/13結束，是滿山白芒與山海景觀的最後機會。",
-    "lens": "70–200mm（逆光芒花）、16–35mm（芒草稜線與海景）· CPL",
-    "tips": "下午側逆光能讓芒花發亮；東北季風強，要注意保暖，並用較快快門凍結晃動。",
+    "est_end": "2026-12-20",
+    "est_basis": "芒花季12/13結束，芒花此時多已轉為銀白飛絮",
+    "summary": "草嶺古道芒花季到12/13，山海之間的芒花海已經接近尾聲。",
+    "lens": "70–200mm（逆光芒花）、16–35mm（山海全景）",
+    "tips": "下午逆光拍芒花最亮；東北季風強，要注意保暖。",
     "appeal": 4,
-    "appeal_reason": "經典山海芒花景觀",
+    "appeal_reason": "山海加芒花的經典場景",
     "articles": [
       {
         "title": "草嶺古道不只芒草，還能眺望龜山島海景？",
@@ -6926,33 +7040,69 @@
     "score": 3
   },
   {
-    "subject": "平安遶境、民俗陣頭",
-    "category": "event",
-    "location_name": "五結（感恩十載謝平安系列活動）",
-    "county": "宜蘭縣",
-    "lat": 24.6856,
-    "lng": 121.824,
+    "subject": "礫岩峽谷、海線風車景觀",
+    "category": "landscape",
+    "location_name": "火炎山",
+    "county": "苗栗縣",
+    "lat": 24.357,
+    "lng": 120.738,
     "status": "ongoing",
-    "date_start": "2026-11-18",
-    "date_end": "2026-12-18",
+    "date_start": "2026-11-30",
+    "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "五結謝平安系列活動進行中，有文化展示、平安遶境和民俗體驗。",
-    "lens": "24–70mm（陣頭紀實）、70–200mm（人物特寫）",
-    "tips": "先確認遶境場次時間；拍陣頭用高速快門凝結動作。",
+    "summary": "山友分享火炎山大峽谷景觀很好，也能眺望海線、鐵砧山與風車。",
+    "lens": "16–35mm（峽谷）、70–200mm（遠眺風車海線）",
+    "tips": "沿途很曬，要做好防曬；側光可以拍出礫岩紋理。",
     "appeal": 3,
-    "appeal_reason": "地方民俗遶境",
+    "appeal_reason": "特殊礫岩地形",
     "articles": [
       {
-        "title": "感恩十載謝平安系列活動｜文化展示Ｘ平安遶境Ｘ民俗體驗",
-        "source": "觀光署活動資料",
-        "link": ""
+        "title": "[遊記] 火炎山一日遊",
+        "source": "PTT Hiking",
+        "link": "https://www.ptt.cc/bbs/Hiking/M.1796022212.A.62E.html"
       }
     ],
-    "id": "4e0d2336",
-    "first_seen": "2026-11-09",
+    "id": "5f45edc2",
+    "first_seen": "2026-11-30",
     "last_seen": "2026-12-10",
-    "region": "東部",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 3.2,
+    "score": 3
+  },
+  {
+    "subject": "冠羽畫眉",
+    "category": "bird",
+    "location_name": "阿里山國家森林遊樂區",
+    "county": "嘉義縣",
+    "lat": 23.51,
+    "lng": 120.804,
+    "status": "ongoing",
+    "date_start": "2026-12-08",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "阿里山冬天也能賞鳥，冠羽畫眉常出沒。",
+    "lens": "300–600mm · 高ISO",
+    "tips": "林下光線暗，要開高ISO；清晨鳥況最活躍。",
+    "appeal": 3,
+    "appeal_reason": "特有種，但不難遇到",
+    "articles": [
+      {
+        "title": "阿里山冬季也能賞鳥　冠羽畫眉出沒",
+        "source": "三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XSEROTU52TFlCbHFydWRvbE4xMEZTd05WSHJfTkFOa2xWV3dsam9LcjZHcE1JaTUtUWwyZTV6ZkdUcll5azBv0gFLQVVfeXFMT19DOS01ZlI5dmQ0c1RjVjJ4M3Fqa05OQUxLRWt0VE1ZZVpJNEVHdzVKS0o4SWlpRjduMFJlaVV0MlpHRzVJdndxNnJj?oc=5"
+      }
+    ],
+    "id": "5c30a23d",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-10",
+    "region": "南部",
     "score_parts": {
       "appeal": 3,
       "timing": 4,
@@ -6973,11 +7123,11 @@
     "date_end": "2027-01-03",
     "est_end": "",
     "est_basis": "",
-    "summary": "台中耶誕嘉年華12/14開幕，串聯舊台中火車站、綠川和柳川。",
-    "lens": "16–35mm（車站與燈飾）、24–70mm（河岸倒影）· 腳架",
-    "tips": "綠川、柳川水面可以拍燈飾倒影，無風時效果最好。",
+    "summary": "台中耶誕嘉年華12/14開始，主題是夢幻童話，舊台中火車站、綠川、柳川三區展出。",
+    "lens": "16–35mm（車站建築加燈飾）、50mm",
+    "tips": "綠川、柳川可以拍水面倒影；藍調時段最好看。",
     "appeal": 3,
-    "appeal_reason": "古蹟車站與河岸燈飾",
+    "appeal_reason": "歷史建築與河岸燈飾",
     "articles": [
       {
         "title": "2026台中耶誕嘉年華",
@@ -6998,78 +7148,6 @@
     "score": 3
   },
   {
-    "subject": "聖誕燈飾巡禮",
-    "category": "event",
-    "location_name": "花蓮幸福聖誕城（山海共響・聖誕巡禮）",
-    "county": "花蓮縣",
-    "lat": 23.9913,
-    "lng": 121.6198,
-    "status": "ongoing",
-    "date_start": "2026-11-29",
-    "date_end": "2027-01-04",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "花蓮十三鄉鎮市化作十三份禮物的聖誕燈飾，展到1/4。",
-    "lens": "16–35mm（燈飾全景）、50mm f/1.8（散景）· 腳架",
-    "tips": "日落後30分鐘內的藍調時刻最好拍。",
-    "appeal": 3,
-    "appeal_reason": "節慶燈飾",
-    "articles": [
-      {
-        "title": "2026 花蓮幸福聖誕城系列｜山海共響・聖誕巡禮",
-        "source": "觀光署活動資料",
-        "link": ""
-      }
-    ],
-    "id": "8cbef6e4",
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-10",
-    "region": "東部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.2,
-    "score": 3
-  },
-  {
-    "subject": "聖誕燈飾",
-    "category": "event",
-    "location_name": "2026台南聖誕燈節（中西區）",
-    "county": "臺南市",
-    "lat": 22.9917,
-    "lng": 120.1828,
-    "status": "ongoing",
-    "date_start": "2026-11-27",
-    "date_end": "2027-01-03",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "台南聖誕燈節在中西區展出，到1/3。",
-    "lens": "16–35mm（燈飾）、50mm f/1.8（散景）· 腳架",
-    "tips": "藍調時刻拍最好；中西區巷弄窄，盡量用輕便的器材。",
-    "appeal": 3,
-    "appeal_reason": "節慶燈飾",
-    "articles": [
-      {
-        "title": "2026台南聖誕燈節",
-        "source": "觀光署活動資料",
-        "link": ""
-      }
-    ],
-    "id": "b2933486",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-12-10",
-    "region": "南部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 4,
-      "buzz": 1
-    },
-    "score_value": 3.2,
-    "score": 3
-  },
-  {
     "subject": "老紙廠光影展",
     "category": "event",
     "location_name": "中興文化創意園區（2026映像節）",
@@ -7081,11 +7159,11 @@
     "date_end": "2027-01-17",
     "est_end": "",
     "est_basis": "",
-    "summary": "宜蘭五結老紙廠化身奇幻光影世界，展期到隔年1/17。",
-    "lens": "16–35mm（工業建築與光影）、50mm f/1.8（夜景細節）· 腳架",
-    "tips": "用腳架低ISO拍光影與廠房質感；藍調時刻能保留建築輪廓。",
+    "summary": "2026映像節《追光》開幕，老紙廠變成光影世界。",
+    "lens": "16–35mm（廠房空間）、50mm f/1.8 · 腳架",
+    "tips": "入夜後拍光影效果最好；廠房內光線暗，需要大光圈或腳架。",
     "appeal": 3,
-    "appeal_reason": "工業遺構結合光影裝置",
+    "appeal_reason": "工業遺址結合光影",
     "articles": [
       {
         "title": "2026 映像節",
@@ -7139,182 +7217,6 @@
       "buzz": 1
     },
     "score_value": 3.2,
-    "score": 3
-  },
-  {
-    "subject": "落羽松聖誕樹",
-    "category": "event",
-    "location_name": "成美文化園",
-    "county": "彰化縣",
-    "lat": 24.075,
-    "lng": 120.564,
-    "status": "ongoing",
-    "date_start": "2026-12-04",
-    "date_end": "2026-12-31",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "成美文化園以8公尺落羽松打造聖誕樹，展至12/31。",
-    "lens": "16–35mm（聖誕樹與園區）、50mm（夜間燈飾）· 腳架",
-    "tips": "藍調時刻天空還有顏色、燈也已點亮，是最好拍的時段。",
-    "appeal": 2,
-    "appeal_reason": "節慶裝置，規模不大",
-    "articles": [
-      {
-        "title": "感恩全台志工辛勞付出！成美文化園推150元優惠 邀您遊庭園賞落羽松、歡度聖誕",
-        "source": "三星傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95WWU0bTRsd1dlTm9XTURRRTNmdEtJM19tcWtOU0lrMnNQaGRHeXRhTERJYWdTRE1KNTUwUlduaFR0Tkk0NWVuemVfUVRuS1hNWnVzVFFsNV9vLUZGU0FINl9R?oc=5"
-      },
-      {
-        "title": "成美文化園推150元年末感恩優惠邀您漫遊庭園迎接聖誕與落羽松季",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOMjdzVFctOU1jS3JHdk5HR0hFTXljMlBIYmpWRG41VUhuVXdUb2w1ZXdMVmJQQ3VJa0dpaWx3bGxudFIzTDl4M2c3cnQwTndoNEtzQ2dSNkNjamxfY0hpWTAxU0FhckZpbnpmNFEtSVJ5X0ZrdHlnVUJzbllXbF9UbndsdmlLUVB4NUdKbkVxV193OENmcTRETG83ZjZmYUpldTNWMDNCX3hkS0NKSmk5dC1EVC1PR1U0N2d3QW5FLS0tbThiQnRqZGdfYjVOeGpPanIyRzFJU3lCOGRwVjJJTUhIMVBzSDlKcWFYZFF5LWdyX3dZbFJjQjVOZ2JBSFdzTjMwNDBQbVQ4cWVlWGd1VXBXYXRLWXk4dzlnbTNkMHpVMVE0M29BUHpIODJmSlNEN0ZfNi1mSG1YbDhxTHJYT1BvMFFVb3Ixa2VIRURmMEJ0QXBnS1FPdk1OTG5JSHAtLW5qSW1ZYjBGQTVTZC1OOEZoOC1nSGQxTnVyQ3FKblFJeVpfNUpRQmdGeEFpMXIwV200TDA1eFJnZzVnd3hIWldwd2g2QjQ?oc=5"
-      },
-      {
-        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxORzR6cU5LOHNuc2MtZVhxdTVnRC0wTE1mVDRIRkNsdWp3aW9IU3BLTDBveF9lY0pVMVg5Q05Yd09TZEd0dXdNdUo2R29zbmhEYmo0NUFZQTlDZXNKZC1GNlM4MHA5dXpvNGVudXg1UTdQUndWSFljeWhIUnFyRnphaEwtOTFidlhsbi02cGJMcWNHTXlVXzNlUXVyX21aTzBaLUxEZXk5MnBiYjg3UE9MekVGN085VGdBS0d6M1JZbVNFckZxeWl1LXNxeGZyUEJSdi1jX3Z6Snpaal9MMFQwdktHSkkxN1J0VHpSSXpqT3p2eFQ4WFktOTJTOTZwWEtfVUgybng0bmZiam5ZYktzeXRuX3hCeFpxM1VnckpxUG9na3JGMU9HOHdHNUVwYUgxX01GZ0NMd045UXM1emhkNzdlSDFOaVZXQjhDUkNla2dpeU5KOG84UGhRYTZxWXFFbmVnclNhd2wyQzlXU1ZsTFNaNXZJaHp5bEx2VW1sN0lBR2RWRGpnam9aa3ptdUI1ck51UV9sREZQaVNtZmJycmdDaGk5WGhPSUpiOGZsaDNiRi1BaE5UY0hB?oc=5"
-      },
-      {
-        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOcUVVUEhXNHJkRGlGUTFtckVDdlF0bjNhekZZSEItME9lZy1ZR1E2WjdhY0hZOXk2bXdFc0UweFNhZUNxNUVuNW85S1JaRmUxTnRORnJual8wX3d5ck5IUHZFQWdlMXVxZEQ2V2pLNzFkc05IYWtYeVRlamRHcElEbTlhTGZ6QkVlTmlCcEhxbkpZN19WdWhFSXhTemdsa3YwZ29oQWNfQzJ4a1RfcWJrQ2EtNTl2NUpBQ1FpckhOTll5QWdVSEVYOEdZQkpPSXkxSlhObVluM3ZRdy00S1RlQTZlZHh3SFRNTHpzSm5vamsyWmNhS2RZTElFY0lkOU1BYllXUlcxM25YVGNxeGFnZXJUV093dWVYb3VDVGpZU1R5bmw3QTdiY3ZaR0g5Sld2Wk5iN3BMa3I3SlZiWXppMVlXcXNWLTd1Y3FPbnFwZUxhWlNCYk9xQzhlUkdxLTh3ZEtqOHJGY0djTUNDSGloMlZLZHRWNWMtMDY1TnY4VE9xb1VjUXdITGUzNGp4Y2N2dl9iZjFZOWZtUVZNeFBjRjF3R0tIZ0M4aVJ6OXVmNDRTWmVMUE1ScjUtb2JBNFlSV1FzRFNiNFg3OWhOYXpObVJKQ0JLeG15ZjZTUWNtQnQ?oc=5"
-      },
-      {
-        "title": "志工朋友看過來！成美文化園祭年末感恩優惠",
-        "source": "Life 生活網",
-        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQellfVWRUVXc4UzRZeGFSNHFYUkJEZVoxYko1aHhORGFMNHJZcDdzWVdMbGhuaVhvSWJzVWF6ZXRzSGs3aXVYbFUzRnBPT3M1QmZ1eVlDWkdxSEtPUEd4NFVyYVZYOGgxSVg0ajY3YzBGOHdZSjVIci1yM2ZZeC14Y3FOOW54QkRnTEZ6MlNnSDhsN0NfS3JVQlFjNFFFNFVyelJpVkYzOWdpNlp1RlVtRFFCSFVGMVpETEVidVhTbEhSSkZyLXlmTzZpSTVhNHBaamdUc1hqZUpLR0Vqc3luMXFSalU4RHJOYW1lRXZ4QlZvNjRkVW1KcUM5MGd1VVJ3azRjSVNFN2Vqc0FYZmZ3SHBtVGozS1dqVXo0Z3JtajAyWGhnMUJCRVgyUjU?oc=5"
-      },
-      {
-        "title": "討論牆 | 感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VV082T2ZEZ2g1ampHTldUaDhaTTFDX1NMUjVWbFEweVJtYU1MMkhNeTV2MEZIWDJob3IxZlZCOHJFZDJfNV9IaFdoQ1BCOHpQanF4UjRsanVoaEFURUJUWHdUZGc?oc=5"
-      },
-      {
-        "title": "忙了一整年換自己放假！成美文化園邀志工賞美景",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FcnNUdjJYMWE5TlRyajkyYUFUVURKaHZrQ2dGQWE5QUFONnhXSm9rYVNZMHJmQlNWcFJQNGJpaTR5SWg1SFROb0JLUk9kQU9Nenc?oc=5"
-      },
-      {
-        "title": "志工朋友看過來！成美文化園祭年末感恩優惠- 生活新聞",
-        "source": "PChome Online 新聞",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1J6WjdGdWhJVjFrS21CZ2VJZlRVZUJCS0xzaFpMSVQ5QlQ3dWtXcHhlWWgtRGhUdGJVYWFESjd6anEzMThLbGtHc3NES081dDl3TW5BdjhQc0tBRzZfWFRwc1lmdGN4UmlMWVZfWGV4cW5YWW5jUE5LSlVZTTF5VGNyckptZjhaZXc?oc=5"
-      },
-      {
-        "title": "志工朋友看過來！成美文化園祭年末感恩優惠",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52MWpVY3VCZXNOeUpoQXk0MW1TUjE5aVpRMUdsV3NaaVJwMW41cTBGRV9aazJWRHE0b0M2N1dJTE5wSUpNMFhtMDY2cDdqZG1leEE?oc=5"
-      },
-      {
-        "title": "忙了一整年換自己放假！成美文化園邀志工賞美景",
-        "source": "觀傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wWUFJUzhzb1RCYno2RmhpTXA1OUVuVXpKdVVoU0tVaTBwYW5nejFkRUh3bVlIM2NhdDBrYUR0akFYbGVRQi1ibHREdmQyMVVGcFlnSWduUQ?oc=5"
-      },
-      {
-        "title": "彰化成美文化園迎聖誕！8公尺落羽松聖誕樹與弦樂浪漫登場",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sejZTZ3p2VG9wVFoyM0JLZVlJZHVkeDVSdWhfam1CUW4xa1ZjZDVSZjltSGpDc3lGWk1uWU5jM2I2cVRES3lwT3A2S2M2dGhXd1ZlZEpB?oc=5"
-      },
-      {
-        "title": "感謝全台志工辛勞付出 成美文化園邀您漫遊庭園迎接聖誕與落羽松季",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTd09rWkpqa0tXZ1BMd20zcUFMLS1LOWZZMHNFd1JMYzBlblNJellmb0NRMTFUSmloWmNlQTJEUDZvM1RZeTExMERCYUdqVWt2b2c?oc=5"
-      },
-      {
-        "title": "成美文化園感謝全台志工 推150元優惠迎聖誕落羽松季",
-        "source": "中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xY3dnNHJGZEQwUk5wZmpVWkt3ZUozd1FKM09FWlFtU2hrUG1aLXhzWWp1bWgzbXZGYzVUT3BtVU5oTDl6MGJvWklmN3hfdlBKZlB2THVB?oc=5"
-      },
-      {
-        "title": "落羽松聖誕樹在彰化　淡水有泡泡雪花、外牆七彩燈光秀",
-        "source": "ETtoday旅遊雲",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NHJpZ3F5bTJncURBRzdjUVg4OGRGRmVlWVBQZG13RXd3bF83ZWJkMWQ4Nl9Lc0pYUFY5dVBzdFU1MU9YVG5YMGxjb1d6endXc0licTJDbFJqd9IBT0FVX3lxTE0xWUt1eE0wZjQ1YnhwUjNSdFFIOXlvUDZwN09Ick53TDVyMUtzT1RWSnNxc2ptTnI3Z2xYOEpPNjlqRzhQaHVJMEJwZXo3WkE?oc=5"
-      },
-      {
-        "title": "成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOOHRSalZXei1NRkRSS1VxSmpDMmp5QTBicGJfeEJmbzVnbW5ST0FsQ29oMEtfZkdETFU3Y0J2LVdxWTc1WlFMR3o3a09KWFVhMld5U09JRUdWa0ZQSVdwc0h6cmNkX19RWVJKdjRTbUdmcU4zdmhDZXFQRWhCWVdEVUFld0tTbkNGZU41UUR4TGowal9LWXlTanZ5UVRkUVVZazNMSVJMWWpGM2dmNHctRXAwLXU3X3dqa09KdlNkSVlMZmpuVzR5SHE4NHRnMmIzb3dMY0J3ejQwc2tycWFobmZua3ZxLXNXWEdHNWpheUxzczZ4OHRwZ2FkMjI3UTVUZHpCSmIyUjFBUE1LSUg2bHhnQmU5RDNWM3kwUlRCS19aVkZ6OFZ6MS1fSTU4Z21SZ0M1cy1ZaGowWHdBTktjZ1BIMWs2dDdZODBWdUdIT3VWcnZTM0NBUWFHTmQ2MFc5Z1JWT2lZMS0?oc=5"
-      },
-      {
-        "title": "討論牆 | 成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KaHR6R0luVGRmRDJKUzA1LUdSbG1YTTdScmQxUmFZV2JiLVFUaHZOM1pid3FHemdYNXVCSmFaLUoyTHcwSzFFYS1sNGI2a3l6Tld1WHJsVWRxaEs4dUtvMlUydUs?oc=5"
-      },
-      {
-        "title": "免費入園、門票半價！2026成美文化園「彰化最大10米落羽松聖誕樹」亮相對中「味、全、龍」任1字免票拍到飽",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02X0FORy1kYVJSYnNPMDEwRkpETTlBRGhmYXRYZ21QSVA1bGhNZjlNQjJsNWhjdDdsU3lKZk9wWk05c0kwUlR6TzZxamRGYU03R2lnTVNXTHZJZllK?oc=5"
-      },
-      {
-        "title": "免費入園、門票半價！2026成美文化園「彰化最大10米落羽松聖誕樹」亮相 對中「味、全、龍」任1字免票拍到飽",
-        "source": "UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vQWJsVTVKQ0JFWGJWTTBiTVpZVjAtaDVUeEZsQ1pXV1V4TTU2bjVrMVJVRFpzQ2paWkpldk1hMlhZTHdVQm1XUklfQVFLU2NX?oc=5"
-      },
-      {
-        "title": "成美文化園迎聖誕 8公尺落羽松聖誕樹登場",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZlIwOWpxS2pjdkdzU1FhSV9fSnBBdEpHVUw0S0RfUnNPaEVobGFyNjlOOTBLcEtBRk9OcnhyNTRZRDd0cWFWNkdhTy1pZDJQbWI1RVRnZnk1cVVic2htMlNLaFAzR2JsdjdvcHFqQXBtYnpIYXJjT1JSMmhLbUpvd3Y4enU0cUVPMlJIMTIyckRNNy1PMllsNzBtUHpFajFtb003SGlyU1R2UlI4WTg1M2daQTRTeVVnaGFSalpOTE5YSVA2Z0VSbU8wWUVycWRVcEdCaUNvX3lDN1ZGRlQ4X0lYMlRwWl9Ecm4wQ1RzT1IzVWdleU45M0pkWGQ0enhwUE1IQjc2cTdTRUVodUFBV0tVanRWTlJBelRSOW9jOG1ld3JDRXBLV2ZGMA?oc=5"
-      },
-      {
-        "title": "討論牆 | 成美文化園門票買一送一！春節限定最美「日系落羽松秘境」網美必拍。",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iUGpIMnphcmpJTjBHSkFfVEhrM2RnZGFnaFZZZTJsWnFtcE1lRmV6MnBHTWdrSmJHY3E3X3FPOTF0Rm9GclAxUFlzN01RRDl2anNvMVNlVGgxTzYtWjJ1WW1xeXA?oc=5"
-      },
-      {
-        "title": "聖誕氣氛拉滿！成美文化園巨型聖誕樹、兔兔軍團萌翻天",
-        "source": "觀傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsajlBMWNHSnVTbWUxMzlyUEl2eFdNY2lHS1BRZGd5cVpsVExqRjVHTGFLckF0SmJGZ203MTZONWlsV1BiMmUwblU0TVpGc2h1emd5X2FSMA?oc=5"
-      },
-      {
-        "title": "成美文化園聖誕造景展至12月31日 8公尺落羽松樹、12月6日弦樂演出",
-        "source": "moonvoke.com",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUENwYnVudjdtc0JheGpQcWs0T1Ztcktudm4xTUxJd3JXVG5SYzN1X0VqSUFPc1JobTdOV1NQdTRzdjB2VmlXWVo1dFNoWjZLNXFobmlPNkdlZ0dNTmR3UUxCQUxRRjlBSHBUZ1hMRQ?oc=5"
-      },
-      {
-        "title": "成美文化園打造冬日打卡景點 感受浪漫聖誕氛圍 | 青年日報",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEZfeUp4aENBaEhQTTZCUTVBMGpYTjloMm5uMGMtVFRueWNJb1QtcVpjckxlbGwtdllJWkxoaUJMMHV2dDNkYTU3cmxjeUdibmZ5YmVnamdSczZBcV9FNUZwcWVTS2dpNE9yb3JTbFZQUXhKYlR3RWR0UVlody1QX0dJWQ?oc=5"
-      },
-      {
-        "title": "冬日打卡秘境！成美文化園聖誕造景浪漫登場",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQOGRidXNYaDVtcHFNQlpoNjRwVDVVa2RoZERPbDlncVlON01nXy1vOVVfS3FmUy1YNjlXVFFjS2w4SXBnSnlNc1lSLTJsaUMtM2hqUlB0d0MyYlhvZjhFRTFPUlVVLWJacDFDVDlzQl81QkcxX3kxY1hqWm1ZMjBGQTVES1B5b2dZRWxUTTVvOG9WanV1XzlPQzdxek9iYWp4OXdWSTJNcERjV2RRcEpxdEE3cEN4TEZKNHRyYUxQa09GZmZEaGE2X1ZZeEQzdFdrZ1Jnc2p2LURXTTQxMGJpalFKNk01UGd1bms4T3RJMGNqdFBjT2tGMkpMeVN5UnYtZ0xBZ1lmdWxuU0dyaEpIakFoU1ZQQWdpVFMxNzM3ZXJqTk1ta3d0MjZsdlBfNFV1Z2JRUEJiSEM?oc=5"
-      },
-      {
-        "title": "彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
-        "source": "Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOQkNwUjdUR2JhVEVZMU4tb1hfbjdjSVFVQ1BKVTFyNE90alFidk1NcjlJbGRtN3RiYTJudm9obmFmM0ZwOFBQak9DUXBWd3hjNmlVM1ZrNzE4dWtnYTVnR2kxcUtEdUlBaFgyYk16emxNclFaM0dGa1dwR1VCTWY3ZWZMU2F6Y2NsNzNMYXRMUG1vX2RnRjlTQWVjT3YzaXhrWHVNaUVhcjRBRjZZNXFnRXU4SUR5cDRCWTlWUGxfd2xKVTdKaDNJdE5kZzdjQTNFZHBIYVU1Y0VVck10VGwtT2UxMnY2eU1fdzFBSGw0ZWpGYlV4YUNOTDNOd25LTzN0MHUzQlRiUXdkLWlTeVFscEhkck5OZGt3UEE4MzB1MmFydWlRWUdsZjJoeWNTX1RGeTlLNE02S3RGdFdIX3RaTzJoS3VqMnNTRUdOb2NGXzBWWXNqd1FBS1pjS0NlWTR4bFFmZ3VPV2l6emdnMUZaSm5uN3pLdw?oc=5"
-      },
-      {
-        "title": "成美文化園打造冬日打卡景點 感受浪漫聖誕氛圍",
-        "source": "青年日報",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yRWhEaEl6Z2QwcDdMVTg1d0NzWHdBaWdGYkJlNmtnVHlIdmNHVXFaNW91ckJ1UEZHOWhOVzg0cVdpNXVWT2ZGN2luX3l6NVFEQ0hVX1JCYXN6YTY5ZnhSdjdyckFhRlJ3OURlRVRB?oc=5"
-      },
-      {
-        "title": "成美文化園落羽松聖誕樹展至12/31｜12/6弦樂上半場免費，門票與交通怎麼查",
-        "source": "蕃新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoTUFSVmtHdHFXY1FockYwNVRHUEVqOWJUeXZYUFVuNFB2SVFIOTI4UVFZRWk3WGhGdkQxYms5X2hha1VmZlZ1MWtlUlFhM2pkWEE?oc=5"
-      },
-      {
-        "title": "討論牆 | 彰化成美文化園歡樂迎聖誕 8公尺落羽松聖誕樹亮麗登場",
-        "source": "LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUjliUzR0dDFBMllid3ZpOVhEbmtKSGJHQUxobGt2SWRqenFKSVVibExsc2xSR2FqTk9RZlNGOERFczNiclBUOHJQU0pGTF90VFp5M3NnQy1hNU4xeVFqbE5CUFU?oc=5"
-      },
-      {
-        "title": "成美文化園落羽松",
-        "source": "maygoddejia.com.tw",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTI3eFhRQkNiRXdaMGVySXVPOW0xQkZoeUNxNm5YbWJ0VF85aUFuNDRkQjQ1V2d6UUxoamwtY2psOWREVWxnNXhRa3N5YVMyM3lxN0MxeWQzblhURTJLMHlGXzBHWDJ1MnZGSXhaZjkzMEJNaG1zaWtTUlUzbHBrQnVaYnFHbzJWNW1UTjE1aFY0NlMwYW1SZnZKZ2U2YUhhMFRZRmVhaw?oc=5"
-      }
-    ],
-    "id": "83daa6c0",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-10",
-    "region": "中部",
-    "score_parts": {
-      "appeal": 2,
-      "timing": 4,
-      "buzz": 5
-    },
-    "score_value": 3.1,
     "score": 3
   },
   {
@@ -7385,11 +7287,11 @@
     "date_end": "2026-12-31",
     "est_end": "",
     "est_basis": "",
-    "summary": "大鵬灣青洲灣沙灘派對，有音樂野餐和市集，到12/31。",
-    "lens": "24–70mm（沙灘活動）、16–35mm（夕陽海景）",
-    "tips": "傍晚夕陽時段最好拍；青洲灣不太受東北季風影響。",
+    "summary": "青洲灣冬日沙灘活動，有音樂野餐和市集。",
+    "lens": "24–70mm、16–35mm（海灘夕陽）",
+    "tips": "傍晚可以拍海灣夕陽。",
     "appeal": 2,
-    "appeal_reason": "商業活動，攝影價值普通",
+    "appeal_reason": "商業性沙灘活動",
     "articles": [
       {
         "title": "「2026大鵬灣暖冬派對」12月登場！無人機結合煙火秀邀您共度冬日 Chill 時光 - 墨新聞-MORE News",
@@ -7523,11 +7425,11 @@
     "date_end": "2027-01-01",
     "est_end": "",
     "est_basis": "",
-    "summary": "桃園跨年晚會在大園舉辦，有11組卡司和煙火秀。",
-    "lens": "24–70mm（煙火與舞台）· 腳架 · 快門線",
-    "tips": "官方建議搭機場捷運前往；19:00開場，煙火位置要提早卡好。",
+    "summary": "桃園跨年晚會12/31晚上7點開始，有11組卡司，最後放煙火。",
+    "lens": "16–35mm、70–200mm · 腳架 · 快門線",
+    "tips": "可搭機捷到場；提早查好煙火施放方向再架機。",
     "appeal": 3,
-    "appeal_reason": "縣市跨年煙火",
+    "appeal_reason": "地方跨年煙火",
     "articles": [
       {
         "title": "2027桃園跨年晚會",
@@ -7558,17 +7460,17 @@
     "location_name": "觀霧國家森林遊樂區",
     "county": "新竹縣",
     "lat": 24.507,
-    "lng": 121.115,
+    "lng": 121.116,
     "status": "upcoming",
     "date_start": "",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "觀霧新年數鳥嘉年華邁入第三年，可以跨年上山數鳥迎新年。",
-    "lens": "300–600mm（高山林鳥）· 增距鏡",
-    "tips": "大鹿林道12/2–12/18平日施工管制，每整點放行10分鐘；觀霧遊客中心1樓施工暫停開放。",
+    "summary": "觀霧新年數鳥嘉年華邁入第三年，跨年上山數鳥。",
+    "lens": "300–600mm · 高ISO",
+    "tips": "大鹿林道12/2–12/18平日施工管制，每整點放行10分鐘。",
     "appeal": 3,
-    "appeal_reason": "中高海拔鳥種多",
+    "appeal_reason": "中高海拔鳥類活動",
     "articles": [
       {
         "title": "跨年何處去 參加觀霧新年數鳥嘉年華",
@@ -7670,11 +7572,11 @@
     "date_end": "2026-12-12",
     "est_end": "",
     "est_basis": "",
-    "summary": "百年林場變成森林舞台，有肢體表演、偶劇和藝術創作，主活動12/12。",
-    "lens": "24–70mm（表演與檜木建築）、85mm（人物）",
-    "tips": "日式木造聚落是很好的背景，拍表演時可以帶入環境。",
+    "summary": "林田山百年林場變成森林舞台，主活動在12/12。",
+    "lens": "24–70mm、70–200mm（表演特寫）",
+    "tips": "可以把木造聚落當背景拍表演。",
     "appeal": 2,
-    "appeal_reason": "小型藝術活動，場景有特色",
+    "appeal_reason": "林場聚落內的表演活動",
     "articles": [
       {
         "title": "森坂藝術節－林間有戲",
@@ -7700,6 +7602,114 @@
     "score": 3
   },
   {
+    "subject": "平安遶境、民俗陣頭",
+    "category": "event",
+    "location_name": "五結（感恩十載謝平安系列活動）",
+    "county": "宜蘭縣",
+    "lat": 24.6856,
+    "lng": 121.824,
+    "status": "ongoing",
+    "date_start": "2026-11-18",
+    "date_end": "2026-12-18",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "五結謝平安系列活動到12/18，有平安遶境與民俗體驗。",
+    "lens": "24–70mm、70–200mm（陣頭特寫）",
+    "tips": "遶境路線請看官方公告；拍陣頭要用高快門。",
+    "appeal": 2,
+    "appeal_reason": "地方民俗活動",
+    "articles": [
+      {
+        "title": "感恩十載謝平安系列活動｜文化展示Ｘ平安遶境Ｘ民俗體驗",
+        "source": "觀光署活動資料",
+        "link": ""
+      }
+    ],
+    "id": "4e0d2336",
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-12-10",
+    "region": "東部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
+    "subject": "聖誕燈飾巡禮",
+    "category": "event",
+    "location_name": "花蓮幸福聖誕城（山海共響・聖誕巡禮）",
+    "county": "花蓮縣",
+    "lat": 23.9913,
+    "lng": 121.6198,
+    "status": "ongoing",
+    "date_start": "2026-11-29",
+    "date_end": "2027-01-04",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "花蓮十三鄉鎮故事化成聖誕燈飾，展到1/4。",
+    "lens": "16–35mm、50mm f/1.8",
+    "tips": "藍調時段拍燈飾，天空較有層次。",
+    "appeal": 2,
+    "appeal_reason": "地方聖誕燈飾",
+    "articles": [
+      {
+        "title": "2026 花蓮幸福聖誕城系列｜山海共響・聖誕巡禮",
+        "source": "觀光署活動資料",
+        "link": ""
+      }
+    ],
+    "id": "8cbef6e4",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-12-10",
+    "region": "東部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
+    "subject": "聖誕燈飾",
+    "category": "event",
+    "location_name": "2026台南聖誕燈節（中西區）",
+    "county": "臺南市",
+    "lat": 22.9917,
+    "lng": 120.1828,
+    "status": "ongoing",
+    "date_start": "2026-11-27",
+    "date_end": "2027-01-03",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "台南聖誕燈節展到1/3。",
+    "lens": "16–35mm、50mm f/1.8",
+    "tips": "可以跟老城街景一起拍。",
+    "appeal": 2,
+    "appeal_reason": "城市聖誕燈飾",
+    "articles": [
+      {
+        "title": "2026台南聖誕燈節",
+        "source": "觀光署活動資料",
+        "link": ""
+      }
+    ],
+    "id": "b2933486",
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-12-10",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 2,
+      "timing": 4,
+      "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
     "subject": "收冬戲",
     "category": "event",
     "location_name": "關山鎮（收冬戲）",
@@ -7711,11 +7721,11 @@
     "date_end": "2026-12-27",
     "est_end": "",
     "est_basis": "",
-    "summary": "關山收冬戲12/12有明華園演出和千人拔蘿蔔，12/27還有一場。",
-    "lens": "70–200mm（戲台人物）、24–70mm（農村紀實）",
-    "tips": "拍戲台用長焦搭配中高ISO；拔蘿蔔適合用廣角拍田野人潮紀實。",
+    "summary": "關山收冬戲有明華園野台戲，還有千人拔蘿蔔，12/12、12/27兩場。",
+    "lens": "24–70mm、70–200mm（舞台特寫）",
+    "tips": "野台戲夜間燈光強，需調整曝光；可拍拔蘿蔔的田野人文。",
     "appeal": 2,
-    "appeal_reason": "地方傳統戲劇活動",
+    "appeal_reason": "地方野台戲與農村活動",
     "articles": [
       {
         "title": "115年關山鎮收冬戲-傳統戲劇藝文活動",
@@ -7731,6 +7741,62 @@
       "appeal": 2,
       "timing": 4,
       "buzz": 1
+    },
+    "score_value": 2.7,
+    "score": 3
+  },
+  {
+    "subject": "聖誕煙火嘉年華（480秒煙火）",
+    "category": "event",
+    "location_name": "草屯聖誕煙火嘉年華",
+    "county": "南投縣",
+    "lat": 23.975,
+    "lng": 120.68,
+    "status": "upcoming",
+    "date_start": "",
+    "date_end": "",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "草屯聖誕煙火嘉年華即將登場。",
+    "lens": "16–35mm、70–200mm · 腳架 · 快門線",
+    "tips": "提早到場卡位；用B快門累積多發煙火。",
+    "appeal": 3,
+    "appeal_reason": "地方大型煙火",
+    "articles": [
+      {
+        "title": "草屯聖誕煙火嘉年華 商圈消費抽大獎演唱會嗨翻草屯夜空",
+        "source": "台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNUDk3S0dMdFE0cU9kcFIwNjJOVDBqRTl2ZTREcU1FYzJBaEdqay1UbUdtT1ZVMklkMDdDU051dTVSVGptTG1iX2FzTW9LSC1nWldlU1I1YjByX2kxdXB0cHAtSDZmd2U1R1RBR2ZhXzV1TE4tb3NwRlZZZDNaRVFsUlA4d0o5TWswQmRTZElTRFQ2NVpQMWd6VFVLRzdUWEhud3piNmFCMElXdFBjUDVTSWE0d1ZvMFdobFctMEJLTWRKVEJ2aWs4blBWLWVYbEVKOHZGQS0tZHRvRW1ydExmOTlTdGhpM1gwRHJNZ1Myb0dZZjhxaHFhZVNCTmF3YjJiMnlPTmZVWDhRckVKT0xOX1hMY0ZDMTYzblEzbVphS1RuR3BBZWdIcWFhR0d3TXRIUFNkUW5VZjRoZVhMZ0lzd2stTTc0R2NsMHNveFVHV1FrVHQyTnYybDhVZVJ1Mm9oVndUWm11cDVka2FBV1VOd1RzRU1vM3o2WHZpTlV3?oc=5"
+      },
+      {
+        "title": "草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯",
+        "source": "中華新聞雲／中華日報",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmQlZJdXlzcnp1ZDNBZG9RRzNZTmFXQThqYW1jSk8zX2R6V3BuV3dyck5seXhWSlA0ekQ1WF9wWkhkajZocjdzVlU4SHU3WW9CMmc?oc=5"
+      },
+      {
+        "title": "草屯聖誕煙火嘉年華起跑 消費滿200抽機車、iPhone",
+        "source": "勁報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91UWlxR0dzQ2dJbTBiQkNGZHhSQ1FQUmsxMDc0T29mby1WX0VSTGRCaWplWV9VQkxDRVJHWU8tWGtpN2ZQaHF0Ym5UMndSNml1NVJVWlNHZXNFRk41dC00dA?oc=5"
+      },
+      {
+        "title": "天團5566南投開唱！480秒煙火嗨翻耶誕連假",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQzU0M0NKT21ybHVGZ0FrY2ZDeWhoME92d0ZZWndZS2ZMZVZWMndDbVp5cjhsNUJnMEpzVzVQc2d4Qm1nemI3dGFHR0t5WDZDRGx4a0ZJdWxRZWVHM2tMSEFTVErSAWpBVV95cUxQamRhVkg0VGlRNlhXOE42cDd1cTd0T0JmemZNTnNiMzhvc1JUblpFaEx6blRnZjJWWkdBMkhDZDVnc3BFZnk2dnVaa29Idkw3SFdyZ2tfUi1Ecy1qLUktZUZBTlplUjRCMDF3?oc=5"
+      },
+      {
+        "title": "2026草屯聖誕煙火嘉年華",
+        "source": "新北市觀光旅遊網",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yQ05YcEUxNjRzREt0SGhvZXpIRG9TNWJ3MHdTcGVKbS1mQzhfWmxST1RrNHdLR3ZONElrbUVsakplSTlFaGh6YjVjWHJpYVZhZk5qUDFyb2tuTFU?oc=5"
+      }
+    ],
+    "id": "c958f31c",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-12-10",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 2,
+      "buzz": 4
     },
     "score_value": 2.7,
     "score": 3
@@ -7874,54 +7940,44 @@
     "score": 3
   },
   {
-    "subject": "聖誕煙火嘉年華（480秒煙火）",
+    "subject": "300秒煙火（小王子閉幕）",
     "category": "event",
-    "location_name": "草屯聖誕煙火嘉年華",
-    "county": "南投縣",
-    "lat": 23.97,
-    "lng": 120.68,
+    "location_name": "碧潭",
+    "county": "新北市",
+    "lat": 24.956,
+    "lng": 121.537,
     "status": "upcoming",
     "date_start": "",
     "date_end": "",
     "est_end": "",
     "est_basis": "",
-    "summary": "5566在南投開唱，耶誕連假有480秒煙火。",
-    "lens": "24–70mm（煙火全景）· 腳架 · 快門線",
-    "tips": "煙火用B門2–8秒；確切日期與地點請看主辦公告。",
+    "summary": "小王子碧潭展即將閉幕，會放300秒煙火。",
+    "lens": "16–35mm（煙火加碧潭吊橋倒影）· 腳架 · 快門線",
+    "tips": "可以拍水面倒影；日期與時間請看官方公告。",
     "appeal": 3,
-    "appeal_reason": "中型地方煙火",
+    "appeal_reason": "河面煙火倒影",
     "articles": [
       {
-        "title": "草屯聖誕煙火嘉年華 商圈消費抽大獎演唱會嗨翻草屯夜空",
-        "source": "台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNUDk3S0dMdFE0cU9kcFIwNjJOVDBqRTl2ZTREcU1FYzJBaEdqay1UbUdtT1ZVMklkMDdDU051dTVSVGptTG1iX2FzTW9LSC1nWldlU1I1YjByX2kxdXB0cHAtSDZmd2U1R1RBR2ZhXzV1TE4tb3NwRlZZZDNaRVFsUlA4d0o5TWswQmRTZElTRFQ2NVpQMWd6VFVLRzdUWEhud3piNmFCMElXdFBjUDVTSWE0d1ZvMFdobFctMEJLTWRKVEJ2aWs4blBWLWVYbEVKOHZGQS0tZHRvRW1ydExmOTlTdGhpM1gwRHJNZ1Myb0dZZjhxaHFhZVNCTmF3YjJiMnlPTmZVWDhRckVKT0xOX1hMY0ZDMTYzblEzbVphS1RuR3BBZWdIcWFhR0d3TXRIUFNkUW5VZjRoZVhMZ0lzd2stTTc0R2NsMHNveFVHV1FrVHQyTnYybDhVZVJ1Mm9oVndUWm11cDVka2FBV1VOd1RzRU1vM3o2WHZpTlV3?oc=5"
+        "title": "小王子碧潭旅程即將結束 300秒煙火邀民眾共度閉幕夜",
+        "source": "新北市觀光旅遊網",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBUmx0a3NPOVh4QWl1QjJhb3NZOG5jdnE4QzQwSXg0QWpaQjhlSnFhbFpXeUllMEhzZU5hWmVlNmRyVnZmb1FOTjBsUkZOLTdyYWtYNllxdHhKWjg?oc=5"
       },
       {
-        "title": "草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯",
-        "source": "中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmQlZJdXlzcnp1ZDNBZG9RRzNZTmFXQThqYW1jSk8zX2R6V3BuV3dyck5seXhWSlA0ekQ1WF9wWkhkajZocjdzVlU4SHU3WW9CMmc?oc=5"
-      },
-      {
-        "title": "草屯聖誕煙火嘉年華起跑 消費滿200抽機車、iPhone",
-        "source": "勁報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91UWlxR0dzQ2dJbTBiQkNGZHhSQ1FQUmsxMDc0T29mby1WX0VSTGRCaWplWV9VQkxDRVJHWU8tWGtpN2ZQaHF0Ym5UMndSNml1NVJVWlNHZXNFRk41dC00dA?oc=5"
-      },
-      {
-        "title": "天團5566南投開唱！480秒煙火嗨翻耶誕連假",
-        "source": "自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQzU0M0NKT21ybHVGZ0FrY2ZDeWhoME92d0ZZWndZS2ZMZVZWMndDbVp5cjhsNUJnMEpzVzVQc2d4Qm1nemI3dGFHR0t5WDZDRGx4a0ZJdWxRZWVHM2tMSEFTVErSAWpBVV95cUxQamRhVkg0VGlRNlhXOE42cDd1cTd0T0JmemZNTnNiMzhvc1JUblpFaEx6blRnZjJWWkdBMkhDZDVnc3BFZnk2dnVaa29Idkw3SFdyZ2tfUi1Ecy1qLUktZUZBTlplUjRCMDF3?oc=5"
+        "title": "小王子碧潭旅程即將結束 300秒煙火邀民眾共度閉幕夜",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQNkdlMUJQZXdyZ0N6TzVXMWNPQ1hzOW1xWnh0dUNCVjgyYzUxNHZrbGREWFZYZmZRcmhoNmszTWZGRkc1cmlaM29NMDlEXzNQbVJTS3ZqMnNvRUFoaFIzZHFVTzJPNEw3ZG02Z1V3UWVyS3F5M1Rtd1F4REl4Z1NsbnZZWEdWeUszM2lFMlBEZ2J3Z1Q4eHg3MjZtakJnZS1UQ2dQRnVqdVc5ZWJIVmZxdHVwTGNqc3NnVmxhai1SUGhXUUh5aEhJejNvRXhjTTBPWldqRTJVZEhvNFZsTFkzR0NIR1B2b24yRjNtN0tqTDZ3VG5YMGZ0dVRHLXZQTzNHaW9TalJGallpYlZFYURHYkVjWW9vcU1DU1hLbnVBNDRIWW82WTRmckU4cHNhRVo2VDJNeC12U3RpMzBqaU43Nk5jamlPY2FkMFlpMHh6Zk8zVmJld1pSZTZjeVA3RGxu?oc=5"
       }
     ],
-    "id": "c958f31c",
-    "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
-    "region": "中部",
+    "id": "52db94dd",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-10",
+    "region": "北部",
     "score_parts": {
       "appeal": 3,
       "timing": 2,
-      "buzz": 3
+      "buzz": 2
     },
-    "score_value": 2.6,
+    "score_value": 2.5,
     "score": 3
   },
   {
@@ -8249,11 +8305,11 @@
     "date_end": "2026-12-13",
     "est_end": "",
     "est_basis": "",
-    "summary": "林家花園夜間光影展到12/13，即將結束。",
-    "lens": "16–35mm（古蹟建築）、50mm（光影細節）",
-    "tips": "園區內可能不方便架腳架，可以用大光圈加高ISO手持拍攝。",
+    "summary": "林家花園夜間光影展到12/13，快結束了。",
+    "lens": "16–35mm、35mm f/1.4",
+    "tips": "古蹟內禁止腳架時，用高ISO手持拍。",
     "appeal": 3,
-    "appeal_reason": "古蹟結合光影，氛圍好",
+    "appeal_reason": "古蹟庭園夜間光影",
     "articles": [
       {
         "title": "2026幻旅林園",
@@ -8274,58 +8330,22 @@
     "score": 2
   },
   {
-    "subject": "300秒煙火（小王子閉幕）",
-    "category": "event",
-    "location_name": "碧潭",
-    "county": "新北市",
-    "lat": 24.956,
-    "lng": 121.537,
-    "status": "upcoming",
-    "date_start": "",
-    "date_end": "",
-    "est_end": "",
-    "est_basis": "",
-    "summary": "碧潭小王子展即將閉幕，閉幕夜施放300秒煙火。",
-    "lens": "24–70mm（煙火與吊橋倒影）· 腳架 · 快門線",
-    "tips": "把碧潭吊橋和水面倒影一起入鏡；日期請看新北觀旅局公告。",
-    "appeal": 3,
-    "appeal_reason": "中型煙火，水景加分",
-    "articles": [
-      {
-        "title": "小王子碧潭旅程即將結束 300秒煙火邀民眾共度閉幕夜",
-        "source": "新北市觀光旅遊網",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBUmx0a3NPOVh4QWl1QjJhb3NZOG5jdnE4QzQwSXg0QWpaQjhlSnFhbFpXeUllMEhzZU5hWmVlNmRyVnZmb1FOTjBsUkZOLTdyYWtYNllxdHhKWjg?oc=5"
-      }
-    ],
-    "id": "52db94dd",
-    "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "region": "北部",
-    "score_parts": {
-      "appeal": 3,
-      "timing": 2,
-      "buzz": 1
-    },
-    "score_value": 2.4,
-    "score": 2
-  },
-  {
     "subject": "花海（波斯菊）",
     "category": "flower",
     "location_name": "大溪月眉（桃園花彩節）",
     "county": "桃園市",
-    "lat": 24.87,
-    "lng": 121.265,
+    "lat": 24.879,
+    "lng": 121.27,
     "status": "fading",
     "date_start": "",
     "date_end": "",
-    "est_end": "2026-12-15",
-    "est_basis": "12/7 遊記稱秋末花海，已近尾聲",
-    "summary": "大溪花彩節的波斯菊花海已到秋末，接近尾聲。",
-    "lens": "70–200mm（挑選完整花叢）、50mm（散步紀實）",
-    "tips": "花況變稀，用長焦挑還完整的區塊；可以順遊附近的月眉落羽松。",
+    "est_end": "2026-12-20",
+    "est_basis": "12/7隨拍記錄描述為秋末花海，已接近尾聲",
+    "summary": "大溪花彩節波斯菊已是秋末花海，可把握最後時間。",
+    "lens": "70–200mm（避開空缺處）、50mm",
+    "tips": "用長焦挑花況較好的區塊；傍晚逆光。",
     "appeal": 2,
-    "appeal_reason": "花海接近尾聲",
+    "appeal_reason": "花況漸弱的波斯菊",
     "articles": [
       {
         "title": "2026桃園花彩節",
@@ -8692,6 +8712,42 @@
     "score": 2
   },
   {
+    "subject": "初雪（雪山、聖稜線）",
+    "category": "landscape",
+    "location_name": "雪霸國家公園雪山主峰線",
+    "county": "臺中市",
+    "lat": 24.383,
+    "lng": 121.232,
+    "status": "ended",
+    "date_start": "2026-11-20",
+    "date_end": "2026-11-21",
+    "est_end": "",
+    "est_basis": "",
+    "summary": "11/20雪山、聖稜線降下初雪，之後融化，雪霸處提醒步道容易結冰。",
+    "lens": "16–35mm、70–200mm · 冰爪",
+    "tips": "黑森林、圈谷容易結薄冰，要帶冰爪，並參加雪季安全講座。",
+    "appeal": 4,
+    "appeal_reason": "高山雪景",
+    "articles": [
+      {
+        "title": "【雪霸山區雪況提醒｜太陽露臉更要當心步道結冰溼滑與積雪】",
+        "source": "雪霸國家公園",
+        "link": "https://www.spnp.gov.tw/ch/"
+      }
+    ],
+    "id": "2372925b",
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-12-10",
+    "region": "中部",
+    "score_parts": {
+      "appeal": 4,
+      "timing": 0,
+      "buzz": 1
+    },
+    "score_value": 2.1,
+    "score": 2
+  },
+  {
     "subject": "王船祭典科儀",
     "category": "event",
     "location_name": "東石港先天宮",
@@ -8805,22 +8861,193 @@
     "score": 2
   },
   {
+    "subject": "波斯菊花海",
+    "category": "flower",
+    "location_name": "嘉義花海生活節",
+    "county": "嘉義市",
+    "lat": 23.48,
+    "lng": 120.449,
+    "status": "ongoing",
+    "date_start": "2026-12-05",
+    "date_end": "2026-12-06",
+    "est_end": "2026-12-25",
+    "est_basis": "12/5活動時盛開，波斯菊花期約3週",
+    "summary": "28公頃花田的嘉義花海生活節12/5-6已辦完，花田可能還能拍。",
+    "lens": "16–35mm（大面積花田）、70–200mm（花海壓縮）",
+    "tips": "活動已結束，人潮較少；傍晚逆光拍波斯菊透光。",
+    "appeal": 3,
+    "appeal_reason": "大面積花田",
+    "articles": [
+      {
+        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延！",
+        "source": "ShareLife 台灣旅行趣",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2ZC1uQjE0T3dvendWQzJvN0RhdEhjazEwM0hqRGNwUE5ya09sbllOcjdxZEtjeDRsMDg4YkJNMFlHSXdXSmhXeXlqZmh1SDE2bEdBMG13cGE2cTJSSTA4?oc=5"
+      },
+      {
+        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lQWJabWxVd1RNSHlyclZXem9nVEJDWVhMUE02bUZ6NTlEWlNGUzZuUXEtbVlaSkhGcmVtcU9WSDl6WWxDUkMyV0hWTE5JSWV6LThZMUF1c1RmTVF2?oc=5"
+      },
+      {
+        "title": "嘉義田野系花海秘境！太保波斯菊繽紛綻放 花浪一路綿延",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lQWJabWxVd1RNSHlyclZXem9nVEJDWVhMUE02bUZ6NTlEWlNGUzZuUXEtbVlaSkhGcmVtcU9WSDl6WWxDUkMyV0hWTE5JSWV6LThZMUF1c1RmTVF2?oc=5"
+      },
+      {
+        "title": "【2026嘉義花海生活節】20公頃超美波斯菊！黃阿瑪的後宮生活聯名",
+        "source": "吃貨瑪莉",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE13SElTcWtMV0RDc3plMElmdjgtbkV2dFl6Y3NPNGlQNDJHdEdKRDA4SG5uMWU5OE5aYjJfNg?oc=5"
+      },
+      {
+        "title": "千人擠爆太保花海！「米米」萌翻有機田　親子合力拔蘿蔔",
+        "source": "ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xMTZJSkpWZ01hSmx6bjNwVVhDdWhXZ2FEWFpXYkxFTEo5UjZFUmJXc1VqOHlHU08wLXdvYWRwQUdiY1ItS0M1ekxtYXBMaDR0bWRzRWFiZFNRU0hhZkHSAUtBVV95cUxOZGU4SkxKajJiVjdLSGFHOFJwbzJkQTZUYnpocDJJMVpuNTMweWh6Z2tteklqa3V5ejdtM183Qm1LNjRuTmpRXzI1LTQ?oc=5"
+      },
+      {
+        "title": "嘉市花海生活節本周末登場！萌貓黃阿瑪魅力席捲28公頃花田",
+        "source": "三星傳媒",
+        "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNVzd2QWV6VThyQ2xBUlJDV3lWMXc1b1ctUjhDRV9TdGExVVJWOFZya1AwQ01vWlhHWnE1SENsd2xKT1pCRXY2UVhtS3JiV3M2VHNGaEVfdXFicm9oLWwtQXVUaVJXcFdTQm5fRk15WUZVeW9uelUwZzRkZjVFcF9pSk95OXNfMk1qeVpFMTV4ZUNvd2libWR1Z0JWNTJMZ09iZDFETnBJcjdzV3ZNNnNRblRHRmpjZUxhWmRqLVlIajQ0bGRMdGFEdDNBNW9XMkZsRmJCWHFybE14aXA4UlhNbWxsWXEzemZyS2VIMlhIZ3dyZzVsUnhHUnRKQ0RlbW1heUJLQUlQejdnaGgwZUpaS1Q1SWlVMnRZeVJpdDk1Y2JXaFZsSkZuQnpXYXNvUE01SGY0MjllbzZ1S0lBdTRtVzJVcWxTRUdSYWdTYXBId0tZNzNGcl93MTc3dExqTmlUdEN1REZLY3JfZ0E5SXYyM25Yd2FkLVJkTlZhOHpsRk5sOEpINW01SXBSemtES3dadVh3VFJYbXZzMGgzRHc?oc=5"
+      },
+      {
+        "title": "黃阿瑪萌貓席捲28公頃花田 嘉義花海生活節周末登場",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Z0cxdl93Wnh5MEp3dkRuMUllN05HeWkzT0lMejFRblBSVFZIVnhBMzRTSDQ5V2dXb0h1OXlPZG51djlsS291Z0Jkb2xUeDRs0gFWQVVfeXFMTmxYMTRWQ1dXZk0tUlRnRUdubHZYaTh5YXZZMmhpTUhIUk1TQWc1M2IxNlBqb20tS1ZJdlF2S3Rha1FHLTZYTkxadG5xRnpYSjYtbmhDRUE?oc=5"
+      },
+      {
+        "title": "28公頃花田超壯觀 嘉義花海生活節週末亮相",
+        "source": "焦點時報",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXV3FqeklORGRkY2Nha1E5T1NIRU5HYkQ2WF9tcmpER2R5YXV0TW9WX3Fzd1F0bWlJYUlZZ2Y5dkNhQ1YxTE9SV011Z2tLaXFMNEM2Mlh6bw?oc=5"
+      },
+      {
+        "title": "貓奴周末衝嘉義！「黃阿瑪」現身28公頃花海 12／5浪漫登場",
+        "source": "中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZnY3LU5zck5Ud1UxamM0SDJFWW10X2dtX2lVVFRiWjhxZ0twZnFoeXM3ZGZEUVdJWURjaGpFZkM0S1FWYWQzSGtOQnNHTXFzTWpZZUtVOWVReXc3b0Q5TUp4bkN0RE56ZVd0R013?oc=5"
+      },
+      {
+        "title": "嘉義市花海生活節週末登場 萌貓黃阿瑪魅力席捲28公頃花田",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQV2ZITnVKLVpRRDdYR2VXR3M0ZmVqVU9jcXBKMWRxRmFKV0xZMk9BX0hSSUI5dFZHYTNPM1k5eVF3M1NacVM5dFUzdjZ0NHUyajhFdlZKWnZpM0tmMDYzNTFWVGgxM3RNbmJnTWZBMkRVbEMwWUlDbk9ENHJjc195N0QwOVZDMEJMVENzZEVWcG1UQlNWZmhNVHFyRmFiaEVWVmIyYlVOTVpCYTFFRVVfaWs0dGlHcWFMTXVZbjFhOWxSbVV2aHljS1NGR21pMTdRT0F3WW5nS3VJeHhTSy14SGtmSmhtdndIdE1XR2tCa3F2dFcyUVBuV0wycENWemlGc0NXZXJRTU1YcXliZ2JZTklCVDczUDBiZmdsZ2V2bHVrUFlEUVF3RVlYWG5BTUV0elZKUXlqc1JuNmF2MEh2R3RrZFJkMVY5Q3dmOW5aOURnbzFhX081SHdvLTJnZGF0UXZRd2huV3NQQ1dDS0JrN3FHLUZXbjRJeGQxT0xrZEVfa1k?oc=5"
+      },
+      {
+        "title": "嘉義市花海生活節週末登場萌貓黃阿瑪魅力席捲28公頃花田- 股市爆料同學會",
+        "source": "CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RUzRBaVpxN0tKWE5yQkIxX0xSRkpEV2NKRjk4MVZPUnJqNFhRbC1yZUV2R2xybFpVOW1rb3hMUUp6SUlTaUw2U29pR3FsV21MdHdfRUFhelo?oc=5"
+      },
+      {
+        "title": "產地直送旅宿餐桌 嘉義市花海節展現農遊新魅力",
+        "source": "觀傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ibGYxLWdaaXU4d0tkNjlNWGxVeS1QeGdLT1FkUnNkVGhGdlhxOV94cWZxMUIzTU9vV2pHMzluREVpcHZYZTBpN0ZZWWRDOFF2UVBuM05JSQ?oc=5"
+      },
+      {
+        "title": "聯名黃阿瑪的後宮生活萌翻花田！嘉義花海生活節十二月登場",
+        "source": "信吉衛視+",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oS2gwR2I4b05CRUxXa2xjcl9NSmVKMi1QbG5VbnpqTkZRV0ozajJqbXFGZHlaLXN4U0VpVDNwWWtnVlFyN01rY1Vjb1dWU1Bs?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節12月登場！黃阿瑪萌貓助陣 邀民眾漫遊28公頃花田體驗農村",
+        "source": "焦點時報",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jcjNVT2IyMk40b05NY0lzYUJuYjl5M3d2dldMQ25EV3RwSDZhNkVXcklOUUlubndoUnU0RDF3Q3VjWEZwRW9yZG1fdnZlWlh0TEtFT1JRTQ?oc=5"
+      },
+      {
+        "title": "嘉義市花海生活節啟動 12月5日、6日盛會",
+        "source": "蕃新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54c1dCNTlvNkV6ZTc0NjZVeV94NVBTUWRqNzhRLWFmMmc3MF9fWjlVZkR2U0UwWXJrSU4yLS1ZZ2kwR0J3RmdTbzFJLUlmNnZLdFE?oc=5"
+      },
+      {
+        "title": "嘉義市長黃敏惠推動農村再生成果豐碩，花海節黃阿瑪萌力助陣！",
+        "source": "環球日報社",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LSHRpV2JMUVNacjRnamd4TlZDM1QwRU40ZGtneV83S1hQR25nOFltSGFGTTN1WFNrS2R1d0YyUUhkWFM3RmR5RElzOUh5bWphak1oQm9qWHc0dkRlczhJTW9BLWprVGxReWdQRlJYMDRzLWM?oc=5"
+      },
+      {
+        "title": "黃阿瑪現身嘉義花海！黃敏惠合體萌貓 28公頃花田12/5登場 - 墨新聞-MORE News",
+        "source": "墨新聞-MORE News",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiZXhWTW9pUHVoMk9zN29hb2dfeWg5eWMwelJ1dUdhb2pwcjczdzFOdEFuN1JpQVhPeVdZaVppRWRkZw?oc=5"
+      },
+      {
+        "title": "萌貓「黃阿瑪」助陣 嘉義花海生活節12/5登場",
+        "source": "新唐人亞太電視台",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1udElDT1hZdE9SSWh6eXN1TUVxcmhvbldhbFh5NW4xQ3BNeVRqRWRKTWJIbTFEZHBCX2d0WFFneEpVcEk1WUdUdFNleGZkMmxaLXQwTjl6bjNFdFBhNFVONzdocUw?oc=5"
+      },
+      {
+        "title": "萌貓「黃阿瑪」助陣 嘉義花海生活節12/5登場",
+        "source": "新唐人亞太電視台",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNN3RCN2szcXhvbUFrRVo3SURjZzI2eUNpLTdkSEFBbk8zRTBQb1VVYkRoeTk3NjZEUS1HMkltR2Q1QmhfOU5kLWg5SUpUcEFiTXppX25aN1BhaDhsZ0o2Q0oySS0xT0pFR2JkZFNKSzNvYWVPNDJoV1BuUENBVUVDYlp3c0FEZjBnN2xqbmpKMC1uVDUyRjl4dVBzRFhrcjFhdU9ucGZid19nNnk3d3I3SGktSWFpOVo3WTdMZ2hkTkZjeDBaalZkWUVEbTVzQkVNb0VuR2E2NXFYdHBINlU2ZENaOUJRejhIWFprT2x4dC00MkM1aVRSVWJWMTRmTlFPLURuTlBVbEJvX29HN0pwNExmM2FHS0xMZzhGT1pGMlV6UEtneWpDX2VGUG00NnZKN2pUX2Mxb1BFT1FoV1NKRFNjcEtWM3NXckE?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節週末登場 「黃阿瑪」助陣",
+        "source": "Yahoo新聞",
+        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeFpCc3hTc09rMkFRX1l2RktDOTZvNVlrNjB0NlRpZW9FMEVQRC01NEd6b0hnM0Nxb2RKNFFsdHRTbTJTR1FFMWs5TzJyR09BazZjNUg2UEl6NkVBQTljTi1UUVVrd2d3YW0zamF3czl4MThfeUdGeDZwUG1hak5ndTJGTDVGUDVBVUFpbGtBeHVnWDNsSEg2TzZrREY5OU1faVNRMXlEX0ZxWThsRW5IdklDVF9PYk1BTDNYUFZkUF9HdERkcmlRX1lSamRLcWxvc1l6RlhIeVY3Z1B4RnhMeUpabWhIVXdPVjdOZDRqd2VfMUdEdmRCcXp5amlWVk9mQlFvWHJJOEdPVDJaOFRhRGZWV1RyUQ?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節攜手人氣IP黃阿瑪湧人潮 台電設節電專區闖關送好禮",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CS1dCdUFDSTNZOUp6U2p0WXRSb2hjTVdtLXF1cDR6T2xnVnFLejZXOFpsSkZQc2xrRE53eDE5Z0xvWm1IY0xYdzJ2UWNXbDFM0gFWQVVfeXFMTncyWlhLMlQ2c0Z3SGpRaEZHaFM3Vm9fZEs5bjAzSkRzNlU4LTlmenJ1andaMHV6eXF1RTZ6Sk9PNGxpY3p6NFd6RlRoWWRDQl9XUWZDU0E?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節登場 台電趣味節電闖關人氣旺",
+        "source": "自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOGF5RkpDZ2lPRHJwbGJxazBlSUtJSFh2YjlIYjJKNlZrbG5hRjcyR05CMk1OTEs1Sm4tUWJnZVk2TUs2akxNSnF1SEZaaXFmcFhzdDVsQ0Y1QXA1TXNSV2hYZTbSAWpBVV95cUxQcGxvbERmbXJWNTVvMER5OFdjSlprT2RGNDFXR2JsdUpOSlZmeHZaNkJfWmR0X0ZYMUQtOWdRdXlMUU1UOUFNVFlNLVo3eEtRY0lKalhJWGR1eHpWNUdpbFFQUHJva2E3M2RR?oc=5"
+      },
+      {
+        "title": "賞花也翻牌 台電在嘉義花海生活節設三道節電關卡 - 墨新聞-MORE News",
+        "source": "墨新聞-MORE News",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5weFpDUEZBVXhwNmlEdC1XRVBHZFNUdno0VXRBRHI4VGlfMkhNa1ltb2tGT0U4YUZCbTR3Sk0wOEJOQQ?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節12/5、6登場 28公頃花田找黃阿瑪，節目與免費接駁一次看",
+        "source": "maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTVJ4T2dTeUdxSEFHV2RUY21jMnFYcG14MGVSOUxCYUhzelNzajZDNzVwVUFzUGRwSTVxR0ZIbzJFTUlwX3A4UmRZcFBCTW5naGlSMkJid215MnAxakxlRGlwSEp0dw?oc=5"
+      },
+      {
+        "title": "嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNRUEtldG5hZnp0ZE9fakhlSXpJVDhERThDZDFna2lHeGNWTVJZVDRUMmd2aVhmdWp6MmVacnNZeGdqQmw4S3RGRXoxUERUU1E1OGMtYTBVdVR5a2pwak4xZFVrQVJwZlR0dU9CSmE3VTQwNWs5M3B6TXp2T1Z0N2xWdFVqSHJ4aU5qVQ?oc=5"
+      },
+      {
+        "title": "嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
+        "source": "PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNRUEtldG5hZnp0ZE9fakhlSXpJVDhERThDZDFna2lHeGNWTVJZVDRUMmd2aVhmdWp6MmVacnNZeGdqQmw4S3RGRXoxUERUU1E1OGMtYTBVdVR5a2pwak4xZFVrQVJwZlR0dU9CSmE3VTQwNWs5M3B6TXp2T1Z0N2xWdFVqSHJ4aU5qVQ?oc=5"
+      },
+      {
+        "title": "討論牆 | 嘉義冬季花海不能錯過！粉色波斯菊與金黃花浪超療癒！",
+        "source": "LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9US2tZajVQU3ZzNFUzckJJblFlU2tiNG5vV2tRRjV3LVYyZUZHQ1BIQUItcmpsWDhmMEw3M3pLUWVLRVhXRWhyOUFXMDV1Y2ljdDBuaEhBTERKQUNPbTRnWFVGTTc?oc=5"
+      },
+      {
+        "title": "嘉義花海生活節 台電趣味節電闖關人氣旺",
+        "source": "東森新聞",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkJkS2RtbXAwcEZTVlpyZEc4WWJ1eW5Ock80dThrUVRKMDd1QW56WFo5aVBqcXRyZkU0STQ4ZGI3SGVwWFpONGtNb2lQQlNGNk1aMQ?oc=5"
+      }
+    ],
+    "id": "b747d3c4",
+    "first_seen": "2026-11-05",
+    "last_seen": "2026-12-10",
+    "region": "南部",
+    "score_parts": {
+      "appeal": 3,
+      "timing": 0,
+      "buzz": 5
+    },
+    "score_value": 2.0,
+    "score": 2
+  },
+  {
     "subject": "大型氣球遊行",
     "category": "event",
     "location_name": "高雄夢時代時代大道（第19屆OPEN!大氣球遊行）",
     "county": "高雄市",
-    "lat": 22.595,
-    "lng": 120.307,
+    "lat": 22.5949,
+    "lng": 120.3058,
     "status": "ended",
     "date_start": "2026-12-05",
-    "date_end": "2026-12-06",
+    "date_end": "2026-12-05",
     "est_end": "",
     "est_basis": "",
-    "summary": "大氣球遊行已結束，當天強風吹走黑貓氣球，成為話題。",
-    "lens": "16–35mm（巨型氣球）、70–200mm（人物表情）",
-    "tips": "活動已結束，可以留意明年場次。",
+    "summary": "12/5大氣球遊行遇到強風，黑貓氣球被吹走，活動已經結束。",
+    "lens": "16–35mm、70–200mm",
+    "tips": "已結束，可作為明年參考。",
     "appeal": 3,
-    "appeal_reason": "巨型氣球很有視覺張力",
+    "appeal_reason": "大型IP氣球遊行",
     "articles": [
       {
         "title": "高雄週末四大活動登場！AAA、夢時代氣球遊行交通管制一次看｜熱門話題",
@@ -8951,6 +9178,11 @@
         "title": "《貓咪大戰爭》首度現身「OPEN! 大氣球遊行」！狂送稀有券與日本原裝好禮",
         "source": "JazzNews",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tR2tscVBpU1gzbDVrN0hLNDRHZmFYUTMyeU5iU1JGZVZteWlvbUVaODF1OTRRdGJHZ1dDWU96dG9EUHl5a1hjVFpFLUFRbHdtdWRiVUxZekJ2MFpwNVE?oc=5"
+      },
+      {
+        "title": "影／高雄氣球遊行再見蹺班叛逃！黑貓捧包裹飛走 網笑：送貨來不及了",
+        "source": "UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VVS0wcjdiZUh6cW9FT2tRNnJMWXo4TzNCTVh0c0QyQmc4WUM2N1daYVFhUmNuRWpfX3VHcFhPLVJMc3ZFdnotX3YybFJiNmVC0gFWQVVfeXFMTTB0TFBSbGt5T3BqVEdDYXlNeWE5dU9jQTZ4aUNjeldIMkdTSXZfYUN3WUI5VDUyQ2VJVFZrU0ZkVlN6QlZQVnY2WmtwNW5ORXNvdXBnVmc?oc=5"
       }
     ],
     "id": "e237a4d8",
@@ -9275,9 +9507,9 @@
     "date_end": "2026-12-05",
     "est_end": "",
     "est_basis": "",
-    "summary": "高雄同志大遊行已登場，彩虹旗海飄揚。",
-    "lens": "24–70mm（街頭紀實）、85mm（人像）",
-    "tips": "活動已結束。",
+    "summary": "高雄同志大遊行12/5舉辦，街上滿是彩虹旗，活動已經結束。",
+    "lens": "24–70mm、35mm街拍",
+    "tips": "已結束。",
     "appeal": 3,
     "appeal_reason": "色彩繽紛的街頭遊行",
     "articles": [
@@ -9331,11 +9563,11 @@
     "date_end": "2026-12-05",
     "est_end": "",
     "est_basis": "",
-    "summary": "太魯閣40週年音樂季主場12/5已結束，壓軸是優人神鼓。",
-    "lens": "24–70mm（舞台與峽谷）、70–200mm（表演者）",
-    "tips": "活動已結束；臺地12/12還有部落音樂會。",
+    "summary": "12/5太魯閣40週年音樂季已結束，壓軸由優人神鼓演出。",
+    "lens": "24–70mm、70–200mm",
+    "tips": "已結束。",
     "appeal": 3,
-    "appeal_reason": "峽谷背景配上鼓樂表演",
+    "appeal_reason": "峽谷場地加神鼓表演",
     "articles": [
       {
         "title": "「2026太魯閣峽谷藝術音樂季－迴聲40」12月5日主場活動登場　節目表、交通接駁及住宿資訊一次掌握",
